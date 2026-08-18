@@ -1,6 +1,8 @@
 mod checker;
+use crate::checker::check_all;
 use crate::checker::Checker;
 use crate::checker::check_set;
+use crate::checker::generate_hashes;
 use crate::record::ParsedRecord;
 use crate::record::Record;
 use log::warn;
@@ -9,6 +11,7 @@ use rayon::iter::ParallelIterator;
 mod csv_parser;
 mod record;
 mod song;
+mod spotify;
 use clap::Parser;
 use log::info;
 
@@ -19,7 +22,7 @@ struct Args {
     #[arg(short, long, default_value = "playlists.csv")]
     playlists: String,
     /// Output folder for the updated playlists
-    #[arg(short, long, default_value = "playlists/")]
+    #[arg(short, long, default_value = "")]
     output_folder: String,
     /// Input folder containing the original playlists
     #[arg(short, long, default_value = "playlists/")]
@@ -45,6 +48,17 @@ struct Args {
     /// Set the logging level (error, warn, info, debug, trace)
     #[arg(short, long, default_value = "info")]
     log_level: String,
+    #[arg(short, long)]
+    spotify: bool,
+    /// Generate Hashes
+    #[arg(short, long)]
+    generate: bool,
+    /// Check completeness of all playlists (local checks only)
+    #[arg(long)]
+    check: bool,
+    /// Also check YouTube availability (slow, uses API quota)
+    #[arg(long)]
+    check_api: bool,
 }
 
 #[tokio::main]
@@ -53,6 +67,16 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     env_logger::Builder::from_env(env_logger::Env::default().default_filter_or(&args.log_level))
         .init();
     let all_sets = Record::get_sets(&args.playlists)?;
+    let mut output_folder = args.output_folder;
+    if output_folder.is_empty() {
+        output_folder = args.input_folder.clone();
+    }
+
+    if args.spotify {
+        let spotify = spotify::Spotify::from_json(&"spotify.json");
+        spotify.create_files();
+        return Ok(());
+    }
 
     let sets: Vec<Record> = if args.file.is_empty() {
         all_sets
@@ -63,10 +87,67 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             .collect()
     };
 
+    if args.check {
+        let (reports, duplicates) = check_all(&sets, &args.input_folder, &args.country, args.check_api).await;
+        let mut total_ok = 0;
+        let mut total_fail = 0;
+        for report in &reports {
+            if report.is_ok() {
+                total_ok += 1;
+                info!("OK   {} ({} cards)", report.file, report.actual_cards);
+            } else {
+                total_fail += 1;
+                warn!(
+                    "FAIL {} ({} cards, {} issues)",
+                    report.file,
+                    report.actual_cards,
+                    report.issues.len()
+                );
+                for issue in &report.issues {
+                    warn!("  - {}", issue);
+                }
+            }
+        }
+        println!();
+        println!(
+            "Summary: {} OK, {} FAIL, {} total playlists",
+            total_ok,
+            total_fail,
+            reports.len()
+        );
+        if !duplicates.is_empty() {
+            println!();
+            println!("Duplicates (same YT ID in multiple playlists):");
+            for (id, files) in &duplicates {
+                let unique: Vec<&str> = files.iter().map(|s| s.as_str()).collect();
+                println!("  {} -> {} files: {}", id, files.len(), unique.join(", "));
+            }
+        }
+        return Ok(());
+    }
+
     if args.validate {
         sets.clone()
             .into_par_iter()
-            .for_each(|record| check_set(&record.file, &args.input_folder));
+            .for_each(|record| {
+                let report = check_set(&record.file, &args.input_folder);
+                if !report.is_ok() {
+                    warn!(
+                        "FAIL {} ({} cards, {} issues)",
+                        report.file,
+                        report.actual_cards,
+                        report.issues.len()
+                    );
+                    for issue in &report.issues {
+                        warn!("  - {}", issue);
+                    }
+                }
+            });
+    }
+    if args.generate {
+        sets.clone()
+            .into_par_iter()
+            .for_each(|record| generate_hashes(&record.file, &args.input_folder, &output_folder));
     }
     if args.metadata || args.availability || args.update_urls {
         let checker = Checker::new();
@@ -83,7 +164,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             if args.metadata {
                 let n = checker.update_metadata(&mut parsed.songs).await?;
                 info!("Updated metadata for {n} songs");
-                parsed.write_songs_csv(&args.output_folder)?;
+                parsed.write_songs_csv(&output_folder)?;
             }
 
             if args.availability || args.update_urls {
@@ -103,7 +184,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                     }
                 }
 
-                parsed.write_songs_csv(&args.output_folder)?;
+                parsed.write_songs_csv(&output_folder)?;
             }
         }
     }
