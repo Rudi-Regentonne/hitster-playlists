@@ -21,7 +21,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 20,Have You Ever Seen The Rain,Creedence Clearwater Revival,1970,https://www.youtube.com/watch?v=u1V8YRJnr4Q,12ecfa49fb39684edfddc577ba6720c980ea78d401d37bacd77d0594e7af7ccc,Creedence Clearwater Revival - Have You Ever Seen The Rain (Official)
 21,I WANNA BE YOUR SLAVE,Måneskin,2021,https://www.youtube.com/watch?v=yOb9Xaug35M,0c57c6b813c5b5e2f73db6c44ca6ec55575f1cffa8b6f9162c5b85a8214dc6be,Måneskin - I WANNA BE YOUR SLAVE (Official Video)
 22,Loco Contigo (feat. J. Balvin & Tyga),DJ Snake J Balvin Tyga,2019,https://www.youtube.com/watch?v=zNl00mOSnJI,2e7811fe8b57df8e2cd514dde15159987435234f0e14ce4ee161e82aef71b0b3,"DJ Snake, J Balvin, Tyga - Loco Contigo"
-23,Lady Lay,Pierre Groscolas,2020,https://www.youtube.com/watch?v=ShIt7ZjkGU8,1d69bd073ccb11e27e14d9453154c399bb4b690cd8152c02bef25207e60be752,Pierre Groscolas - Lady lay (1974)
+23,Lady Lay,Pierre Groscolas,2020,https://www.youtube.com/watch?v=m-16c_GWYfo,69e75b6899bcd21e4303254334b6c52e352cf8eb74d4104c44dba927b65cbc11,Pierre Groscolas &quot;Lady Lay&quot; 👩‍🦳 | INA Chansons
 24,Havana (feat. Young Thug),Camila Cabello Young Thug,2018,https://www.youtube.com/watch?v=BQ0mxQXmLsk,ea3788738975a21bf583ccfac0ff7a131db99eea91162f7674476e00033c32be,Camila Cabello - Havana (Official Video) ft. Young Thug
 25,Stach Stach,Bratisla Boys,2002,https://www.youtube.com/watch?v=dguwagsajok,724857fc68026a68d35385aca43c5c0409495174c4e689fb4903d2b44bee8d27,Bratisla Boys - Stach Stach HD
 26,Sur un air latino,Lorie,2002,https://www.youtube.com/watch?v=XHGkGE6b850,386aac8ca0267cb499cfe838aaff55e8804cc0ce19f4cb83afd2f885275b4a61,Lorie - Sur un air latino (Clip officiel)
@@ -55,7 +55,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 54,Need You Tonight,INXS,1987,https://www.youtube.com/watch?v=F93ywiGMDnQ,a114b57f6b64293473d08435ddcc3e4a107d1c936a91c4bf44e32b7498258990,INXS - Need You Tonight (Official Music Video)
 55,Rosalie,Carlos,1993,https://www.youtube.com/watch?v=sqNUVg67l6Y,68819d283c07f879337ec370031b2326acbbafa30f333449f65f8e04167cae68,Carlos : Rosalie (Clip officiel)
 56,Balada - Ao Vivo,Gusttavo Lima,2011,https://www.youtube.com/watch?v=Z1ZKaR-9Kt4,42270ddbe45885a2822a633095304b6238e4e1dff039af6d294f504057cb979d,Gusttavo Lima - Balada (Tchê Tchê Rere) (Gusttavo Lima e Você - Ao Vivo)
-57,Satisfaction - Isak Original Extended,Benny Benassi The Biz,2003,https://www.youtube.com/watch?v=PMXGXMZYhbg,d22436f203cca481fece24ef91fa344973bc8c974a48af66dc00f8fc6d05a686,"Satisfaction (Benny Benassi Presents the Biz, Isak Original Extended)"
+57,Satisfaction - Isak Original Extended,Benny Benassi The Biz,2003,https://www.youtube.com/watch?v=Fwwj5nhYMfc,815e23e4217a50238309ce04286df6b590d1b92c629a5643f3c3f190e2e7a1c7,Satisfaction (Isak Extended Mix)
 58,Old Town Road - Remix,Lil Nas X Billy Ray Cyrus Mason Ramsey Young Thug,2019,https://www.youtube.com/watch?v=loSuMqwQA38,6e3aebada84c8cd057d8af5783170872bf9dbd6b808a7715ae6ec41a2e9d92b0,Lil Nas X & Billy Ray Cyrus feat. Young Thug & Mason Ramsey - Old Town Road (Remix) [Lyric Video]
 59,Everytime We Touch,Cascada,2010,https://www.youtube.com/watch?v=LjZ2zwXbta4,85927618ca54df9c1ab722f1baa6a90493f62ca955075b4e0c3a3a52ddc03cb6,Cascada - Everytime We Touch (Official Video)
 60,Con Calma,Daddy Yankee Snow,2019,https://www.youtube.com/watch?v=DiItGE3eAyQ,6ef2e3e75bef6d114a5448389d42897731f8a8a9f0b313d211558876338f092f,Daddy Yankee & Snow - Con Calma (Video Oficial)
@@ -141,7 +141,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 140,What's Up?,4 Non Blondes,1992,https://www.youtube.com/watch?v=6NXnxTNIWkc,7e536cf8f455b4c09007eb458e45db028c7594ca701d44242ca846b2c1062022,4 Non Blondes - What's Up (Official Music Video)
 141,Bleeding Love,Leona Lewis,2007,https://www.youtube.com/watch?v=Vzo-EL_62fQ,ece1234b53a0a664b5fa9eacd8ce28195a00670bbb7c0e18f001ec21b15f8614,Leona Lewis - Bleeding Love (US Version - Official Video)
 142,I Kissed A Girl,Katy Perry,2008,https://www.youtube.com/watch?v=tAp9BKosZXs,0f0fefea817ad8a82829198f9d70e732ed402686cfb6c33afbdad51cdbe6d9ec,Katy Perry - I Kissed A Girl (Official Music Video)
-143,SexyBack (feat. Timbaland),Justin Timberlake Timbaland,2006,https://www.youtube.com/watch?v=3gOHvDP_vCs,48ffe6124e4358da872ba2c68c8ded5aac4c55b0e11f83c75c97d40ddd8b8715,Justin Timberlake - SexyBack (Official Video) ft. Timbaland
+143,SexyBack (feat. Timbaland),Justin Timberlake Timbaland,2006,https://www.youtube.com/watch?v=Cg6IDiTqIUs,3fadcfaa6b741a278f55de6c29a33055f9cf262b06f805f0777c6af75b931e6e,Justin Timberlake - SexyBack (Lyrics) ft. Timbaland
 144,Stand By Me,Ben E. King,1962,https://www.youtube.com/watch?v=hwZNL7QVJjE,0732198e1751a89ff40e527c5281e97b7b70e81545efb921d4ec6d01525f90f9,Ben E. King - Stand By Me (Audio)
 145,Girlfriend - Radio Edit,Avril Lavigne,2007,https://www.youtube.com/watch?v=Bg59q4puhmg,b99428b9b0166cb5e06da307584d5aaa54cdf466e1d58af0a259460aeb0f770d,Avril Lavigne - Girlfriend (Official Video)
 146,I Shot The Sheriff,Eric Clapton,1974,https://www.youtube.com/watch?v=APWhx97QvxE,2efae5f6f942a0909a834666e7215cab6f22057ad0bf5fcc46cf1b8b007f9742,Eric Clapton - I Shot The Sheriff [Crossroads 2010] (Official Live Video)
@@ -286,7 +286,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 285,Believer,Imagine Dragons,2017,https://www.youtube.com/watch?v=7wtfhZwyrcc,0e5046a7b073a1864a74beb683a2603bb8b1eba71b9e92c3fb44453e3cf05955,Imagine Dragons - Believer (Official Music Video)
 286,Red Red Wine,UB40,1987,https://www.youtube.com/watch?v=zXt56MB-3vc,c5fc66f50c33ffa59e865aa8775e9b153c93b0f1219c4ab0878369740dd33259,UB40 - Red Red Wine (Official Video HD Remastered)
 287,Fancy,Iggy Azalea Charli xcx,2014,https://www.youtube.com/watch?v=O-zpOMYRi0w,df2ce5046161a76a1e882dccdba4cf1d3ae6271863e09f10ec58998a9903d53d,Iggy Azalea - Fancy ft. Charli XCX
-288,I'm a Slave 4 U,Britney Spears,2001,https://www.youtube.com/watch?v=Mzybwwf2HoQ,b4f1c435977158c61cff3630e80b37bc6e0e78e34ecf92c39c90f6d54a905136,Britney Spears - I'm A Slave 4 U (Official HD Video)
+288,I'm a Slave 4 U,Britney Spears,2001,https://www.youtube.com/watch?v=nlbaRmhR4Zs,c79db3f9ed7658cdf91e3f4385251828c19ba05345f6659c5d431592d7b97743,I&#39;m A Slave 4 U - Britney Spears (Lyrics) 🎵
 289,Syé bwa,Kassav',1987,https://www.youtube.com/watch?v=UFz7kFEp9vQ,d1ddba3f05b69ee77ff5dc83a3a705956e826e35db6fb92f9ef0ae4cd571d15d,Kassav   Sye Bwa
 290,Rock My Body,R3HAB INNA Sash!,2023,https://www.youtube.com/watch?v=aYCuEONIIDM,38cca743412bb081e4a86ed45f386b1db0826f6ee872c3afaa2ef8c61b600e43,"R3HAB, INNA, Sash! – Rock My Body (Official Music Video)"
 291,Infinity,Jaymes Young,2017,https://www.youtube.com/watch?v=PWqEPKduGm8,6db1d2747a0baa717b5577834a6d8a7b0ac7470bb4980ed356008decf2849281,Jaymes Young - Infinity [Official Audio]
@@ -298,12 +298,12 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 297,Just Can't Get Enough,Depeche Mode,1981,https://www.youtube.com/watch?v=_6FBfAQ-NDE,b04ccbd84332b1ab04db7abec2fd16ce2858a69d96f6d715f80bcf0ca04eb721,Depeche Mode - Just Can't Get Enough
 298,Livin' On A Prayer,Bon Jovi,1986,https://www.youtube.com/watch?v=lDK9QqIzhwk,0c0cfc65996ef02d05a701bf9757d8de1124a1f7c5b1791782cd61da890b12d6,Bon Jovi - Livin' On A Prayer
 299,Party In The U.S.A.,Miley Cyrus,2009,https://www.youtube.com/watch?v=M11SvDtPBhA,66836af46dba6406175e8640f8bf7caa1b5028102a69fcba42a9ddbbbaa14f4b,Miley Cyrus - Party In The U.S.A. (Official Video)
-300,Nah Neh Nah,Vaya Con Dios,1990,https://www.youtube.com/watch?v=7LUm-E4GPU8,ba0e8cd24c34b9bceab00e0665158a49a5920a0d13f55fac3c76617337f9a6c9,Vaya con dios - Nah neh nah
+300,Nah Neh Nah,Vaya Con Dios,1990,https://www.youtube.com/watch?v=hPXCwmZd9-o,e0fceb206a2de4e14a90d6ca63fc3f6439781637dcc36d670530c3231007e164,Nah Neh Nah
 301,About Damn Time,Lizzo,2022,https://www.youtube.com/watch?v=IXXxciRUMzE,e55e6d07ec7c9329166b0cf6b1fd1a469f2af1fa85905880b334066545893867,Lizzo - About Damn Time [Official Video]
 302,Don't Go Breaking My Heart,Elton John Kiki Dee,1975,https://www.youtube.com/watch?v=z0qW9P-uYfM,76b17b65ac76f0dd338b6405472d43e141ebb4766082d3bdec247a9204ab5c0f,"Elton John, Kiki Dee - Don't Go Breaking My Heart (with Kiki Dee)"
 303,Whole Lotta Love - 1990 Remaster,Led Zeppelin,1969,https://www.youtube.com/watch?v=oaSk5vnAVJ8,8163dd2807bce1664a405233b9a042df9fab687b704d8d9fbf3aa536fe281eec,Whole Lotta Love (Remaster)
 304,The Power Of Love,Huey Lewis & The News,2006,https://www.youtube.com/watch?v=wBl2QGAIx1s,f9fcda39b603781cce60f8292f0fa6d37a49792432769b55816d4e340c547929,Huey Lewis & The News - The Power Of Love (Official Music Video)
-305,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=1tLYYSofs3U,49afb8b6bd562cc8ab43b5e6b40b830bf752fb1d9f65c6d7cd1539e49f850671,Another One Bites The Dust (Remastered 2011)
+305,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 306,Mise au point,Jakie Quartz,1983,https://www.youtube.com/watch?v=Ro0pAP5LQoI,f53a0c8bd06bf27d81447f10be08bcd33722d36d0e50f350f715c84c34fa2548,Jakie Quartz - Mise au point
 307,September,Earth Wind & Fire,1978,https://www.youtube.com/watch?v=Gs069dndIYk,d66a6116f0650cdf3e489e097af0c87e7c3b2fcdf2aed5b6c26bf2fb70e82e45,"Earth, Wind & Fire - September (Official HD Video)"
 308,HandClap,Fitz and The Tantrums,2016,https://www.youtube.com/watch?v=Y2V6yjjPbX0,75429f7a67b77580b740496d5fdaeacddcac5dd24a53078ca5fb50860d45935b,Fitz and the Tantrums - HandClap [Official Video]

@@ -9,7 +9,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 147,Fais attention,Les BB,1988,https://www.youtube.com/watch?v=k3rV5uDvOBY,1df48f51cac259001ad89fb5d3fc3be9411dab2f84d7425b84805c1787aa43d9,Fais attention
 146,Turn Your Head Around,L'Assemblée - Dupuis,2007,https://www.youtube.com/watch?v=YZ8obdI6yo4,6c9a03da4e3592e6d95bc5e7b711c46ee875b4d51999d236b661ef54abb9d748,Turn Your Head Around (feat. Dupuis)
 145,Les sunlights des tropiques,Gilbert Montagné,2001,https://www.youtube.com/watch?v=sm54mSdUO6E,abf5b32974bed7cc41cbb4e394a383fef614417971d26e44ac54e7920483ef65,Les sunlights des tropiques
-144,J'lâche pas,Corbeau,1982,https://www.youtube.com/watch?v=0aJhz7LMIRY,ba12339f992603c9d35320c7f5c6473ca02760f5090824230039e631eb105f49,J'lâche pas
+144,J'lâche pas,Corbeau,1982,https://www.youtube.com/watch?v=1hiDiTrzv4k,f5a96039ea40c710c79517805db278c1a1fe10452f9560e01bdb8d75c07ffc06,Corbeau - J&#39;lâche pas (1981)
 143,J'veux pas qu'tu t'en ailles,William Cloutier - Claude Bégin,2025,https://www.youtube.com/watch?v=brTAEk4Zeig,2a6e2a60b4327c5f2e807672fac7d8a752db34c2fde76ec55576840dee393474,J'veux pas qu'tu t'en ailles
 142,Je survivrai,Michèle Richard,2000,https://www.youtube.com/watch?v=KGtvq8xJFRQ,d41b027c930a55de94ad5c2d3a7837baa0ab27da03e78cb8b3f321ef9c9ebd09,Je survivrai
 141,Printemps,Koriass,2024,https://www.youtube.com/watch?v=5qzIhAz6hQQ,435375a14f587022f10ec099adae01548775ced64692e957b9be4706087ee9c5,Printemps
@@ -62,7 +62,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 94,Espionne russe,Joseph Edgar,2014,https://www.youtube.com/watch?v=XpDI_rBj0KQ,a268b0386d4d5269ee12267dac3574adfa36c2b0e48bcca52dc77dba4cc6918e,Espionne russe
 93,Hey hey Lolita,Joel Denis,2000,https://www.youtube.com/watch?v=afzFsPenmiU,cc4ae779da00ba31a88f88016bbbed2408af21f89f7c9ac800a24a63c5daea3a,Hey hey Lolita
 92,Rainbow,Laurence Nerbonne,2024,https://www.youtube.com/watch?v=u0Lxt9gsqzE,a905c5053afea217b7a521250bafa3b789631f1f2d44d843fe6fdc77d4e02c51,Rainbow
-91,Dans chacun de mes silences,Marie-Élaine Thibert,2004,https://www.youtube.com/watch?v=9vYnBU5vskI,fb42ceb0fda9c49db636d92afcfb6a3ef73e1dff609b80ddf529204d878afac1,Dans chacun de mes silences
+91,Dans chacun de mes silences,Marie-Élaine Thibert,2004,https://www.youtube.com/watch?v=BH1I-BzEVMU,78f87ee70bc025b86f405b472be7ccaabbeb862809049638d8c6431026a64922,Dans chacun de mes silences
 90,Cette année-là,Claude François,2022,https://www.youtube.com/watch?v=ItQvCmmnF-A,63d288dcf653658da3d22f4742cc5a933072dfd11e9bd22fa56601dda7a09945,Cette année-là
 89,Si tu savais,Shy'm,2008,https://www.youtube.com/watch?v=0Ou8Qi2TV4s,56995fce01ace74dada61ac7af4e5d85b65d12f11d05728138ec4aa4026c130c,Si tu savais
 88,Emmenez-moi,Charles Aznavour,1967,https://www.youtube.com/watch?v=6lGqJqaE-so,93b5fff23374952df629a433f2d21ee6f1530ec7c118dc306ac9526aa7de8052,Emmenez-moi
@@ -84,7 +84,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 72,Le blues d'la métropole - Remastered,Beau Dommage,2008,https://www.youtube.com/watch?v=nwFbfue4B34,bcd90b8961fee91eb898a2f120e849c73dba86ac03a0e8e3dc7e43b232e93909,Le blues d'la métropole (2008 Digital Remaster)
 71,Si tu savais,Marie-Pierre Arthur,2012,https://www.youtube.com/watch?v=UeU76tXmGH0,7870ebdf12b80d6e0a6a1792ba08994af4fdc3309f8514368572d86af9885bd4,Si tu savais
 70,Je lève mon verre,William Deslauriers,2010,https://www.youtube.com/watch?v=23iU7kJnpRg,f5b512bc3c892ca3be60736fa079b9f1826127c812172f8a7d4159c55f45ab29,Je lève mon verre - William Deslauriers
-69,Les belles années,Vilain Pingouin,1986,https://www.youtube.com/watch?v=07L_oN439ss,bf8b3621d33d208723838ccb387c990fcabde33a62f81f95574f66d26eb3153e,Les belles années
+69,Les belles années,Vilain Pingouin,1986,https://www.youtube.com/watch?v=Hg9JUgxKMAY,0fdbb82a168b350e71d169f22b05f4a08147738b12e7a22550dfa5ff12ca0f18,Vilain Pingouin - Les belles années
 68,Ensemble,Corneille,2003,https://www.youtube.com/watch?v=MlpcxsTkUZM,af4fed45c0dea18ae50e9eb7aec30fdf31d7ef5c524de4a5f90a90c65b4d02c5,Ensemble
 67,J'oublie ma folie,Bruno Pelletier,1997,https://www.youtube.com/watch?v=6MInWUoDEsI,6f515346131fe4d1842dce78c1589b38ca9988ebc5418b17beb6adae586daba3,J'oublie ma folie
 66,Heureux d'un printemps,Paul Piché,2012,https://www.youtube.com/watch?v=BSoQQBWOvfk,b85e2b5d527c66078b332069c1a53bff3e5740320bbf29dffb229deaea170785,Heureux d'un printemps
@@ -122,13 +122,13 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 34,La Fête,Michel Fugain - Le Big Bazar,1973,https://www.youtube.com/watch?v=2ntZAcP7WAs,025941389dc219591729544a6772778b83748f27c6550f28352a4c1a184d6902,La Fête
 33,Piscine hors terre,Les Trois Accords,2022,https://www.youtube.com/watch?v=-1qoV9ccu54,0959cb190e76c016d54f372c2d4747e7995386ebdf0b151c724d0498f3e829e7,Piscine hors terre
 32,Parle-moi,Isabelle Boulay,2000,https://www.youtube.com/watch?v=fT8-fTm4iOc,ffbf2d54b2c31341f6e7a5cd66c59165ded92b84c91cf333f0d1dc13909983ec,Parle-moi
-31,À ma manière,Roxane Bruneau,2020,https://www.youtube.com/watch?v=mOgTQiPuINM,915bb438b22bb5334494cf52886ef46960ec550a901b261956d566a8a619a6c4,À ma manière
+31,À ma manière,Roxane Bruneau,2020,https://www.youtube.com/watch?v=2k153t34QUc,2742b1c552e04e1e0f128cbcb1c673ea601973c6f7ddb793d679e2092c70294a,[À ma manière] - Vidéoclip officiel | Roxane Bruneau
 30,Saisir Le Jour,Lara Fabian,1994,https://www.youtube.com/watch?v=1iSbowy8cus,10b7db00867838ac33076d3ae62b89cad0c87a8b86fd571893330308ed25f9ac,Saisir Le Jour
 29,Souvent longtemps énormément,Diane Tell,1982,https://www.youtube.com/watch?v=Ii2sd7ZmVp0,6695ff3d4546d6e7542b79aa150607ec60ffa566b291be1fba1465c617665d54,Souvent longtemps énormément
 28,Pourquoi faire aujourd'hui,Lisa LeBlanc,2022,https://www.youtube.com/watch?v=mf7YG8DSRl0,03908b595f450579d12253dc8cfb0c343ce015d83c932e7db895f4952cf48d96,Pourquoi faire aujourd'hui
 27,Fake Friends,Billie du Page,2024,https://www.youtube.com/watch?v=ZZJRcZFn0sk,3c8932b7845b6d6898af1555cd573f9909a1b63feab86ce5bac49e6b4a769a1d,Fake Friends
 26,Avant de me dire Adieu,Les Classels,1997,https://www.youtube.com/watch?v=C7UXE6vLvQY,1bdb46485f41e0f17e8858bb51a894a722b433d9667e59f60cb1bc68fd2d8819,Avant de me dire Adieu
-25,Tension Attention !,Daniel Lavoie,1999,https://www.youtube.com/watch?v=OY6Id-LzZ-U,ef787351139afc5749a6d3ac26ea18c41906e0b1024f5dbd247070818bf19ec0,Tension Attention !
+25,Tension Attention !,Daniel Lavoie,1999,https://www.youtube.com/watch?v=LRAwB4Nrybo,05c36eb3f1af343e39c32540a06756271e2dc8e40ac5814cd672121d31f46848,Daniel Lavoie - Tension attention
 24,Tu t’en iras,La Zarra,2021,https://www.youtube.com/watch?v=w5JwFvVcg1o,59f0d42ce67a35e6cc0896b826185a4e5426f6ecb8d021f65605be54861d9570,Tu t’en iras
 23,Je n't'aime plus,Mario Pelchat,2008,https://www.youtube.com/watch?v=Vw7g2Aeikts,9830ce256217f365d4c2e853f9da68a77a5251efdb232c78858655a4f41efaf9,Je n't'aime plus
 22,Les talons hauts,Robert Charlebois,2005,https://www.youtube.com/watch?v=SDcI3edEjBI,0ff536ab1c6034b955b98c24197738cbe489fb721cf54abf4ff0d22ca6cfd553,Les talons hauts
@@ -136,7 +136,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 20,Job steady,Zébulon,1994,https://www.youtube.com/watch?v=-B5RKtuhltI,019dff83bfe08dc27d5697d633a48b9e79199ff635b4e9fe05eefcd8329cf54b,Job steady
 19,Junkie de toi,Anik Jean,2005,https://www.youtube.com/watch?v=B1lRULr6q8A,b8474dc281cf3718bc489c288b654ed6db204fd2b68407c27f9b4a18f3e9a165,Junkie de toi
 18,Je Vis Pour Elle,Andrea Bocelli - Hélène Ségara,2007,https://www.youtube.com/watch?v=boW2ZgUKXbE,6ba306a01458359f868a2582f4a8bd66eac45e8717154c3b1eb982a368328902,Je Vis Pour Elle
-17,Repartir à zéro,Joe Bocan,1988,https://www.youtube.com/watch?v=huNuQbgl8ws,d6d3b4f6e0fececab73cddc21c0627908215f4e70038e154020afabeb0d3409d,Repartir à zéro
+17,Repartir à zéro,Joe Bocan,1988,https://www.youtube.com/watch?v=eVFvFEUgMsw,2794b7f26b04440b56c7f7862f347acd7ceb6d012886c9a422bf92b1d8998ebe,Repartir à zéro - Joe Bocan
 16,Semi-route Semi-trail,Sara Dufour,2019,https://www.youtube.com/watch?v=mBKj1Af7qPY,a74966835812598c2bd7b8877b4b14798b0697d0a280c51e3210c8968b8cea93,Semi-route Semi-trail
 15,Nous autres,2Frères,2019,https://www.youtube.com/watch?v=n_e4AXAJKx0,ca823f8ad3881d3c38e9a4263539f18469d41fda861e15ba59d3ecc05169b748,Nous autres
 14,Casser la table,Salebarbes,2023,https://www.youtube.com/watch?v=XREq-fsdu9Y,029cb5a2bf6a3bbc6184f6d154c6d77843da2858c309255a738e6f6a47b3cb84,Casser la table

@@ -98,7 +98,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 324,Het Is Al Laat Toch,Racoon,2020,https://www.youtube.com/watch?v=9EAAOFn9T00,c2ed24362e90670b3fbd2e3fc51586da02bc6a86936775459a53e8c304387ee8,Het Is Al Laat Toch
 323,FRIENDS,Marshmello - Anne-Marie,2018,https://www.youtube.com/watch?v=UgM1RTch8Rw,0fe403818479e73da5e3a3fc1cc2e34891909925041d21ac50750cb418c6dacb,FRIENDS
 322,Little Bit of Love,Tom Grennan,2021,https://www.youtube.com/watch?v=zWgyO58L4Ks,c7b4c0ed9ef1994c8ef400a4f6edc1e439461c11c1fd6f2d161b489965fad0ff,Little Bit of Love
-321,Save The World,Swedish House Mafia,2011,https://www.youtube.com/watch?v=9TJGY8_22Kk,18fe13e3e3788f1327bbf88f8067202860283e9279831841c971846aee1990c4,Save The World
+321,Save The World,Swedish House Mafia,2011,https://www.youtube.com/watch?v=Jh-pHDQmPcA,6f795bdbff59e17ba0b284da6aa2f8500d14b5b01877d2b93a91b00dd38ddf33,Save The World
 320,Three Days In A Row,Anouk,2013,https://www.youtube.com/watch?v=A5PZfUkAI3I,125a3985ed310f3288b36c68c5beb1b1d9e23e67043176a0f9597f0b77030093,Three Days In A Row
 319,Try Again,Chef'Special,2017,https://www.youtube.com/watch?v=L-ePW3Fx8Kk,9a04060821829283ba5e688c33798e635a6597389f9ee0ee820a9f285a3b9f10,Try Again
 318,The Nights,Avicii,2014,https://www.youtube.com/watch?v=W4C-NEWrnSQ,00010b154a55164360a7a5c05c01da13127cd4a3b289dbf474aa4007806a41b5,The Nights
@@ -107,7 +107,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 315,In The Stars,Benson Boone,2024,https://www.youtube.com/watch?v=IESmnavb5wY,fb8cbf253cb2212f04fcd2366e77a68a5e145798387ef66ac8d8ed8961e3ae70,In The Stars
 314,Next To Me,Ilse DeLange,2010,https://www.youtube.com/watch?v=hW2D5ZGgWxc,9978fc72bfe80982bae91435f977d2116bd435d5771d94756ca177802f9c7bba,Next To Me
 313,Drag Me Down,One Direction,2015,https://www.youtube.com/watch?v=TN5Ye9pQhlM,1f0921ec10a816a6861d2451700560c1d943208214d6fff4f7271b7af2bec5e8,Drag Me Down
-312,Grijs,Jaap Reesema - Beste Zangers,2022,https://www.youtube.com/watch?v=9qMaqkyFF-I,63b5696ce15b6e16e0315599a4254c6d32262073f231adfbed884acf69c6fb3c,Grijs
+312,Grijs,Jaap Reesema - Beste Zangers,2022,https://www.youtube.com/watch?v=nTd4ODXfvSE,c86385096e1df20cbdf0fccbf474cdfae4ca22fb867170936f0f3aa2efab4547,Jaap Reesema - Grijs | Beste Zangers 2022
 311,IDGAF,Dua Lipa,2017,https://www.youtube.com/watch?v=j6jA6dCCToQ,e62b7b996f1131d599edca22d9b58c3d9481de47c21c12098d85e4c629f9402c,IDGAF
 310,Do Or Die,Jonna Fraser - Broederliefde,2016,https://www.youtube.com/watch?v=Ugg84QAZ4yA,4230641fed344f68733cd4301f6d1919d7f8d10f3a33019916c6c2e9392d425f,Do Or Die
 309,Hypnotized,Purple Disco Machine - Sophie and the Giants,2020,https://www.youtube.com/watch?v=8B0QJqzeAbc,66f7bae3af8707be0af4db9d752893ee64123e9497b49bdcfae23957ea05bd51,Hypnotized
@@ -248,7 +248,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 174,Let Me Blow Ya Mind,Eve - Gwen Stefani,2001,https://www.youtube.com/watch?v=5EPJgyX7rvI,28d4631b891b4a5bfea561fea0588be3bd22a56c9c2bb284f457a268f7558aca,Let Me Blow Ya Mind
 173,Calling Out Your Name (Ruby),Rene Froger,2010,https://www.youtube.com/watch?v=mVWTk00C5-Q,be36aaff51dd6fec064421f01c22af33de435bb413306f3d58ae2b4271dd6f5b,Calling Out Your Name (Ruby)
 172,Shiny Happy People,R.E.M.,1991,https://www.youtube.com/watch?v=nsI2BdCmoCA,32b6fdb19854981b39d68f007b8c2291eaa103b1f667c8a77aa392cc01be0c6d,Shiny Happy People
-171,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=5-Nkknmx44Q,1bb99deb120df07e41c7fccc84dd28bcf2fe891cb25d7a09f4213226d95a29bd,That's The Way Love Goes
+171,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=2b_KfAGiglc,ce8daf3da6708ff5c23e8cd441016b01d4a33153a887261311432026f9c941bf,Janet Jackson - That&#39;s The Way Love Goes
 170,Smooth Criminal - 2012 Remaster,Michael Jackson,1987,https://www.youtube.com/watch?v=XzNWRmqibNE,e507c30170a754692d173039ac55797e038a8e1635cbc4d1108f2c63114746ed,Smooth Criminal (2012 Remaster)
 169,Truly Madly Deeply,Savage Garden,1997,https://www.youtube.com/watch?v=5lGqXIiDxFM,b703bf3859f031e7cee1d47647bfbb5d0462e8b4113a84f1ea1b3ed9e640974c,Truly Madly Deeply
 168,I Wanna Be the Only One (feat. Bebe Winans),Eternal - Bebe Winans,1997,https://www.youtube.com/watch?v=IHNPlhUcpi4,8b83466d4ff54082a4007a7dcd34c6d2e1e33123c8afa31772068a07a1201d5c,I Wanna Be the Only One (feat. Bebe Winans)
@@ -303,7 +303,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 119,Take It Easy - 2013 Remaster,Eagles,1972,https://www.youtube.com/watch?v=32Oc2d_3yEk,80009b2e6b11048ef712f02a9ad0fd318d3d4b722aefa560e76b6d997790d18b,Take It Easy (2013 Remaster)
 118,Love Her Madly,The Doors,1971,https://www.youtube.com/watch?v=5iqfXaGliq8,9c9cd06ea1076bf39d8fed811572988ed06e139fb34ba54955229bc3aa99a64a,Love Her Madly
 117,Under the Boardwalk,The Drifters,1964,https://www.youtube.com/watch?v=PSddD6w5SKc,12400d92e622a4b9d3666bf492bc016ff77c79b1cb111a91a48b7fb71f598411,Under the Boardwalk
-116,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+116,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 115,Candle In The Wind - Remastered 2014,Elton John,1973,https://www.youtube.com/watch?v=MYU3F8uUGiw,f6a8379f1b146b5b512c69180128e5d2b79da77a1176ed0eb7c5e1fc00be983e,Candle In The Wind (Remastered 2014)
 114,I'm Every Woman,Chaka Khan,1996,https://www.youtube.com/watch?v=IzUIpOr1ssM,e6a825a8acfee807fe7efdc0fd22667f69f05d9a9d6566f9429064269b2cfac2,I'm Every Woman
 113,Roxanne,The Police,1978,https://www.youtube.com/watch?v=fZheUzgIFEk,ffc616b2d13992a17b709a08beb614d84926d2e59721d75daa6ac2a48856e949,Roxanne
@@ -319,7 +319,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 103,Rags to Riches,Tony Bennett,2012,https://www.youtube.com/watch?v=rEScWRbJUC4,5f7725e45e5a4a09b91741907a7853c4557c4c42e7abf618235d7a80bd579310,Rags to Riches
 102,Rock 'n' Roll High School - 2002 Remaster,Ramones,1980,https://www.youtube.com/watch?v=vSkQEoZngyc,1e4e84690ddc09f0d343813e3c572ab6ed466f75dc17445bc49c3123656bd588,Rock 'n' Roll High School (2002 Remaster)
 101,Hot Love - A Side,T. Rex,1971,https://www.youtube.com/watch?v=62rnZdwVJ0E,7a49372ee245cff784e19c0af89187637375200bd7197d63270b1ccd2f43e7bb,Hot Love
-100,Go Your Own Way - 2004 Remaster,Fleetwood Mac,1977,https://www.youtube.com/watch?v=W-AMl3VTP9I,c21a11e0ebad94f2b75775f86ba53afda6a7a5835f017363590d4becd69ad574,Go Your Own Way (2004 Remaster)
+100,Go Your Own Way - 2004 Remaster,Fleetwood Mac,1977,https://www.youtube.com/watch?v=Fz8oX5JCuLA,e10d1017b1d6e3a27d0a1582fb1b56e2568b2113c6c6ea75acfa1bd987bf8c1d,Go Your Own Way (2018 Remaster)
 99,Two Tribes,Frankie Goes To Hollywood,1984,https://www.youtube.com/watch?v=0NBw9LohMKQ,965dd3fb66359305f7629b05161f8f016ea4876b11b7531c5216d6aa2df1427e,Two Tribes
 98,Zeg Maar Niets Meer,Andre Hazes,1981,https://www.youtube.com/watch?v=bz0DkGON3fc,e658bc1f8e2373c40122ea4d4d16ecfa48f9c4e1ba29753bc0c7a04c548c470e,Zeg Maar Niets Meer
 97,Ain't No Sunshine,Bill Withers,1971,https://www.youtube.com/watch?v=8jjbhrR15Y8,b003fe039324f5261988fa91a4ddc9590f2f1fa41ed6d53a64358e24bade086b,Ain't No Sunshine
@@ -373,7 +373,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 49,Malle Babbe,Rob De Nijs,1973,https://www.youtube.com/watch?v=9TVqzTiDWvs,0ca6dc42f558d974ad747037ec5a3847e7a354916b39541a51f22fc6cfbf2e45,Malle Babbe
 48,Pa,Doe Maar,2008,https://www.youtube.com/watch?v=W6OLczIXnvQ,80c232e22600fe2959c15fb1fdbe62922ef4bc954c254fd15f7fd2ecf171490c,Pa
 47,Our House,"Crosby, Stills, Nash & Young",1970,https://www.youtube.com/watch?v=tKYjUn-SBcg,0cb8d5b53a331d30b6b3493cd27fedc326c861ec8efd1e9b819beb52613e6851,Our House
-46,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=T358p-F4HRs,8a048d01529eaf6d622254f2e2950a99232c67f004354d745d3f21746ee6026e,We Are The Champions (Remastered 2011)
+46,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=04854XqcfCY,6cdd33de5038026e1e1cc24283de9be7b96e425d7ff63e2fdd9b4a85a0348545,Queen - We Are The Champions (Official Video Remastered)
 45,I Say a Little Prayer,Dionne Warwick,1967,https://www.youtube.com/watch?v=dsTEsKw8a4A,53da90d5d3eaff64c2dda91acec1ec1b6db236f29e32eb9d7e69e8502ad7109b,I Say a Little Prayer
 44,Livin' Thing,Electric Light Orchestra,1976,https://www.youtube.com/watch?v=Zl9o1QWHXko,bc27f21c58332c1a8659f787617e741cd6bd7e5dc486cea10677ce83049f9834,Livin' Thing
 43,Gold,Spandau Ballet,2000,https://www.youtube.com/watch?v=3VYgLmHIbls,fe7f6a3d1d4cff72d94e2a6ff0837a2d04dc7496aa88619ac51d894fe9ab6e18,Gold

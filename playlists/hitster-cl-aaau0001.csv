@@ -53,7 +53,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 257,Ya No Vuelvas (Versión Cuarteto),Luck Ra - La K'onga - Ke Personajes,2022,https://www.youtube.com/watch?v=vfj3T7XH8IE,87f1937c5c47c41a274d9a8498d1542eb9c1da9bf9bfe08ef85562dbf0d06e74,Ya No Vuelvas (Versión Cuarteto)
 256,In the End,Linkin Park,2000,https://www.youtube.com/watch?v=KFA1hM91ffo,ac3d796e55cf9103a5398a6a134608281e01b9745c28180e614ea6fae5834cfe,In the End
 255,Jamming,Bob Marley & The Wailers,2002,https://www.youtube.com/watch?v=6pyGqaHaqAA,ed952390699db559e0b40d12c188f1365ba76fb41153eeb5ab902325eabb686b,Jamming
-254,Gitana (feat. Bryartz),Pablo Chill-E - Bryartz,2024,https://www.youtube.com/watch?v=D7pOCBrLMWk,d893a679efd7a348d5715b4615c6a22b118e7060c1e2a1143fa6da43ab1f89f5,Gitana (feat. Bryartz)
+254,Gitana (feat. Bryartz),Pablo Chill-E - Bryartz,2024,https://www.youtube.com/watch?v=1TzSr77rvTs,5986e413dd7b6fcf5aa5cd629171593d84cd20614bf03fbd50fd36bcc3162cbd,Pablo Chill-E - GITANA ft Bryartz
 253,VAMOS AL PARTY,Benja Valencia - Lyon la f - SINAKA - Kennat,2026,https://www.youtube.com/watch?v=1NUkoDnTjDU,bb1b6f9fc2fbbf23674fbeb71fc03443b339738a157981e58b0d9af72cf470ec,VAMOS AL PARTY
 252,Dame Luz,Nicole,1994,https://www.youtube.com/watch?v=VqeySbUrta4,9655074517336b34ab53082e64ae8248f56d2c65958064cb0abba05c6eddc87a,Dame Luz
 251,4 Minutes (feat. Justin Timberlake and Timbaland),Madonna - Justin Timberlake - Timbaland,2008,https://www.youtube.com/watch?v=Cp4Ku-7jXh8,8dec5c4ebafa818399a70adf0dfe0c6d86bfdd9982e9772cb8404b56c76b1473,4 Minutes (feat. Justin Timberlake and Timbaland)
@@ -136,7 +136,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 174,Thinking out Loud,Ed Sheeran,2014,https://www.youtube.com/watch?v=fdz_cabS9BU,f0b534f1689ccf3ce0826d435b941cc64d4044af274e090690f328423b8e4a93,Thinking out Loud
 173,Has Sabido Sufrir,Electrodomesticos,2004,https://www.youtube.com/watch?v=HvOpgwNZ_OE,dc150d3d0f7523a57d51ba3d6c1ded880e17e732f8e0e895298ebcba4b230727,Has Sabido Sufrir
 172,Eres el Fin del Mundo,Paolo Meneguzzi,1997,https://www.youtube.com/watch?v=C2zYDPagUlM,2ac7aec704a6f8f1b8e29b31ff3e3a2b56a0212566e76391397da8b2f023c171,Eres el Fin del Mundo
-171,Simetría,Ases Falsos,2014,https://www.youtube.com/watch?v=_wsGt03s2dM,0db3392afcfc71c703c2fddc19d75f96334878d3367e701393584f0eeeacd13b,Simetría
+171,Simetría,Ases Falsos,2014,https://www.youtube.com/watch?v=fVDDzUx7AfM,19959395bfa8fb9eecce95e721d2d673a2d4dafcf78cb71cdd6ff373e377344d,Ases Falsos - Simetría
 170,La Bicicleta,Carlos Vives - Shakira,2017,https://www.youtube.com/watch?v=X2yOPS3FabE,be24272776067a0bcefd3f7ca692c5064ed9be74d2d1c1b319e620c4474b3b09,La Bicicleta
 169,Nada Fue Un Error - Live In Spain / 2005,Coti - Paulina Rubio - Julieta Venegas,2005,https://www.youtube.com/watch?v=5wnzSkfR2Ec,9e52df8eefd5883816003b112c9d37c975161de1bc88369fa463ec9558a3f2ce,Nada Fue Un Error (Live In Spain / 2005)
 168,Dónde Están los Ladrones,Shakira,1998,https://www.youtube.com/watch?v=TX2vFXhFtNY,41d9a50f36f1f172264829be8d585f6997f9774937695e388e2c0c42e23d9302,Dónde Están los Ladrones
@@ -171,7 +171,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 139,The Kids Aren't Alright,The Offspring,1998,https://www.youtube.com/watch?v=-uQi0vJK9lk,411edc2ee82511936c2928f16b588cf02dcc60bc5eeb2d7408a26897e517a3e5,The Kids Aren't Alright
 138,no tiene sentido,Beéle,2025,https://www.youtube.com/watch?v=4euOs3qqcmE,07533a57e13f8ac2453dcc765e4bceffa09d6dd0d2a0bbd66a452001ddbb2cd8,no tiene sentido
 137,Inocencia en Tus Ojos,Psycho,1992,https://www.youtube.com/watch?v=o6zXM8KqhVw,0b298ba7cfd179199e9bc0b569df4a83c0dc3d114d049677fe36e7248dacee8d,Inocencia en Tus Ojos
-136,Bailan Sin Cesar,31 Minutos - Latidos Latinos Unidos Emergentes Hip-Hop Hermanos Brothers,2003,https://www.youtube.com/watch?v=YOjTKt1cwHA,4710ca7c24e6bcc635bb15ee0c42a4ddd310fff5327d426e9bd1e6c36e43fad6,Bailan Sin Cesar
+136,Bailan Sin Cesar,31 Minutos - Latidos Latinos Unidos Emergentes Hip-Hop Hermanos Brothers,2003,https://www.youtube.com/watch?v=VXTq_5H2WSI,5edc38b34cb1fe204261b2fdc55155f0cb826055366d2aebc1775aa18907559a,31 minutos - LLUEHHHB - Bailan sin cesar
 135,Antonia,Gondwana,2000,https://www.youtube.com/watch?v=tUtcEOY7z_k,1e868b2b28d6d146969a9d18ab1c8097651edc8809f747e63e35f42afc83186f,Antonia
 134,Locura Espacial,Chancho En Piedra,1998,https://www.youtube.com/watch?v=1KMikzqzJsw,12eb90efb932579976cb4b8c292f1cc1e7affdbead64152d6d30103bcd981ddb,Locura Espacial
 133,"Sorri, Sou Rei (feat. Claudia Leitte)",Natiruts - Claudia Leitte,2009,https://www.youtube.com/watch?v=8Xv6FZ_6V60,cbf2a611300dad7d11fbee34643e79e8dd435a68be976616383b01bbd02b70a9,"Sorri, Sou Rei"
@@ -215,7 +215,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 95,"I Don't Want to Miss a Thing - From ""Armageddon"" Soundtrack",Aerosmith,1998,https://www.youtube.com/watch?v=GLFp_C0Zi3M,7c5e469da1d969ce27a5700032078ac1d5be76cbd7820f3d4c0266bf34a68c9e,"I Don't Want to Miss a Thing (From ""Armageddon"" Soundtrack)"
 94,Quiero Paz,Eduardo Gatti,1982,https://www.youtube.com/watch?v=j7tbjLWnnkY,2bd521736dc9b17601bf8cd92a2521945e0b774428af8b56cf7a616c6fd84a42,Quiero Paz
 93,Congelao,Cachureos,2016,https://www.youtube.com/watch?v=4DMwfB_-1D4,843d6b8f5fd6ff246b6bbdeb92596f23d59a36ab70f358413f507cfac535c0fa,cachureos 1995 video clip congelao (version verano)
-92,Chica Eléctrica,La Pozze Latina,1999,https://www.youtube.com/watch?v=_iMUhwX53EY,222d53d5778e94e1995dafc5ae0e2874400d5b0ce32af65a26d9e576713c57db,Chica Eléctrica
+92,Chica Eléctrica,La Pozze Latina,1999,https://www.youtube.com/watch?v=bEbsNODV1AU,a0d4086e67ebcfdf6d3f9da6448161786614b66158fcaf5baf189c9fb24784a5,Chica Eléctrica
 91,Huellas,Joe Vasconcellos,1995,https://www.youtube.com/watch?v=p72OSfV2dPc,d61dc0ee7f3e511da6f573060b3ce29882e41702e470a759d877bd34fcf1c9a9,Huellas
 90,Piensa,Los Red Juniors,2022,https://www.youtube.com/watch?v=DLfb07pRBWs,7b14c79433f5ade465c33f3ecf1b2b1616f685254548aa7296332adb5d143bf6,Piensa
 89,Entra en Mi Vida,Sin Bandera,2007,https://www.youtube.com/watch?v=8ZjCaxt565s,3811ec59262ca2862013862813a3992ae0180faaf8a32c8d1faa4a44e9a53564,Entra en Mi Vida
@@ -233,7 +233,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 77,ULTRA SOLO,Polimá Westcoast - Pailita,2022,https://www.youtube.com/watch?v=zv5m12M3MVY,adaf3e6e2a4f0011e640963545b9ce3ee2e9b68a475b1e63927bd7926eaa2a77,ULTRA SOLO
 76,Guen Dar Con la Refaloza! - Resbalosa o Refaloza - Danza Popular,Margot Loyola,1956,https://www.youtube.com/watch?v=CIUPT2NJP4g,5650d8ed67ec009c9be1a86c32a9185d4e13e146cc3728e1cc5b80a0e3cb7bc8,Guen Dar Con la Refaloza! (Resbalosa o Refaloza - Danza Popular)
 75,Hay Un Limite,Aleste,1993,https://www.youtube.com/watch?v=Xm-4XBryOR0,2452d2f3e8c337aedbf96e7487bf0a9ed8a4732980a242e27e46d2cc7d58d3ec,Hay Un Limite
-74,Gracias a la vida,Violeta Parra,2023,https://www.youtube.com/watch?v=Y5KZSlUxBi8,0d78226c8044def58983f56b3766d5ea9a780cb7cc089c9b539161ed150e2758,Gracias a la vida
+74,Gracias a la vida,Violeta Parra,2023,https://www.youtube.com/watch?v=w67-hlaUSIs,f912ca6770d5c53f4324f73dc17f70bdb6234fc10c083fedc84e41b731bc16eb,Violeta Parra &quot;Gracias a la vida&quot;
 73,En Todas las Esquinas,Congreso,1989,https://www.youtube.com/watch?v=BBBXNT-eDK0,b250b9c1c30fc6394a630c43d9d512f74076e203f12a5d26a0670e05855aecc7,En Todas las Esquinas
 72,Sugar,Maroon 5,2014,https://www.youtube.com/watch?v=-y5mcsX3FZQ,0f7fe6c516669eae51aa9ce1a8c121528fe94a4a9ec89c997ad0f5c0a61060b6,Sugar
 71,Bailando - Spanish Version,Enrique Iglesias - Descemer Bueno - Gente De Zona,2019,https://www.youtube.com/watch?v=OXMvuc54CzI,d3da22afd790d699db801a9627cc16a8bd13a36a8bc50d70acc75eab4de89cca,Bailando (Spanish Version)
@@ -245,13 +245,13 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 65,Más De La Mitad,Cami,2018,https://www.youtube.com/watch?v=PG962bEXQss,00397e44dda34d4db5b11f654b98db18193119b25f880bfab3a15c6f0c19485c,Más De La Mitad
 64,Sweet Child O' Mine,Guns N' Roses,1987,https://www.youtube.com/watch?v=oMfMUfgjiLg,56d9114232c1b93ec650f49d7417276a87e561755c59b39ecdce93428aaaa438,Sweet Child O' Mine
 63,El Hombre Que Yo Amo,Myriam Hernandez,1988,https://www.youtube.com/watch?v=h5zVQ7_P8iY,1a78edebe5c6b1aee5da7fc71ee98cef4fdf614cc1448f34a34e6ceda0292721,El Hombre Que Yo Amo
-62,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+62,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 61,"Maniac - From ""Flashdance""",Michael Sembello,2025,https://www.youtube.com/watch?v=6GCNUeTFSbA,f414ed779bcaeee0a3db7f9b82bddad986fb92182640e30ed797c20e1c0809a3,Maniac
 60,No Te Enamores,Paloma Mami,2018,https://www.youtube.com/watch?v=8ZMYa235Rl4,9dfdf7ebcbb8d9299a474fcd3d0c67a29c8dc9499900a75c7dce5322c80b3c07,No Te Enamores
 59,Boulevard of Broken Dreams,Green Day,2017,https://www.youtube.com/watch?v=Ov44tivrp7g,7fc2cad566decda2e2423fed9842f3a720ec3a485162c9feab154f3dc8b2593e,Boulevard of Broken Dreams
 58,El Gil De Tu Ex,Santaferia,2017,https://www.youtube.com/watch?v=T4MVNc2E5Qc,04b4dbed08e2772092f7eccac5802260c7a97bc8f9b012d2f2cfe64125f080b0,El Gil De Tu Ex
 57,Namorar Pelado (Beijo Na Boca),Axe Bahia,2002,https://www.youtube.com/watch?v=r-AurVaqcvg,ee134d84282c82a5b3d8f22fbdccfecf7eec73e733dc0bab51cc066f116ae1c8,Namorar Pelado (Beijo Na Boca)
-56,Danza Kuduro,Don Omar - Lucenzo,2010,https://www.youtube.com/watch?v=FqmVq4TrvxY,33da779d3ec180cb8ab784b9a0d2e3e7a4c3660cc239995a7e9d7dc7de142193,Danza Kuduro
+56,Danza Kuduro,Don Omar - Lucenzo,2010,https://www.youtube.com/watch?v=71sqkgaUncI,3359f835b877a200f9e7741614ec7bcef985375a68e421d208e6b841b67ddb6b,Lucenzo And Don Omar Danza Kuduro
 55,Ojalá,Silvio Rodríguez,1978,https://www.youtube.com/watch?v=zsg3Fdy7Kh0,cfb06fa83fea8b38c452123e827c892bf2b984f414b4729fa998f6bc894d2b16,Ojalá
 54,With Or Without You,U2,1998,https://www.youtube.com/watch?v=6Q2mFw4VYBo,24c7969d3099b27bd6e76144ff2b739232b99e7ab193f86b730b46b7b27ac4ae,With Or Without You
 53,Amor Completo,Mon Laferte,2015,https://www.youtube.com/watch?v=CzAwMiNfXAA,3bb1329ab8a9783cccff82b3fe8e5bb5090f923d7bed9586320c6cf088b228cb,Amor Completo

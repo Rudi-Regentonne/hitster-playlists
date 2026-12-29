@@ -23,7 +23,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 287,Kedvesem,ByeAlex,2013,https://www.youtube.com/watch?v=BSqXqfwV0lM,d0ea5ecd005baa2da45f2ee25911ec9d7eb4b8e28d29a4ed7af555fd54edca48,Kedvesem
 286,Part-Time Lover,Stevie Wonder,1985,https://www.youtube.com/watch?v=bgmMpT_m-t4,c156ab6ca4010802d007edd489f1a03dfb75c65c90bf194f222d492ad1dea386,Part-Time Lover
 285,Csak Állj Mellém!,Rácz Gergő,2015,https://www.youtube.com/watch?v=u0L7kJAgQBY,6663a3d7e891317b2823d7e33a5421091b4de2870963c7639d6040898cd45f92,Csak Állj Mellém!
-284,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=bdf_ll68Z8o,75873239e35a1b8a31d8da29555efcd69b4238792fc7f4254bb3b71b53e4de2f,Another One Bites The Dust (Remastered 2011)
+284,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 283,Minden Tévedésem,Soulwave - Szakács Gergő,2019,https://www.youtube.com/watch?v=jBuWiH72FSI,9f8829cc5fd73cd8d3d23652aa1481815574b51d1b3c70c2a1722659d11adbef,Minden Tévedésem
 282,Csokko,ByeAlex és a Slepp,2023,https://www.youtube.com/watch?v=_syXTjA_R6s,9bd6a3ac04a406a7917e2bdb1d5fca62d6b059aea60c4dbc0ec81aa03b003d2f,Csokko
 281,Reptér,Korda György,2005,https://www.youtube.com/watch?v=g2dXcQx9hXw,fddbadb332f58ddbafc2af73c00e260a52a421e58fb919b6bf0adb597d81a81a,Reptér
@@ -208,10 +208,10 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 102,Mindenhol,Szinetár Dóra,1991,https://www.youtube.com/watch?v=kfc4m4iCAPc,d6200cb0cd0ef61ff3bae4dc4476777801b13fb06b338c498b4ad301f8472f19,Mindenhol
 101,Whistle,Flo Rida,2012,https://www.youtube.com/watch?v=6Y24X4oTQLA,0d2dfecf33e5d108049c0148ac9d182be370fe6e0c4acbfa75267aec847f41eb,Whistle
 100,Because the Night,Patti Smith,1978,https://www.youtube.com/watch?v=wDlKTQ3Ig7A,d6132dada9a2cb8e079a979c6497f0697103197a70a5780e55339a0dae98a0cb,Because the Night
-99,Satisfaction - Original Mix,Benny Benassi - The Biz,2012,https://www.youtube.com/watch?v=PMXGXMZYhbg,eaae15b0230e79ed475b8fb478133b74740b0197e0c277f82a2837437cb6364b,"Satisfaction (Benny Benassi Presents the Biz, Isak Original Extended)"
+99,Satisfaction - Original Mix,Benny Benassi - The Biz,2012,https://www.youtube.com/watch?v=Fwwj5nhYMfc,9466a84da0bd15813a6bf1cba0f6008b4810dd2c268fb57e1429c3a8339f8d1d,Satisfaction (Isak Extended Mix)
 98,"These Days (feat. Jess Glynne, Macklemore & Dan Caplen)",Rudimental - Jess Glynne - Macklemore - Dan Caplen,2019,https://www.youtube.com/watch?v=v9I83RpXZ3o,7c27612c5ee8e7e0155ebba7857b662a5217d36f4ca8e1b50a97d4618ea1781f,"These Days (feat. Jess Glynne, Macklemore & Dan Caplen)"
 97,Rock DJ,Robbie Williams,2000,https://www.youtube.com/watch?v=GPa8mjPq03Q,d74ddd49a11a450d367d07aa18f06849997c270fbf1d4f2690ba5e347e609909,Rock DJ
-96,Seven Nation Army,The White Stripes,2003,https://www.youtube.com/watch?v=RDuzszjrdcc,13ba6e0110c1304d28b0b29a6c377def5828645c16fcf1017aa611cb11d8d6fc,Seven Nation Army
+96,Seven Nation Army,The White Stripes,2003,https://www.youtube.com/watch?v=0J2QdDbelmY,a746acd314616527c453c3e2fcec485ad1646b34f87f9e1e1cc03bd00ce16b46,The White Stripes - Seven Nation Army (Official Music Video)
 95,Dübörög a ház,Emergency House,1995,https://www.youtube.com/watch?v=6dlbNZxniZk,4ed260afd264dc535dbc931387be658d7d8e66c9488029754f0bf5ebc2340c0c,Dübörög a ház
 94,Álmodtam egy világot,EDDA Művek,1994,https://www.youtube.com/watch?v=jBzc6_LH74o,ba64c645c99fc135b47fbc7c37ea321a5846bd5861275b959c1d2678b81206ca,Álmodtam egy világot
 93,Hogyan tudnék élni nélküled,Demjen Ferenc,1997,https://www.youtube.com/watch?v=ArYUwr4vS1c,36e06e79991bd7baa829b1ed2a99e232bacf54330baea94f39d2a0a9234abeef,Hogyan tudnék élni nélküled
@@ -255,7 +255,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 55,I Will Survive - Single Version,Gloria Gaynor,2000,https://www.youtube.com/watch?v=HveSzmPyTlc,3f6559edf843101fdd4178e0cb73b739938a04d43be347bf2bb141072a9ff19c,I Will Survive (Single Version)
 54,Axel F,Harold Faltermeyer,1988,https://www.youtube.com/watch?v=pY7nCILCKN4,35cabbe07f0b9edaf1e5eedd9329112c863270c829434bfd51ab70389d3c53f0,"Axel F (From ""Beverly Hills Cop"" Soundtrack)"
 53,Fancy,Iggy Azalea - Charli xcx,2014,https://www.youtube.com/watch?v=u9Tqn3wORfI,e52fb3f67b8caa317b8659dbdc48545a022c75ad224315adc633d18dd6ef9a1b,Fancy
-52,Így Hagysz El,ByeAlex és a Slepp - Hiro,2020,https://www.youtube.com/watch?v=wdheLvTRthc,0edb3fd0ed6d561da1fb42ff10b16b8436377e974ce267004a4e6c74750ef121,Így Hagysz El (feat. HIRO)
+52,Így Hagysz El,ByeAlex és a Slepp - Hiro,2020,https://www.youtube.com/watch?v=EhEIHmhVd1s,9c8ede35f9f68ee20af212028f23f83d7c29352eff1efb8427c9b354cfdcef60,ByeAlex és a Slepp x Hiro - Így hagysz el... 🥀
 51,Stand By Me,Ben E. King,1962,https://www.youtube.com/watch?v=IRjg8QkrkyM,eb659a81a39599415e09a7c91a922257dfdb6ddb7a80e56f923fcd4cd69c0907,Stand By Me
 50,Lélekdonor,Molnár Ferenc Caramel,2010,https://www.youtube.com/watch?v=cGvTIA3Jbs4,1ad4e8d3a1fd3d3759aeaaa5b83be7046eaaf09f25a0db1df7dcde7455a9e361,Lélekdonor
 49,Balatoni láz,4F-Club,2014,https://www.youtube.com/watch?v=zP1V9BC7PrA,39d4e8966a3898bf15326bbd43ad6656da9c6a992e8e27f9607ebf93033b476e,Balatoni láz
@@ -289,8 +289,8 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 21,Save Your Tears,The Weeknd,2020,https://www.youtube.com/watch?v=RmYCOm4ehKs,95c1133d11fd1ed7b8382345ed56b3337567068fcfe25e4a5dd647b29e806d09,Save Your Tears
 20,Stuck In The Middle With You,Stealers Wheel,1972,https://www.youtube.com/watch?v=EW66QdPq9-k,c553f0f737e1485e7b0d5d1310a002e84959dccc81643ba0952340db045250f0,Stuck In The Middle With You
 19,Kings & Queens,Ava Max,2020,https://www.youtube.com/watch?v=Gy_ExjhjA-4,3c6573fb7a41c969926a4dc92507f3128b107c399c2c349c04f3f23991044cdb,Kings & Queens
-18,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
-17,Adj Új Erőt,Pokolgép,2006,https://www.youtube.com/watch?v=ZkWExJyizDQ,35cdd1ed1a570a7b7d35d8a3ff63e04c424889a0732982588ead53053fa4cddc,Pokolgép - Adj új erőt (Adj új erőt)
+18,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
+17,Adj Új Erőt,Pokolgép,2006,https://www.youtube.com/watch?v=fKMZctAxwWA,d8c372be26235ba524afc7b2953a1a4b709f6f2862958000762a624d66ae587c,Pokolgép - Adj új erőt
 16,Titanium (feat. Sia),David Guetta - Sia,2012,https://www.youtube.com/watch?v=LRPGqNeav_M,4d8310eddce60cc2d5d90955d7d364172700b16b664287037db771305dc0778f,Titanium (feat. Sia)
 15,Hófehér Jaguár - Radio Edit,United,1999,https://www.youtube.com/watch?v=v6Z5HzbMC2Q,22e7fadb437d596b232d101e0cf451f8b7bebf7c9942825a1eae7d5597f3e768,Hófehér Jaguár (Radio Edit)
 14,Sweat (A La La La La Long),Inner Circle,2010,https://www.youtube.com/watch?v=P-i4oRmNbb0,a3a2e35402eb344756011abf04e7d3767550413aa35f24c9b36f45b4d690950d,Sweat (A La La La La Long)

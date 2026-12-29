@@ -53,7 +53,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 257,Með stjörnunum,Herbert Guðmundsson,2021,https://www.youtube.com/watch?v=sy7y6puFrOE,4756f485ad35a1d52fd9d0018096fa7f12fba02b8d2c41a6a62cff7734daddd2,Með stjörnunum
 256,Eldur í mér,Írafár,2002,https://www.youtube.com/watch?v=YmMQpBrkFp4,289089783d91100318ee6972687d210866303cafe0f690688d81c01fe298644e,Eldur í mér
 255,Ef ég væri ríkur,Róbert Arnfinnsson,2014,https://www.youtube.com/watch?v=VKr0d5vnQYA,cd45a61c7b8a2696f660af0a098dab6fa4e480460124981c363f1dc7e0e4f053,Ef ég væri ríkur
-254,Hún ógnar mér,FLOTT,2023,https://www.youtube.com/watch?v=h4MfGNufBjE,1d49bc3f95ceb90db0d5aecbd3d6cc0ce80c4c2743b503fb74891a893cddc628,Hún ógnar mér
+254,Hún ógnar mér,FLOTT,2023,https://www.youtube.com/watch?v=MfuBaJ6c0NA,c81b08cc73e7fc67edbe9d2036e10dec414b0aac6122496bab97570000154765,FLOTT - Hún ógnar mér (Myndband/Official Music Video)
 253,Bleikur Range Rover,aronkristinn - Birnir,2025,https://www.youtube.com/watch?v=WE6GNUEyfJ8,5703f8f674642742ac9d81eacb7efc6dd4a08e8a2ba6c64e453ebdf93f7ccd64,Bleikur Range Rover
 252,Eldlagið,Todmobile,1990,https://www.youtube.com/watch?v=Bmhv0BDXLeQ,69239d004dac3f96aaacde6ef38b52bcc6b8f0cb68077c5f6a00888c87931e42,Eldlagið
 251,Keyrum yfir Ísland,Sprengjuhöllin,2007,https://www.youtube.com/watch?v=06BcJ1rpcxo,147f39972d0016cfecb078937607a3e5ca3bcbaa91ddee017a842db5611ab7ea,Keyrum yfir Ísland
@@ -75,10 +75,10 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 235,Heilræðavísur Stanleys,Faraldur,2004,https://www.youtube.com/watch?v=F35VLZU09T4,f3fe79624d97803f8a7f567305a1d0627addbca2e9a6dbfcac08012bf95b1c84,Heilræðavísur Stanleys
 234,Hold You - Original Mix,GusGus,2007,https://www.youtube.com/watch?v=FvwH4cDNbPQ,392a6d97b9d1ed1d516a1a163ce38ed0a26cfd6d23e6367f2fdec2cbe0ba9117,Hold You (Original Mix)
 233,Hesturinn,Skriðjöklar,2003,https://www.youtube.com/watch?v=ecx4dlOsqiA,e9634d9cd592239f66e98e8a4ce7f4863097885ad3972a5fb0e2cacd9df44c72,Hesturinn
-232,Tenderloin,Tilbury,2012,https://www.youtube.com/watch?v=uDTdjl7kHLA,255dedebcda7ee0225e3f011edb91ddff337e27b323e4ba60e9e2a236d54e5bd,Tenderloin
+232,Tenderloin,Tilbury,2012,https://www.youtube.com/watch?v=UnwOvjYOepk,ce6fc25e3ef0a84c22330e4197843f15a72d51b3f2b0964ad9d820c3729f16ad,Tilbury - Tenderloin (Official Music Video)
 231,Smells like teen spirit,Milljónamæringarnir - Ragnar Bjarnason,2001,https://www.youtube.com/watch?v=OiYZspX3ZlU,2a54a454e60dffcef9296ff6fd9f9de89a8dc70183246437cc1eca3dd1e76480,Smells like teen spirit
 230,Heyr mína bæn,Elly Vilhjálms,1994,https://www.youtube.com/watch?v=el1kDY5S9w0,c27886326db9685c864870cbd5f80c8b071bab1ba0edb891e0568004c290ff2a,Heyr mína bæn
-229,Fullir vasar,Aron Can,2017,https://www.youtube.com/watch?v=IlT6nriXR9c,77f655ad16cb2a01da59f396cc66341b960e6aecc7654c206e4bb8e61a551446,Fullir vasar
+229,Fullir vasar,Aron Can,2017,https://www.youtube.com/watch?v=2H8HthXMWQg,b9c52ae4b771423643f50c56d9a360c5c10c02c8a72cd7b8ec14a1d066c1c0bd,Aron Can - Fullir Vasar
 228,Gypsy Queen,Einar Vilberg Sr.,1972,https://www.youtube.com/watch?v=i2xBb38hcUY,1ea2c5966ad7d29fbf5bbdf64e75b24a99df5b35c2d1d592d39c9bd7ed1069df,Gypsy Queen
 227,Lóan er komin,Póló - Erla Stefánsdóttir,1997,https://www.youtube.com/watch?v=a-sHsc5bUlE,994931b721045be94e9bbcb01b5ec290605d7f05aee433611499b3355acad8ea,Lóan er komin
 226,Á pöbbinn,Ríó tríó,2016,https://www.youtube.com/watch?v=YNCv028wV2U,e27f939d8739bbebb526801d511787ddfdb8582b58dbe50133423cbe02d06200,Á pöbbinn
@@ -151,12 +151,12 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 159,"Tunglið, tunglið taktu mig",Ljósin í bænum,2001,https://www.youtube.com/watch?v=kswvahQUS1k,78cf53f877ac2841f2cf0ed1c849a6cedbae0524e2d9d322685b0c343587de62,"Tunglið, tunglið taktu mig"
 158,Taboo,Spoon Iceland,1994,https://www.youtube.com/watch?v=61cEtCyW2X0,e76732237c3ed6bf276f1d822d37b27b6f76dad6739e469023badd51e37dd847,Taboo
 157,Let's get to get her,Iceguys,2004,https://www.youtube.com/watch?v=RW9Q2ge-PcQ,f57837dbbf3d2b4ac0ee5180db0762baa193c0602ad2b1232236701f9c638968,Let's get to get her
-156,Rósin,GDRN - Magnús Jóhann,2022,https://www.youtube.com/watch?v=vQp2KkU4nuY,9d2a0d0315e0d20381b8a59387766ebe69655bc820e7f653fe7775d39a66b7d1,Rósin
+156,Rósin,GDRN - Magnús Jóhann,2022,https://www.youtube.com/watch?v=9au6SIdXSo4,66c621ad0915503fdf77f262cba0a8a4a6e0ba2d9d5e47885a5c74fb3766a18a,Rósin
 155,Af því að pabbi vildi'ða - Live,Jonee Jonee,1982,https://www.youtube.com/watch?v=aa_PihjXpTs,2cbdce60b386b1807633f3bc54d2b4bf141ef78a7e10de68a0b40fc6dd0e0437,Af því að pabbi vildi'ða (Live)
 154,Rabbabara-Rúna,Sigurður Dagbjartsson,2014,https://www.youtube.com/watch?v=s-HSxbmyM3U,e7f914356265617414302c88be1da8715da1e0a65b5805a59938f68bbb786a2c,Rabbabara-Rúna
 153,Underwear,FM Belfast,2008,https://www.youtube.com/watch?v=5fDXfC-ztkE,cba171c7e53b54ae5bbdce50067a12b84e6adbbe41abe0789f3336ff3d0e1ecf,Underwear
 152,Með þér,Ragga Gröndal,2009,https://www.youtube.com/watch?v=vQFRMxIcoMs,d123d05dcf74d4bbd4384a36fdf49785174ac85f125b51125022a79bad37d13c,Með þér
-151,"Ó, Herjólfur",SZK,2019,https://www.youtube.com/watch?v=ch4PkjkiVgQ,fc194f76fe90d0fb4c7a0a2cdb7374ee604995a559c1dc63245a40b700863c42,"Ó, Herjólfur"
+151,"Ó, Herjólfur",SZK,2019,https://www.youtube.com/watch?v=ZqDZnURPi1E,dd8bd503ae4d23d04103c9fc036f7b44b694b5d7a277c111234636d5c8975ef6,"Ó, Herjólfur"
 150,Neinei,Attan,2017,https://www.youtube.com/watch?v=IIWzEiDtJUE,63b7a23f7c4ab17588f85522118a441c520af18a00815c053d60ba37c3361b6a,Neinei
 149,Sexy Ru,Sexy Ru - ICEGUYS,2024,https://www.youtube.com/watch?v=RFcVV41a0VI,7c70d3b46badb4a8bf731418243ee785519930e946b6dde67e0f55c17808f91f,Sexy Ru
 148,From The Start,Laufey,2023,https://www.youtube.com/watch?v=lSD_L-xic9o,273e1634ee82737f84c25ce5d0128ed27f6db61bc866cbc17512f9eb34d43cf9,Laufey - From The Start (Official Music Video)

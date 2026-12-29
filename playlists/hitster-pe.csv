@@ -86,7 +86,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 224,Magalenha,Sérgio Mendes,1992,https://www.youtube.com/watch?v=JNVJ_EmLt0I,047982ba818052c2a00d58cb984b6674729d98e5e7406a3fbe1a12bf97f44fd0,Magalenha
 223,Happy Together,The Turtles,1967,https://www.youtube.com/watch?v=BqZ6sRHpWIk,5a18d133c6151f6d632f6b8cc6f5e99c0da836237f5c4246921877ecd5eeaa6f,Happy Together
 222,Back To Black,Amy Winehouse,2006,https://www.youtube.com/watch?v=rbBbQ-jldvQ,24ef344f2f1cdfb71544aace09fef339510f986eca3921e255a0701691aac286,Back To Black
-221,Fuma el Barco,The Latin Brothers,2012,https://www.youtube.com/watch?v=DsSxsPcMwuE,c6d00134b2f2846967593390c937a4d2b6d62239bfaf1d611595deeaf020acc5,Fuma El Barco
+221,Fuma el Barco,The Latin Brothers,2012,https://www.youtube.com/watch?v=DaBAbcEij7k,423df24a14687c2743fabc21a5c9a9a99662c6dcb553534f4860feab285f13d3,The Latin Brothers - Fuma el Barco
 220,I Wanna Be Sedated,Ramones,1978,https://www.youtube.com/watch?v=V4RQsPECTdM,ddbbc5c4bcd3632e04e50cd5cfaf09368afde3adcf509669bbc40d17e03180b4,I Wanna Be Sedated
 219,Wonderwall,Oasis,1995,https://www.youtube.com/watch?v=hpSrLjc5SMs,93ac3f9646f9b50750e3e9f193d8010e4242ee859b23d7cac77bbd62879e748e,Wonderwall
 218,La Gota Fria,Carlos Vives,1994,https://www.youtube.com/watch?v=cMn3ortVBeE,ba11d4e47bde0981207ed4f53848f74f45107a2f636e70c9c1c7da1f371bdc80,La Gota Fria
@@ -112,13 +112,13 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 198,Propuesta Indecente,Romeo Santos,2014,https://www.youtube.com/watch?v=wJYy7Yuf1Ig,02517719b7aaa3b9903d5af1a4c3966ede7ad254216108462f91a5ec739e8352,Propuesta Indecente
 197,El Niágara en Bicicleta,Juan Luis Guerra 4.40,1998,https://www.youtube.com/watch?v=xhUiP5EO8uQ,0b18719cb28f49a089a2df5fe3752c590b740f1ae2e523daeb41c88c73c18cf8,El Niágara en Bicicleta
 196,Firework,Katy Perry,2010,https://www.youtube.com/watch?v=n55j6OfP25k,66f38a23d6308aa21858278215fafe125ac60632a3967ed39e49d3a653379899,Firework
-195,Juraré No Amarte Más,Armonia 10,2014,https://www.youtube.com/watch?v=AhGlwjEV5oE,721fd7751a3b258fab86b2a928b606a3bb7fbbdc197cd9ee1cfde1460aa06cf4,Juraré No Amarte Más
+195,Juraré No Amarte Más,Armonia 10,2014,https://www.youtube.com/watch?v=SWA7TYt2JJo,8a23fcbc617ce5e92749adc4c3eed153d46300f8257c60329b03f652d6a671e6,JURARE NO AMARTE MAS - ARMONIA 10
 194,All About That Bass,Meghan Trainor,2015,https://www.youtube.com/watch?v=Rexh9Ut3tfE,8e65b5c157a4bbedd821fc4abe973132a7888f06ea5ac0a2bdcce5598b622adc,All About That Bass
 193,Call Me Maybe,Carly Rae Jepsen,2012,https://www.youtube.com/watch?v=C54DVZjMbJI,a3cbabfed3f7da34a5fb88cd8c74071d8dfbc769ad41d6cad43fdb682cce8b6b,Call Me Maybe
 192,Los Patos y las Patas,Nosequien y los Nosecuantos,2012,https://www.youtube.com/watch?v=5VWcyDiM1mo,52b83acbb38a8044cc3bcfd2601af46a6716bfb89da0e421837187059c70d17d,Los Patos y las Patas
 191,Triciclo Perú,Los Mojarras,1997,https://www.youtube.com/watch?v=Qq4vqDjHMAQ,2b26e70e4657893354b0117a421cc1c632b5da00041bf76d66b6bc80ffd6d982,Triciclo Perú
 190,What A Wonderful World,Louis Armstrong,1968,https://www.youtube.com/watch?v=fnyMzZiKfkY,455305ef81095223483e6943ce796e3240155b6ba86ed7fa66646639de1ddece,What A Wonderful World
-189,El Chacombo,"Oscar Avilés - Arturo ""Zambo"" Cavero",1998,https://www.youtube.com/watch?v=CK1IgqTRQqI,3e27ca5de2b43f881a3d23121ddc9d79d1b1cb4dd2beb0d7804c100960eff9eb,El Chacombo
+189,El Chacombo,"Oscar Avilés - Arturo ""Zambo"" Cavero",1998,https://www.youtube.com/watch?v=iUzyZTIY7Ek,9dfdedcb6598c5ab06fa6b030d5611782307d28a4b22d60760cad7e8d1023d5a,El Chacombo
 188,Genie In a Bottle,Christina Aguilera,1999,https://www.youtube.com/watch?v=yz4me7Vwr1w,2482326c1adcc6dc5305f57b3ca2f8771257b3f32cbf0f69fa13cfd38ae9a34a,Genie In a Bottle
 187,Sk8er Boi,Avril Lavigne,2002,https://www.youtube.com/watch?v=UYocLBXr7hQ,53bb1cdae81957c0169feace985e8c19b4ba420ab584fc6ffd3dbffbbb072811,Sk8er Boi
 186,Mujer Amante,Rata Blanca,2004,https://www.youtube.com/watch?v=86aZSPCb18U,f129d6b8ab3282d2651e558e9a6385c6999995d8ee13049c1ae078970acb115d,Mujer Amante
@@ -226,7 +226,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 84,Got My Mind Set On You - Remastered 2004,George Harrison,1987,https://www.youtube.com/watch?v=lQuln0tbgDA,99b76f09fa6a33f9233411a5e4699dfa6e9b76afd208f2dfde96f2d1019f7e07,Got My Mind Set on You
 83,"See You Later, Alligator",Bill Haley & His Comets,1959,https://www.youtube.com/watch?v=NMP6IGJXG3o,cbc94184993564ce81cce2eb5e9f379c5d182fbcf1aecffd67980d5456170cf3,"See You Later, Alligator"
 82,Tu Eres Ajena,Eddy Herrera,2001,https://www.youtube.com/watch?v=i3NeHbX_nXs,00b1edf1a2ad8c5dfeb88d82f98dffb47f427764dd21b53b6d34e250e7ddee2c,Tu Eres Ajena
-81,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+81,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 80,Should I Stay or Should I Go - Remastered,The Clash,1982,https://www.youtube.com/watch?v=e7tWqyM3r-g,5f8d9b4a95e8ffe9aa9ea7b5eb5be26b07ec637ad0ea95683bdc0884012175f4,The Clash - Should I Stay or Should I Go (Remastered)
 79,Maneater,Daryl Hall & John Oates,1982,https://www.youtube.com/watch?v=wAeDVL-SBbU,4bb4fe6f52030f5cf1e2f1678f9450d742f9d0cbd82c209a64662d2ff86d9897,Maneater
 78,No Son Of Mine,Genesis,2004,https://www.youtube.com/watch?v=0f2Pt1aqDMo,5f02c5970d34eaa3c275fa766e0c316ca39f2de0b4f1886d994f8d90dd4b37bc,Genesis - No Son Of Mine (Official Music Video)
@@ -245,7 +245,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 65,Vivir Mi Vida,Marc Anthony,2013,https://www.youtube.com/watch?v=79OxD7KNlYw,84dc42006e1325a4fc50b2456b7ae8f8493ee673b676a88122e94b3594809057,Vivir Mi Vida
 64,Santa Lucia,Miguel Ríos,1995,https://www.youtube.com/watch?v=I61R3wdbe40,0720547185a77874961871d26a318821ef57171f9943b452eecf937a51cc926c,Santa Lucia
 63,La Gata Bajo la Lluvia,Rocío Dúrcal,1983,https://www.youtube.com/watch?v=N3c6jHHGuFE,a4d8ac25cf66f61dc95b2ab2adaf9f69c34bd7f5c2b23c2401621f221e5ce5a0,La Gata Bajo la Lluvia
-62,Space Oddity - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=PPlnHcw7s8M,3a6827f6718925344bf9625aa7889d7c0d98ff0d7a903e3c0dc2b2edbe7ae06a,Space Oddity (1999 Remaster)
+62,Space Oddity - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=iYYRH4apXDo,ea0584cf656b25480cb4a7084e3826b98c2bc822415f02f97fd0b8db7dc9c258,David Bowie - Space Oddity (Official Video)
 61,Jolene,Dolly Parton,1974,https://www.youtube.com/watch?v=gkMSLx2ly0A,76604b2f44004d1c3367c11f5d733e794ef211fae7e3741d7638b97946899395,Jolene
 60,Wrecking Ball,Miley Cyrus,2013,https://www.youtube.com/watch?v=iqXxfOnk-Z4,18560d9e1bd6e9ce3f1cbb7c8ae66a41304f315f7e3fda2128de875e7898c478,Wrecking Ball
 59,Don't Speak,No Doubt,2003,https://www.youtube.com/watch?v=Q7uiJcxIsK4,06ae2026e40c3b3823ab1473cd54256f5df58ce82dcbceccb13bff8a80b7e270,Don't Speak
@@ -253,7 +253,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 57,Zombie,The Cranberries,1994,https://www.youtube.com/watch?v=yGxHDmHoqXc,a6652da044c1de4ecff628da9cc1c5b58b595c5113ead458715a825aa8d1504f,Zombie
 56,Sin miedo a nada,Alex Ubago,2002,https://www.youtube.com/watch?v=wxovNfZlXOs,24b52bf9792de82ee994c681d8d6c2cad7dba734a5c52a75c8b39b6ea7faa4e6,Sin miedo a nada
 55,Soy rebelde,Jeanette,2011,https://www.youtube.com/watch?v=PP7BCnM2yJk,20c30a253d32be22e9c3bfa83e633fc6a2c26cd583d59de3e414e6ba4a4549c7,Soy rebelde
-54,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=MkQK83Tf9so,9647fd05e5194a3bf3cffa179fba0aba1a9560a5f8b885bf9ecaa84e7afd0ade,Under Pressure (Remastered 2011)
+54,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=a01QQZyl-_I,49df3efc0252a96fdb53a88c78e9761063f70c0991b288fc7663dff221e78b98,Queen and David Bowie - Under Pressure (Official Video)
 53,Viva La Vida,Coldplay,2008,https://www.youtube.com/watch?v=ALsvdSA9tOU,7725f2654a90ef70bf85ac059d6557b4ba1a2ddfa6e8a4d2ef349ade35c4d680,Viva La Vida
 52,Señorita,Shawn Mendes - Camila Cabello,2019,https://www.youtube.com/watch?v=M-NDI3_dOOc,2243e31c7b3f64a879a6b1cccdc78ef468ca6ffb1754d7f3beccfc812fa2eee5,Señorita - Slowed+Reverb | TeenSoundTrax
 51,(We're Gonna) Rock Around The Clock,Bill Haley & His Comets,1955,https://www.youtube.com/watch?v=hzYBEJgKjv0,f97325cb83bbe80265afb9109b34e18398ea776c49cb4990b4395bf3214e31ef,[We're Gonna] Rock Around The Clock

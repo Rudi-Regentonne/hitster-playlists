@@ -3,7 +3,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 307,All By Myself,Eric Carmen,1975,https://www.youtube.com/watch?v=wDfHksKVy8E,80aa9c5c20ddbc8faf043ed3e491d8e5715d5c4993af6d4e770ec5247f879742,All By Myself
 306,My Sharona,The Knack,1979,https://www.youtube.com/watch?v=ZR-3r5Z9kqw,5d2e16b09a75084755c3887503f30108f94cbf1ac17a2bc98039c07edc00a743,My Sharona
 305,I Wish,Stevie Wonder,1976,https://www.youtube.com/watch?v=B6cqrjlqjuM,7f980719a36b674bd7c67b12151666f0d7681969ac148a4c5ada91eeee3189aa,I Wish
-304,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=bdf_ll68Z8o,75873239e35a1b8a31d8da29555efcd69b4238792fc7f4254bb3b71b53e4de2f,Another One Bites The Dust (Remastered 2011)
+304,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 303,Good Lovin' - Single Version,The Young Rascals,1966,https://www.youtube.com/watch?v=t3CQ-5MeRwY,f13152bc86fa5f2ce4420056cd05196ec3602a0a1732e35d72ecb5e5e25cef57,Good Lovin' (Single Version)
 302,La Grange - 2005 Remaster,ZZ Top,1973,https://www.youtube.com/watch?v=bSt4myecN_c,44f2bc0242a4aabc0d813442ab1edf0c3344b1507d04082f853bd64dfa0f1da4,La Grange (2005 Remaster)
 301,Sucker,Jonas Brothers,2019,https://www.youtube.com/watch?v=73ouhDibImA,76834661679cad9c07bef306151a57090827662084d884249e1b0019bfb92aa2,Sucker
@@ -79,7 +79,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 231,Sex & Candy,Marcy Playground,1997,https://www.youtube.com/watch?v=GNRBqNvcLt4,2ebeba8d1ad6ba0b7a133ab53152e615971b3c343a97603a6a65921bfa480151,Sex & Candy
 230,Bad Moon Rising,Creedence Clearwater Revival,1969,https://www.youtube.com/watch?v=SuRCxakQt-c,a9028e161a03e041d70e62b699aa1ba2b4e8ff92fa69d5242056d234af0159ce,Bad Moon Rising
 229,I Really Like You,Carly Rae Jepsen,2015,https://www.youtube.com/watch?v=6mrBqUZBrW8,0ce184a8909c91cbf62ce83c072cd8c23f7b5dd4b6aab1077cbdb99e4b9573bc,I Really Like You
-228,Bohemian Rhapsody,Queen,2006,https://www.youtube.com/watch?v=bLRI-y4A64U,61a536e624b52175547f8f01c23c38c0ef2a5dc61a72365c922919012361bb63,Bohemian Rhapsody
+228,Bohemian Rhapsody,Queen,2006,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 227,Walk On the Wild Side,Lou Reed,1972,https://www.youtube.com/watch?v=Qu6F-mMAQhk,7a99f5f73971b990e2f86f56059552ddbfce9a93c638646001147045640084f4,Walk On the Wild Side
 226,Two Princes,Spin Doctors,1991,https://www.youtube.com/watch?v=a748-dgSB10,1e5f80120372b262752e0fa0067057c645e9503453c2dc1d66a011d27ccd884f,Two Princes
 225,No Letting Go,Wayne Wonder,2003,https://www.youtube.com/watch?v=3YSUvYDJ6R4,564ea94a22d431e92d2351acc3084b5563230e0297f01578c39296fe8c99736a,No Letting Go
@@ -167,7 +167,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 143,Get Ur Freak On,Missy Elliott,2001,https://www.youtube.com/watch?v=QshTZrpRQ_g,dd82e21026944521c4189566e45f80e66081fbc99091b6f14d6fb516acb8c2b7,Get Ur Freak On
 142,Daughters,John Mayer,2003,https://www.youtube.com/watch?v=4ZiEmUjeEoA,d3e7ebbf3b0ff1ec1ec0d0f39e830ff84090d987e6f7b902fa80e14def68cdf4,Daughters
 141,All I Have (feat. LL Cool J),Jennifer Lopez - LL COOL J,2002,https://www.youtube.com/watch?v=8PGNc3JdJ-E,4accd5a2a8aceb9b5b8962cafc89c42b8c67c27ecfd55de9236ec52042355ec4,All I Have
-140,Wicked Game,Chris Isaak,1989,https://www.youtube.com/watch?v=y8vMUaNSQyM,7c6a70bb6d7409a6d63a7a80e67531262d71a5cc0542e77493178a6b03001313,Wicked Game
+140,Wicked Game,Chris Isaak,1989,https://www.youtube.com/watch?v=rslMMY64BVg,24a5659608c1f678ee0dc75f7a7353c71a06a27fa42879bcc3b7bbca989106ca,Wicked Game
 139,Streets of Philadelphia,Bruce Springsteen,1994,https://www.youtube.com/watch?v=h6K0u5Z6JFM,e4541d31734ded5c9808fdb3da009179864809e8d7099ff88c4aa060f6330a37,Streets of Philadelphia
 138,I'm Good (Blue),David Guetta - Bebe Rexha,2022,https://www.youtube.com/watch?v=uFLt7knYUek,6e7e66a787d59e9bcee841091b6d70fc1b3aefd115fadd4c55b46003aa36d57f,I'm Good (Blue)
 137,Bamboléo,Gipsy Kings,1987,https://www.youtube.com/watch?v=RYQC0h-eJ4o,ec45d34e30f43cb1afe3dc1ebce546eee9823ded5572f8cfe4227a100bebe12b,Bamboléo
@@ -182,7 +182,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 128,Best of My Love,The Emotions,1977,https://www.youtube.com/watch?v=Pbg66_KdJ5Q,9f211ff7d5a380048bcf5097ca12536f58b6af790c6270179d8105f2ca28f7dc,Best of My Love
 127,Are You Gonna Be My Girl,Jet,2003,https://www.youtube.com/watch?v=oz_YNxaaVsM,e694b1b2c358e1fb87d36794fd162120ecb0b6dae2aa4ee7024466cc69bfb619,Are You Gonna Be My Girl
 126,Right Here Right Now,Jesus Jones,1991,https://www.youtube.com/watch?v=TN42nLpQvM8,e291f7a1f95288b45d7614016878b6de4807748d743f7e6ade0aa6da7326afa5,Right Here Right Now
-125,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=6fZ6cpPSKZM,9ee46b7373c2f1992df128ea24ffc7c98af039d6c385f6201eeb3b1c1ab35a7b,Think
+125,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=Vet6AHmq3_s,2bb07c8bf24f367a57a6b6d59b4d8584e34df0fb20f86f1f4a9199a65d802764,Aretha Franklin - Think (feat. The Blues Brothers) - 1080p Full HD
 124,Story of My Life,One Direction,2013,https://www.youtube.com/watch?v=8M3Vlnu_i3c,119227f8462fac81748688862877108e90223c81f6ac92a694ff0d4741b261de,Story of My Life
 123,Dancing Queen,ABBA,1976,https://www.youtube.com/watch?v=YkLLcIKhJ64,ec1eeb29a881fe29a3ad28b5e68916c434d88118a7b1be4b9da6acf4035cd68a,Dancing Queen
 122,Domino,Jessie J,2011,https://www.youtube.com/watch?v=FMtgC9lYt2w,adef97464fb8c9dfccb22f42a3403c799cbf3c1693a879880d0d0fa7b6d6336b,Domino

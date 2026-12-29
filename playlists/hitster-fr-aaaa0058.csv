@@ -15,7 +15,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 295,You Are The Sunshine Of My Life,Stevie Wonder,1972,https://www.youtube.com/watch?v=SbenaOqv4yQ,171eb70aa7277d277014e3c15d176fb8f097f3f68602a471f967db7830525525,You Are The Sunshine Of My Life
 294,Je vole,Louane,2015,https://www.youtube.com/watch?v=ZgR7hrupf7Y,89d23f601f3495ce021bdea42f3d874a67064f7774a4f9511d20d030ce888995,Je vole
 293,Rien n'est parfait,TAL,2012,https://www.youtube.com/watch?v=LIbpN3kqnWU,4eda56e03568d04c3d13dbf57de4ba5c77e0737d44a598407950dcd18304be4d,Rien n'est parfait
-292,On t'emmène,Trois Cafés Gourmands,2020,https://www.youtube.com/watch?v=Bt-Ea0cBXic,0b8b1bb73edf56964162e9f6fc8426da96b32cf17416f8aef54d7ea879bc5448,On t'emmène
+292,On t'emmène,Trois Cafés Gourmands,2020,https://www.youtube.com/watch?v=A1bsoSQ5Dxg,cc406728d40ff84e9641e6c1238d838b69a43812a1702c79447c106780f6ba9b,Trois Cafés Gourmands - On t&#39;emmène [Clip officiel]
 291,Yummy,Justin Bieber,2020,https://www.youtube.com/watch?v=IBIxNypW6qM,5dd2301c4000ed91dab2c07361cb34eed11133e86ea071729bbfd647df4c7420,Yummy
 290,Dance The Night,Dua Lipa,2023,https://www.youtube.com/watch?v=BRbLRizJEDs,9d2f60a5d2c9838f1c9f2b66f79320fb5a75f286f2b2060ab605c95a6e8b5633,Dance The Night
 289,99 Luftballons,Nena,1983,https://www.youtube.com/watch?v=AT_0zXw2rRo,1b088412c7d959d8f63a8c0ba5ef4888ad39e24e8c8d24c43efd3e4d04b33392,99 Luftballons
@@ -37,7 +37,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 273,Boys Don't Cry,The Cure,1979,https://www.youtube.com/watch?v=latEhwt1uis,af52919458ffa1634e4373fcbbc6e92a5222e3bd15745b23dfa03cd4753d21a3,Boys Don't Cry
 272,"Djobi, Djoba",Gipsy Kings,1987,https://www.youtube.com/watch?v=Sik6eDQ18WE,0e8344fcf52ba6ef5351961a88dfa6a88026d22019a0a34c7b59ac4858f56f22,"Djobi, Djoba"
 271,Je sais,Shy'm,2011,https://www.youtube.com/watch?v=n_BOoisarnw,8046ef60d01b957bd6fc027e972d284e165edc429ffb0375aa3cdc8c005ad4a1,Je sais
-270,Bohemian Rhapsody - Remastered 2011,Queen,1975,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+270,Bohemian Rhapsody - Remastered 2011,Queen,1975,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 269,Le téléphone pleure,Claude François - Frédérique,2004,https://www.youtube.com/watch?v=aZH97UIeh3Q,10e652b42bcaffddd678fdf141e2eab02b059c0ee9e49ef1e6046f824613e8fa,Le téléphone pleure
 268,Coup de vieux,Bigflo & Oli - Julien Doré,2022,https://www.youtube.com/watch?v=tXd9Mmw4vqw,f7bfbdc6fa2f27a5fe8b76149471b0ad4fdb5d7824af6124fa452519b48e8de0,Coup de vieux
 267,Grace Kelly,MIKA,2006,https://www.youtube.com/watch?v=T9UhfphHSc4,7e0e9e80a143648177fcf8faadf5c02bd5a906dbba5fc4b0c5bee92ebf3c516f,Grace Kelly
@@ -161,7 +161,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 149,Nous on sait,Pierre Garnier,2024,https://www.youtube.com/watch?v=zzbsngfB9n4,5a84dc4e463da30b86cea5c9c7dd383da90359988942c03c6aac9a45671b9ff0,Nous on sait
 148,La symphonie des éclairs,Zaho de Sagazan,2023,https://www.youtube.com/watch?v=k7iVAQYpHl4,eee37a7555542e7e98f358b882871fee42ca446961a5a01582a35ad688ab851d,La symphonie des éclairs
 147,Il est mort le soleil,Nicoletta,2000,https://www.youtube.com/watch?v=OR5uPPK5qKM,46354ef3bfdc1b5581d3bb8eee41379d216768df731896d251139afff98f4d87,Il est mort le soleil
-146,L'amour en France,Alain Chamfort,1973,https://www.youtube.com/watch?v=WJDpoVF6uZs,458bac9d6966e023a813c7034f5f2a3f96bac9ee3d652c9b409b06a7117c5482,L'amour en France
+146,L'amour en France,Alain Chamfort,1973,https://www.youtube.com/watch?v=rkN3osJPpaU,ed91c02dd4ad6f1d733a317958498832abfc53cfbf5e125ee8e22e3d1480e534,Alain Chamfort - L&#39;amour en France
 145,Le chemin (feat. Sita),Kyo - Sita,2003,https://www.youtube.com/watch?v=kXvTr8kzo1k,7f9e423cbb6f4a5eb6563f52c2058b0a0a7fb50bdfdd67a17b83f9fcfa992410,Le chemin
 144,Brigitte Bardot,Dario Moreno,2018,https://www.youtube.com/watch?v=xEL17m9KpBk,db772b6934c8528cbf10cbb52958e33e4b49537cd5e1d6c1373ce3f3535b913e,Brigitte Bardot
 143,Marie,Johnny Hallyday,2002,https://www.youtube.com/watch?v=ikNhEI0qapE,8b7ea54f73480f0f5a8b90af3d7c90eb638b01c14e3727f35dc1c21d86486917,Marie
@@ -171,9 +171,9 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 139,Self Esteem,The Offspring,1994,https://www.youtube.com/watch?v=EtNZnhxWLHo,a5abbf311b44006b8e6fa8c7f62717407abef1523be906bf66c5e92336758a24,Self Esteem
 138,Imagine,Carbonne,2024,https://www.youtube.com/watch?v=jGcSONGtfQw,47882471541790916ca1a80e12242b02b8a3cf8aa6e00696b58bc3d43048cac3,Imagine
 137,Boys - Summertime Love,Sabrina,1988,https://www.youtube.com/watch?v=_OIPDU8kCNo,647737680f120ec9d2ca9761a038cf400f4b4bf159421b354beb87c800b075bc,Boys (Summertime Love)
-136,Plantation,Kana,2003,https://www.youtube.com/watch?v=3xGyKIB9854,1bc55c085eff87fc9d360ca783965eed99fd70fde1e90b91f9e8c556ff829314,Plantation
+136,Plantation,Kana,2003,https://www.youtube.com/watch?v=eIHP4JX4zoI,7910092ddbecc0e405637e234a6aa2f4df26c56ccda53e5a51d6642d7c06dea4,Kana - Plantation - Clip officiel
 135,Léa,Louise Attaque,1997,https://www.youtube.com/watch?v=EX_3RPiNkgA,8d0ff3a6d92078aabb4dfca3e85c1a22a503c5d59ceb1709dad9057fd5ff1e40,Léa
-134,Tombé pour elle - L'île aux oiseaux,Pascal Obispo,1994,https://www.youtube.com/watch?v=8aIhzlPfyZg,60438b4d082e63907ae60a3f8c0a85ee19e41e53afe36d84535cba56e36c0025,Tombé pour elle (L'île aux oiseaux)
+134,Tombé pour elle - L'île aux oiseaux,Pascal Obispo,1994,https://www.youtube.com/watch?v=K1i8ixFclec,7ada3f769f1e3162120ba135d21572d61a6b006bc2499e80f2b801a3aa5fc5a4,Tombé pour elle (L&#39;île aux oiseaux)
 133,Belle demoiselle,Christophe Maé,2007,https://www.youtube.com/watch?v=RWV7DNWGK8U,119ecea862f468809ce763c57aff56d2138be7a803ac672cf364e0380f2af9af,Belle demoiselle
 132,Divine idylle,Vanessa Paradis,2007,https://www.youtube.com/watch?v=0OSv0hxVSf0,d3c32a0450bb46c17e383471f5c60ed94bdf6d641d44253efe247c7badbffe6e,Divine idylle
 131,Un enfant de toi,Phil Barney,1991,https://www.youtube.com/watch?v=pytzSUGTVx8,f0ee34236a508a55a06068d26d5d45411b7767deb478611525ed201a403857db,Un enfant de toi

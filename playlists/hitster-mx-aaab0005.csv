@@ -46,7 +46,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 181,Holiday,Madonna,1983,https://www.youtube.com/watch?v=kJQ8boTf0wo,fd7442902951ae9618728d4b7d1ae7881cc59da0a3c9b411e9fccc2ac0b67d8f,Holiday
 180,Pretty Fly (For A White Guy),The Offspring,1998,https://www.youtube.com/watch?v=pEVSqHgBYJY,9c117a5d2639c276858b8528f82eba71860afb103445d5ecfe48e937fdc313ad,Pretty Fly (For A White Guy)
 179,Monitor,Volován,2006,https://www.youtube.com/watch?v=9wRhGxmsf7s,ca96b2a82dead0602f4d4e573111d340cc69dd3acf3d73042a997e44aecceac2,Monitor
-178,Seven Nation Army,The White Stripes,2003,https://www.youtube.com/watch?v=RDuzszjrdcc,13ba6e0110c1304d28b0b29a6c377def5828645c16fcf1017aa611cb11d8d6fc,Seven Nation Army
+178,Seven Nation Army,The White Stripes,2003,https://www.youtube.com/watch?v=0J2QdDbelmY,a746acd314616527c453c3e2fcec485ad1646b34f87f9e1e1cc03bd00ce16b46,The White Stripes - Seven Nation Army (Official Music Video)
 177,Viviendo deprisa,Alejandro Sanz,1991,https://www.youtube.com/watch?v=kUPPilibXpE,b2c96a8d906308a8ae4c518e8ee6f267b51864e67601663f5791aa1e8a2abaf3,Viviendo deprisa
 176,Fijate Bien,Juanes,2000,https://www.youtube.com/watch?v=GNz58cPbkwc,417ca9c61ff35607eed90af54ccf23479364f21f458e9a2f09b5a6c7cb1ba631,Fijate Bien
 175,Take Me To Church,Hozier,2014,https://www.youtube.com/watch?v=4FQqLoxu5JY,d33b02d56e635c45a7e9ad56373a40a7ffcda2bce9c2173384a8bd4987ad1e32,Take Me To Church
@@ -76,7 +76,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 151,APT.,ROSÉ - Bruno Mars,2024,https://www.youtube.com/watch?v=DiTd771WumE,981d607502054855ece94403f76d719be5ec5fb3d6214bd758b679e2658ed417,APT.
 150,Yonaguni,Bad Bunny,2021,https://www.youtube.com/watch?v=4ANS5JbqEiI,7fffc95070f991eda8911fd449982071444f8a0e10a7a096893b5bbc5e3599a1,Yonaguni
 149,Mi Tierra,Gloria Estefan,1989,https://www.youtube.com/watch?v=LjXbhE6QWE4,f703221fb584c2a89261949adcee279c51853ac0d9e4b8c494839f9225ede85d,Mi Tierra
-148,Desde Que,Liquits,2004,https://www.youtube.com/watch?v=iIWtAONNRcE,be5657da8ca20be2b69c0f1d68d856c67fb205416ed270e2557132fd754334b7,Desde Que
+148,Desde Que,Liquits,2004,https://www.youtube.com/watch?v=s6d6MTjBg3c,8499c376a06fda6c6c79290cd7c53e304e84b2378e78f50ee492cee34f7299fe,Desde Que
 147,One Kiss (with Dua Lipa),Calvin Harris - Dua Lipa,2018,https://www.youtube.com/watch?v=XWCPbRsMb0Q,c777b8cd7474bc67da0dce65ad4e052974b93fb3697b8179c54234b60a37c5d1,One Kiss
 146,Tú Me Dejaste De Querer,C. Tangana - Niño de Elche - La Húngara,2020,https://www.youtube.com/watch?v=b1Wv72nYJwA,2f9b3032d9a6ae54a8fb73d72d77b157565a057391483d0f8430b1a37769e8fa,Tú Me Dejaste De Querer
 145,Marta tiene un marcapasos,Hombres G,1986,https://www.youtube.com/watch?v=JM_68q41T7o,ede66577d6febba53d1e24217e30d8631ef1963cb164ca3c3939e60c930f2e07,Marta tiene un marcapasos
@@ -119,7 +119,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 108,Mi Mayor Necesidad,Los Bukis,1992,https://www.youtube.com/watch?v=ysU7uxQt1EE,b4965c529e941b7b161ce9c9d0bc51e8610979cbd153460745a8d7d73765cd2c,Mi Mayor Necesidad
 107,Party Rock Anthem,LMFAO - Lauren Bennett - GoonRock,2011,https://www.youtube.com/watch?v=kmioyMNkgx4,2043fae2a714d311eba7b0573719fbdf3ba855cfc446c96b560ab1424197be21,Party Rock Anthem
 106,Total Eclipse of the Heart,Bonnie Tyler,1983,https://www.youtube.com/watch?v=fSeFxzeo5Ts,922e28413957d7a30f82d816235d8a03589368629909776419059ca74a03ed26,Total Eclipse of the Heart
-105,The Show Must Go On - Remastered 2011,Queen,1991,https://www.youtube.com/watch?v=j5_0E38dQPw,8f558fa394b86c273dc238a25519ea7a35f8406808b1ecebd2b23e05c609800a,The Show Must Go On (Remastered 2011)
+105,The Show Must Go On - Remastered 2011,Queen,1991,https://www.youtube.com/watch?v=t99KH0TR-J4,e2fc7d695a6042996cc486bdc8c26e5e638332387724359f4f1027ca52e98ef8,Queen - The Show Must Go On (Official Video)
 104,Training Season,Dua Lipa,2024,https://www.youtube.com/watch?v=VMQlEvr42A8,a1cbe020eb6a9d57258bd4623a6d03cc3e798691c55ef71aeae5475449432ce0,Training Season
 103,Where Is The Love?,Black Eyed Peas,2003,https://www.youtube.com/watch?v=RuPr33Jk2A4,24c68ef193d0dac425f4a105b41e4e110428d676a7fbce73a4c9c4dd13b946c3,Where Is The Love?
 102,Sweet Dreams (Are Made of This) - 2005 Remaster,Eurythmics - Annie Lennox - Dave Stewart,1983,https://www.youtube.com/watch?v=eRhg7qPLeN8,d7c76ed4d6f53e3a64cd61eece9982ef132350bee6dbe8edce0b2dd2c46825f7,Sweet Dreams (Are Made of This) (2005 Remaster)
@@ -176,7 +176,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 51,Hoy no Me Puedo Levantar,Mecano,2005,https://www.youtube.com/watch?v=e2mHDKNnq_o,dd289e5ea9d2b4623b0c7e2858758bb5ce9d23dcc7ffe5a65a3fe3691a273779,Hoy no Me Puedo Levantar
 50,...Baby One More Time,Britney Spears,1999,https://www.youtube.com/watch?v=91Niv2q4gvc,074136d41a8f97a56bf3d162f7072b24ddf3cb62d3e2f31f7510bafe969ba0ff,... Baby One More Time
 49,In Da Club,50 Cent,2003,https://www.youtube.com/watch?v=_VXUiAJi5KY,965cf7605fdf14221adb2c61f1b9254cc2c0e4d11dc0a45d00cc9a8671269b7c,In Da Club
-48,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=MkQK83Tf9so,9647fd05e5194a3bf3cffa179fba0aba1a9560a5f8b885bf9ecaa84e7afd0ade,Under Pressure (Remastered 2011)
+48,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=a01QQZyl-_I,49df3efc0252a96fdb53a88c78e9761063f70c0991b288fc7663dff221e78b98,Queen and David Bowie - Under Pressure (Official Video)
 47,"Nuthin' But A ""G"" Thang",Dr. Dre - Snoop Dogg,1992,https://www.youtube.com/watch?v=sQ0IRdIll5w,05070e4cc96e70c74d8eecbd028f7899ce4988db85e1c8d7a159f77b99eecc67,"Nuthin’ But A ""G"" Thang"
 46,Stairway to Heaven - Remaster,Led Zeppelin,1971,https://www.youtube.com/watch?v=iXQUu5Dti4g,ec73efb04352a199bf4cdc7675974d8c05251371c1333cf18d9c43c1b20acf6d,Stairway to Heaven (Remaster)
 45,The Real Slim Shady,Eminem,2000,https://www.youtube.com/watch?v=r5MR7_INQwg,59b1fddd8444eced7aa7c8ae1bb90b89b172c229146de4a2d83271694f6a4de3,The Real Slim Shady
@@ -195,7 +195,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 32,Titanium (feat. Sia),David Guetta - Sia,2012,https://www.youtube.com/watch?v=LRPGqNeav_M,4d8310eddce60cc2d5d90955d7d364172700b16b664287037db771305dc0778f,Titanium (feat. Sia)
 31,Can't Feel My Face,The Weeknd,2015,https://www.youtube.com/watch?v=j6V7qfIRgNo,c070c399b6eb5f5af3744edf8cdb722498863f6244d6206bc35d756518e8d35e,Can't Feel My Face
 30,Basket Case,Green Day,1994,https://www.youtube.com/watch?v=gS86jipcKzw,1c10c34558602318333548333841cda94629827bc5f6443ac2a6781dacd45a8f,Basket Case
-29,Let Her Go,Passenger,2012,https://www.youtube.com/watch?v=B3EN7Ewwwvs,5219d6622499db68a582d26670c1c2017930d96378548b4a09eb85ff03431e12,Let Her Go
+29,Let Her Go,Passenger,2012,https://www.youtube.com/watch?v=n0t6bqGm-mw,57ccaa2e372e560d071faf877afd6cce7de33044387b64a90a85d60e8fcc7366,Neutrality
 28,Space Oddity - 2015 Remaster,David Bowie,1969,https://www.youtube.com/watch?v=5PgdZDXg0z0,406dfd76a3fa223b41a5fc27329eb12e4c4c3f79970735a80e7ace3f1ca87d45,Space Oddity (2015 Remaster)
 27,Say My Name,Destiny's Child,1999,https://www.youtube.com/watch?v=KzMw3Pp0aqg,00d31b90e922b2c82f718d7f2471d45109a413b9308ef02e3542562f00cda2d4,Say My Name
 26,Billie Jean,Michael Jackson,1982,https://www.youtube.com/watch?v=Kr4EQDVETuA,74a7776fe54d5f47446c3aea8474417ac4701635548648a3429711c848cb2de9,Billie Jean
@@ -207,7 +207,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 20,Video Games,Lana Del Rey,2011,https://www.youtube.com/watch?v=_ddXx7DuX5w,9d9367bf95641245f4416c9450a88947e6318f512b6a64622349bf4946945a18,Video Games
 19,We Are Young (feat. Janelle Monáe),fun. - Janelle Monáe,2012,https://www.youtube.com/watch?v=f_K_0SNaRk0,d5cf9d945e9627f412b711701fb00d70472395a8c1d6059b0751654702027881,We Are Young (feat. Janelle Monáe)
 18,Believe,Cher,1998,https://www.youtube.com/watch?v=LjIYObMgPNQ,a4c0fab49a13ff536c8c7e255f4531d0c5312a82e26b6a401b3d35934d95cdd8,[HD] Cher - Believe
-17,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
+17,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
 16,i like the way you kiss me,Artemas,2024,https://www.youtube.com/watch?v=jVBsM8CM0AE,c5cae47061793ef3908b35ee22445c8ad5bf5bf6e902f3ff411aa8b751ba855f,i like the way you kiss me
 15,Desátame,Monica Naranjo,1997,https://www.youtube.com/watch?v=FiMA3xxVlO0,ab9f7abc32721a152553954e203752b375a0829f1bf2081e1260c89c4db458bc,Desátame
 14,Havana - Remix,Camila Cabello - Daddy Yankee,2017,https://www.youtube.com/watch?v=V3281DpqfMM,1e27cfbf1f444266b2500021826af79371083f025f28726c7617650d42856330,Havana (Remix)

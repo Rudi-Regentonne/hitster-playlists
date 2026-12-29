@@ -91,7 +91,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 219,Engel,Rammstein,1997,https://www.youtube.com/watch?v=jQjdEDWDeQ8,72a91d90cd9b16ce75097d0c9835531ceec3fd8f2a231cc9be2a97ab0e757fcf,Engel
 218,Torn,Natalie Imbruglia,1997,https://www.youtube.com/watch?v=rIGAt5yvfmw,5a539f8cf1df564162ecf798ebe6741e7943dc5a20fa773721f5b85b53aabf8e,Torn
 217,She Drives Me Crazy,Fine Young Cannibals,1988,https://www.youtube.com/watch?v=bYzfiTdrgRU,425596bb0f29cb0006853c5a33695be8028ffec4aa5688b182a3d55dbffa9081,She Drives Me Crazy
-216,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=xu1MLfCD5Mo,019b6539a7a930fc39c51451c250ed46dd18a09bcff09ddd96a88b017d8b70c0,Gimme Hope Jo'anna
+216,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=R-ZplG81oZg,ca8cf7452d9699c38e958594a5b154dd1fa5ae1fc0ecbaea1ce14797e887cfb3,Eddy Grant - Gimme Hope Jo Anna  1988
 215,Numb / Encore,JAY-Z - Linkin Park,2004,https://www.youtube.com/watch?v=gNc9UGstcKk,627d7419f44d062de050cd0b7d8a6e1f74cdeec79c3dbee232f5d64fbfbe57ec,Numb / Encore
 214,Can't Hold Us (feat. Ray Dalton),Macklemore - Ryan Lewis - Macklemore & Ryan Lewis - Ray Dalton,2012,https://www.youtube.com/watch?v=96L5sV7rqX0,ee2b753bd3dda1641ac185b7b278fdaa0884a76994fa4b40d6aa0290f7afde43,Can't Hold Us (feat. Ray Dalton)
 213,How You Remind Me,Nickelback,2001,https://www.youtube.com/watch?v=vkvrbbtnp6s,66bf96b7f79b6c6b1c217f0c0992a11a75e63a1baf157edb838c7d15e21216d8,How You Remind Me
@@ -213,7 +213,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 97,"MIEF! (Nimm mich jetzt, auch wenn ich stinke) - Video Version",Die Doofen,1994,https://www.youtube.com/watch?v=hI7lH07rRQc,1a59edb1ef3e3ed7845ac4c212c85a88730b7c2b044ca257783a18e7ced1c01f,"MIEF! (Nimm mich jetzt, auch wenn ich stinke) (Video Version)"
 96,Could I Have This Kiss Forever,Enrique Iglesias - Whitney Houston,1999,https://www.youtube.com/watch?v=w44uKxn0Ov8,f5e86dde1c465d0b1521653f36904e80d34c09f57fb693b0afad277e37b787f6,Could I Have This Kiss Forever
 95,No Son Of Mine,Genesis,2004,https://www.youtube.com/watch?v=0f2Pt1aqDMo,5f02c5970d34eaa3c275fa766e0c316ca39f2de0b4f1886d994f8d90dd4b37bc,Genesis - No Son Of Mine (Official Music Video)
-94,Space Oddity - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=PPlnHcw7s8M,3a6827f6718925344bf9625aa7889d7c0d98ff0d7a903e3c0dc2b2edbe7ae06a,Space Oddity (1999 Remaster)
+94,Space Oddity - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=iYYRH4apXDo,ea0584cf656b25480cb4a7084e3826b98c2bc822415f02f97fd0b8db7dc9c258,David Bowie - Space Oddity (Official Video)
 93,Manic Monday,The Bangles,1985,https://www.youtube.com/watch?v=rHQrSx9LRN8,00ff830a8a7cbb814e40018d408f20cc7e1503b191d7a88431de25bd950a891e,Manic Monday
 92,Das Boot,U96,1992,https://www.youtube.com/watch?v=0snTYLgg9w0,8101282bc6a6e306e4493324014ff8590c92532153bd3e6b446420b53bd0fd8b,Das Boot
 91,Wahnsinn,Wolfgang Petry,2010,https://www.youtube.com/watch?v=LtNY7Fnva0Q,c4953d287d7b52750f88c19e946ef8d43eca32d32c9ac4b4372c8abba425d0f9,Wahnsinn
@@ -271,7 +271,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 39,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,1987,https://www.youtube.com/watch?v=6xzN8Nt0Pok,9f2cfa38df26b5bc0bd1e929a27d3f95c7ef0968063c73870efb85dca9552218,I Wanna Dance with Somebody (Who Loves Me)
 38,Don't Go,Yazoo,1982,https://www.youtube.com/watch?v=Wg6VS3OL06Q,c74a3b4c1f258f3815250d3dbd7a6822b52eaaf82d65543c55f09c0ecc33b070,Don't Go
 37,Volare (Nel Blu di Pinto di Blu),Gipsy Kings,1989,https://www.youtube.com/watch?v=aB7yt8tF2TI,114c7f6bb2c036f572e9020573534878fe293233f352d5f38780ea6870cbeca5,Volare (Nel Blu di Pinto di Blu)
-36,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=MkQK83Tf9so,9647fd05e5194a3bf3cffa179fba0aba1a9560a5f8b885bf9ecaa84e7afd0ade,Under Pressure (Remastered 2011)
+36,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=a01QQZyl-_I,49df3efc0252a96fdb53a88c78e9761063f70c0991b288fc7663dff221e78b98,Queen and David Bowie - Under Pressure (Official Video)
 35,Have You Ever Seen The Rain,Creedence Clearwater Revival,1970,https://www.youtube.com/watch?v=Xwy-3aI435o,9a5523c11ebfe42f16edcc5f950b431b5a72128f640ca10e9ce8f6a0844f3494,Have You Ever Seen The Rain
 34,The Hustle,Van McCoy & The Soul City Symphony,2007,https://www.youtube.com/watch?v=_0q983kL76I,9b041db605d21a72a31c75865f7ac13cc960476da6a0728ec0319dda70a79853,The Hustle
 33,Skandal im Sperrbezirk,Spider Murphy Gang,2003,https://www.youtube.com/watch?v=t5AKhZHjSU0,2ebb94d5c0d69fb388f13f095ba449873ca5e507cd8b4be0a3230d44610b64f6,Skandal im Sperrbezirk

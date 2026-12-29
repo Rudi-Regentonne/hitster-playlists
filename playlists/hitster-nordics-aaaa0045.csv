@@ -40,7 +40,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 270,I Give You the Morning,Tom Paxton,1969,https://www.youtube.com/watch?v=Pun-y0uGT_8,1268567af6b5c247780d81412d3d0fb2520f1e8c80ba44e929e70eba9a0a8e2f,I Give You the Morning
 269,(Sittin' On) the Dock of the Bay,Otis Redding,1968,https://www.youtube.com/watch?v=SQJwPcZvuA8,c0508b84e1907bb38ecdd6c4680e7a0f8b07ee4656c3e0e7586547642dc586a6,[Sittin' On] The Dock of the Bay
 268,Bad Habits,Ed Sheeran,2021,https://www.youtube.com/watch?v=hJWSZDJb-W4,a2dfe3024c278d31b9e6db686cb0515ef0758bcef3122e7aa33935cfe54e168d,Bad Habits
-267,Heartbeats,José González,2003,https://www.youtube.com/watch?v=xYd56Ub0Msw,1c2307cb582a1fdd2f6006e68fb9b62e9c3caab5230d3a4bd12a9305a4aa0f7b,Heartbeats
+267,Heartbeats,José González,2003,https://www.youtube.com/watch?v=ik_BQYbbZ5U,8eade16b129766c65ac160ec3c222c777dd2a9abcf227e10abbc8b88a13c74c2,José González - Heartbeats (Lyric Video)
 266,When Love Takes Over (feat. Kelly Rowland),David Guetta - Kelly Rowland,2010,https://www.youtube.com/watch?v=zS_O0xHOsGM,225e5fb30d08a7c075318914a30207a91bc8e86d53d47bc384ef172a7f9ed986,When Love Takes Over (feat. Kelly Rowland)
 265,To Be With You,Mr. Big,1991,https://www.youtube.com/watch?v=nW8O5CtnRvk,b808f719b1d9ac0b8f43ffcece79fa4fdba0c951f64c10bae2e3fdcf11dec58a,To Be With You
 264,Cry for You,September,2007,https://www.youtube.com/watch?v=hdIV_3IOQlM,5d638b01175040a7262623f1bba76849e182ac3e29980fe62f927c500c0273ea,Cry for You
@@ -136,7 +136,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 174,Best Day Of My Life,American Authors,2014,https://www.youtube.com/watch?v=P7jhL2zsx4A,342495c58f2a89e3a4c25207ee1f92bad0df43c93640bd8bace0ec01f0a6aee8,Best Day Of My Life
 173,Red Red Wine,UB40,1987,https://www.youtube.com/watch?v=sRQWl1xrIYY,1edbfc1effc5bc7d1649a1e1f8c1c2d22d063e791820cdc696fbb1e7a320a3fd,Red Red Wine
 172,Bandstarter,Brainpool,1995,https://www.youtube.com/watch?v=3hBnZXHaZqA,a7cc2ecb57fca2b3b871cab72c9f92a8595b5931b0767199ee73537206763e67,Bandstarter
-171,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=3mWbRB3Y4R8,cc5e7d5ca987968e691d85854a00bf3fbe3a91003667f3ff5cbdb3dc04a8bbb4,Don't You Worry Child (Radio Edit)
+171,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=vRqbSgp8w38,884b34cb57ff8ef5902da40e0fc674d3104ee9904d5779be5403f1833a2cda1f,Don&#39;t You Worry Child (feat. John Martin) (Radio Edit)
 170,I'm an Albatraoz,AronChupa - Little Sis Nora,2014,https://www.youtube.com/watch?v=5Kxcm3249HM,4e45376495e05569b79e57b5cf1c92980c43618a047c4266392ff5fa1148f860,I'm an Albatraoz
 169,All The Small Things,blink-182,1999,https://www.youtube.com/watch?v=5_PBNZXlzp0,4e6795f1bf7d5bff4d257346d2a06dea13ae9abd76ad80efc2f3ff075a15c684,All The Small Things
 168,One Of Us,Joan Osborne,1995,https://www.youtube.com/watch?v=NJhBiJnG83M,84a28a1d8a070114cc02fa5599a7a8a57de351e0b7bb87c9ac98578bcd9227b5,One Of Us
@@ -147,7 +147,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 163,Himlen runt hörnet,Lisa Nilsson,1992,https://www.youtube.com/watch?v=d8s3yf9lEpk,083db49d19f0169b686a8d9c37a6b877e2177c197b7c4d542d3fc0e9cd082da1,Himlen runt hörnet
 162,Rhythm Of The Night,DeBarge,1985,https://www.youtube.com/watch?v=PNRhCZkQoYY,3ecc6955e77242668cacdb53a2e45fc1d19e8884305be5917077e48d7e025b5a,"Rhythm Of The Night (From ""The Last Dragon"" Soundtrack)"
 161,Woman in Love,Barbra Streisand,1980,https://www.youtube.com/watch?v=ryGlgkvqzKE,399e96458711cc62cbbc375179c73976bf8487cbf66dabc679325d7df7753b04,Woman in Love
-160,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+160,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 159,Kitty,Racey,2009,https://www.youtube.com/watch?v=h3JxiB4FLjU,90571b0d91904aa7ea74f3b712de47c5b7885224c3414b8ed615b4f267b576ab,Kitty
 158,Kiss from a Rose,Seal,1994,https://www.youtube.com/watch?v=lkzXi4cmdJk,c2dd0bedc87f8aa643f1468021b9dbed8ef971158d2a1d468a607fd0afa1a6f4,Kiss from a Rose
 157,Drops of Jupiter (Tell Me),Train,2001,https://www.youtube.com/watch?v=qthko5ppHcM,3194b8a8776b60a4a6faec3aff168daf1605e98288e56ff23a8abe0cbea3c388,Drops of Jupiter (Tell Me)
@@ -299,7 +299,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 11,I'll Take You There,The Staple Singers,2007,https://www.youtube.com/watch?v=FXq3TPvh1Wc,0494f2cb4948a17d60ac8570b8e9ac4a0556f5dd1742f1725e75a1d283badd21,I'll Take You There
 10,Änglahund,Hasse Andersson,1982,https://www.youtube.com/watch?v=49mLR0zRFvE,52344c2b07de1d0ff7a05027f4bd049546e9ddbfd88f4ad73130eb4807acb33c,Änglahund
 9,Ooh Aah...Just a Little Bit - Motiv8 Radio Edit,Gina G - Motiv8,1997,https://www.youtube.com/watch?v=vqphbhzopZU,784af0c612577b53f58bc53464bfb1a77334f7afd89c3140f71ff6408d178408,Ooh Aah... Just a Little Bit (Motiv8 Radio Edit)
-8,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
+8,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
 7,Rockstar,Nickelback,2005,https://www.youtube.com/watch?v=jgM60nige4Q,2073faf5b1389bf9d819311ced3a0185867c73bfd996368703327132efff8a53,Rockstar
 6,Worth It (feat. Kid Ink),Fifth Harmony - Kid Ink,2015,https://www.youtube.com/watch?v=aVM8-TXXxsQ,97a096415a8fc33f80a4862dbcf42604f26f0af41c11aff834e3730200aaa9cb,Worth It
 5,The Middle,Zedd - Maren Morris - Grey,2018,https://www.youtube.com/watch?v=lIa5DJbpw7s,8e44dd8e535575dff2c6ae6b6e0c2e41df38868b04bcb991697838220e92ce32,The Middle

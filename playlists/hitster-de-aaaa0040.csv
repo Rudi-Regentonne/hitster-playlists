@@ -54,7 +54,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 53,Get Lucky,Daft Punk feat. Pharrell Williams and Nile Rodgers,2013,https://www.youtube.com/watch?v=CCHdMIEGaaM,3dd0a8a867c1bfcf2bb314ff24e59bd46b08bc4f7092f229d4d3c0b459019a66,Daft Punk - Get Lucky (Official Video) feat. Pharrell Williams and Nile Rodgers
 54,Bon bon vie - Gimme the Good Life,T.S. Monk,1980,https://www.youtube.com/watch?v=LIb88vvqXUE,ef8e654a5e371eed34b1ab79cdb4564d00e72f4b88c5cb6bc9ca26b53fa94c6e,T.S. Monk - Bon Bon Vie (Gimme the Good Life) (1980)
 55,Listen to the Music,The Doobie Brothers,1972,https://www.youtube.com/watch?v=nbVE-1rHyVY,24d98b64246519b548d7f77bea8c522105fbfb5931ab5af40e27e18d3b3d622d,The Doobie Brothers - Listen To The Music (Official Audio)
-56,SexyBack (feat. Timbaland),Justin Timberlake,2006,https://www.youtube.com/watch?v=3gOHvDP_vCs,6a0d76538647fc6365a18ff5a93f7701dfd2e2807a0edf35c726bb23a49e60be,Justin Timberlake - SexyBack (Official Video) ft. Timbaland
+56,SexyBack (feat. Timbaland),Justin Timberlake,2006,https://www.youtube.com/watch?v=Cg6IDiTqIUs,fdd9d49bfb857bfa8e4e8674ae515a88ffe1987a70eab00319618a2c06bd52f2,Justin Timberlake - SexyBack (Lyrics) ft. Timbaland
 57,"5, 6, 7, 8",Steps,1997,https://www.youtube.com/watch?v=cn3HqvVkFj4,ab4bdee1cd3eeb44a56754f434c551ff04c1f383d70d0fe5c8af282ef652c161,"5, 6, 7, 8"
 58,Let Me Love You,DJ Snake,2016,https://www.youtube.com/watch?v=euCqAq6BRa4,2d456cc79a5b54dd40f548283556635537c0ef4564e50a1da755fda8df39195a,DJ Snake - Let Me Love You ft. Justin Bieber
 59,My Heart Goes Boom,French Affair,2000,https://www.youtube.com/watch?v=JcaTbyUkacA,f72a7af1deaa592b61d13dd04893b1b8c446a903dc3d834132bc0b96ada88b67,French Affair - My Heart Goes Boom (La Di Da Da) (Official Video)
@@ -129,9 +129,9 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 128,Be My Baby,The Ronettes,1963,https://www.youtube.com/watch?v=jSPpbOGnFgk,a5d6a8ce47cb266277edc841bff528815e2e8363dd50cc1d4f0bf57c7c79fca5,The Ronettes - Be My Baby (Official Audio)
 129,Round Round,Sugababes,2002,https://www.youtube.com/watch?v=FHh86ySgKrA,6e4b15526ddfcaab68ed48c130e10273e0fe745f2a7a1308e2e7db0bb1dfc347,Sugababes - Round Round (Official Video)
 130,Let's Talk About Sex,Salt-N-Pepa,1990,https://www.youtube.com/watch?v=ydrtF45-y-g,ebc16fd70771df5a6ab99e021dfb14cd0aca6109cb8d518633419613d61e9aea,Salt-N-Pepa - Let's Talk About Sex (Official Music Video)
-131,Ti Sento,Matia Bazar,1985,https://www.youtube.com/watch?v=ZoBrzWSOa24,4a9219cdb956e3960e9260ae74e47a97e3dbf5a36ef7a774336aa415c80bf29d,Matia Bazar - Ti Sento [MULTI] Karaoke - 1985 HD & HQ @LouVDJOfficialItaly
+131,Ti Sento,Matia Bazar,1985,https://www.youtube.com/watch?v=zZGnWfB7yv8,fa61d6822e46f5b408b73a9b14c91b59c6ff52a941e8df1265664ffca745757b,Matia Bazar - Ti Sento [Official MV]
 132,Stronger,Kanye West,2007,https://www.youtube.com/watch?v=PsO6ZnUZI0g,7a34d0616b9c272ccd5a6364b8fce3b2f9a7f536bb2082ce062bbff1b6dffb92,Kanye West - Stronger
-133,Candyman,Christina Aguilera,2006,https://www.youtube.com/watch?v=-ScjucUV8v0,29343b8abc46e2194d20b8766eaafb178c8750b05621465cd9edcf94e4853d40,Christina Aguilera - Candyman (Official Video)
+133,Candyman,Christina Aguilera,2006,https://www.youtube.com/watch?v=19t0U_5VXtk,e216617ed6260395e5d3b66f24d37a1b77ce30eb8102f8465dbb1df3b1645d50,[4K/60FPS] Christina Aguilera - Candyman (Live @ Tonight Show 2007)
 134,How Do You Do!,Roxette,1992,https://www.youtube.com/watch?v=nx2iLOvP0rM,3911c9df8e7e801e162b7ed6b61d071d0bce7ba956707343e19d41cfa898a7e2,Roxette - How Do You Do!
 135,Pray,DJ BoBo,1996,https://www.youtube.com/watch?v=aJbsdoDHUrI,23546c7075e9bf25bd82e4fa8249d20a82eb3edabe686f9a7e5bdf424d0001ed,DJ BoBo - PRAY (Official Music Video)
 136,I Want It That Way,Backstreet Boys,1999,https://www.youtube.com/watch?v=4fndeDfaWCg,b48034ff20d1e3281e485f32c67559aa679aea239369eca4e8e8935197aa925b,Backstreet Boys - I Want It That Way (Official HD Video)
@@ -223,7 +223,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 222,Run the World (Girls),Beyoncé,2011,https://www.youtube.com/watch?v=VBmMU_iwe6U,d9108cdc55ac7086c767a5f87694ac1e04d8afa6fa4c663ced4ed9539c09cb8c,Beyoncé - Run the World (Girls) (Official Video)
 223,All Along the Watchtower,Jimi Hendrix,1968,https://www.youtube.com/watch?v=TLV4_xaYynY,327b03d803d7f4cf021cbd4e854f709e47b8cc4ea0e94cb363e5084147e14328,The Jimi Hendrix Experience - All Along The Watchtower (Official Audio)
 224,I Can't Help Myself (I Love You I Want You),The Kelly Family,1996,https://www.youtube.com/watch?v=e1xkb9y34YA,4a9e020a35ef91d658125149e1d47fe029db7cf01f96e0b53379875461b0cde8,The Kelly Family –I Can't Help Myself (Official Video)
-225,Toxic,Britney Spears,2003,https://www.youtube.com/watch?v=LOZuxwVk7TU,a6115f8b16ae4eefccb37a3a774b2c7e762fdf0531408012eaf075c17eb1c932,Britney Spears - Toxic (Official HD Video)
+225,Toxic,Britney Spears,2003,https://www.youtube.com/watch?v=83AOwdfH1Z0,713564c6934b3805af9b1ea07fd579ca32845e09c5babe71f2c24ba6eff3d4dd,Britney Spears - Toxic (Lyrics)
 226,Express Yourself,Madonna,1989,https://www.youtube.com/watch?v=GsVcUzP_O_8,2ffea57cf20dc2810cdedfeb1d9c54e06d9ec5a45bbda0368b9d77e0c403dd19,Madonna - Express Yourself (Official Video)
 227,I Want You Back,The Jackson 5,1969,https://www.youtube.com/watch?v=iiGY7zX7VqQ,59eacff035bca2dc360b9cd8e52e2a5369768a14e21ee1806ac58ecfd1100078,Jackson 5 - I Want You Back (Lyric Video)
 228,American Pie,Don McLean,1971,https://www.youtube.com/watch?v=PRpiBpDy7MQ,e516a27d479be5f92fc23d6c3869630012ef0345a8a94afe887f8dda9fee12fe,Don McLean - American Pie (Lyric Video)
@@ -292,7 +292,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 291,Good 4 U,Olivia Rodrigo,2021,https://www.youtube.com/watch?v=gNi_6U5Pm_o,9fdd1182b1570c05e1fb3f01f9c1b88c65f6c81d59fa1538ce03c44d4c2fa556,Olivia Rodrigo - good 4 u (Official Video)
 292,Solo Para Ti,Alvaro Soler,2022,https://www.youtube.com/watch?v=5D_A4IBWSv4,704de690f6c9a228694f1a4ce4d7a759758d9f895128aa200e60a75fe61f1b26,"Alvaro Soler, Topic - Solo Para Ti (Official Music Video)"
 293,Gangnam Style,PSY,2012,https://www.youtube.com/watch?v=9bZkp7q19f0,7fb557f8c1f9e1e5ee43551217b506b75ba5586ea8d7d5896f1adda92dbd8138,PSY - GANGNAM STYLE(강남스타일) M/V
-294,Sun Is Shining,Axwell/Ingrosso,2015,https://www.youtube.com/watch?v=nbXgHAzUWB0,037c204a84c35fe917d8e08aebf690800c5fafe85e524b7c33236a94bd8a7783,Axwell Λ Ingrosso - Sun Is Shining
+294,Sun Is Shining,Axwell/Ingrosso,2015,https://www.youtube.com/watch?v=B4rQ_CA2Yy0,e4778eb01d3b252ba3cbc6cab79bd659dc4e9f73bbda58a7386c4b4ebbe60807,Sun Is Shining
 295,A Little Less Conversation,Elvis Presley,1968,https://www.youtube.com/watch?v=KThbNtVCFs4,67b682ca489cf4b33d1730108b7bee0e41f8fb5ea03ec24741416d117770d705,Elvis Presley - A Little Less Conversation (Official Audio)
 296,Oh Jonny,Jan Delay,2009,https://www.youtube.com/watch?v=3JG6yipKXVA,c2dad0a3794658bbb437ebeb7298773717576026848c9bcfb139f0db02e40c1d,Jan Delay - Klar (Official Video)
 297,Beach Baby,First Class,1974,https://www.youtube.com/watch?v=pvfIiJYMDF8,3b56e2a187bb09db732b77f66f662706fd92c269883d7e27196ac531ffbbaa8d,First Class - Beach Baby (Part 1)
@@ -301,7 +301,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 300,Twisting By The Pool,Dire Straits,1983,https://www.youtube.com/watch?v=PoiHWU4TcKQ,a238ad90b56625d760118c12f33419804589870a200cfccc1cccb3f0360ac5a7,Dire Straits - 1983 - Twisting By The Pool
 301,Wellerman - Sea Shanty,Nathan Evans,2021,https://www.youtube.com/watch?v=ErHFQ3r9K2Y,4220141ddc862f4cfa9fae3a2aea682dd6ff08f85f15c9f8ca0d901ffe716b43,Sea Shanty - Wellerman (Official Music Video)
 302,American Woman,The Guess Who,1970,https://www.youtube.com/watch?v=3r_qd2yxIsM,656bdcc9b8fac61f4ef3b5acbd6f8bbae960b2cb4b321bcfc4eb777691881b96,American Woman
-303,"Oh, Pretty Woman",Roy Orbison,1964,https://www.youtube.com/watch?v=ozrvHWkG5B8,2e593bc32a207f21a4f99ce1f915836c8ada2055e98e192cde40e77c8e3d3eb4,"Roy Orbison - Oh, Pretty Woman (1964)"
+303,"Oh, Pretty Woman",Roy Orbison,1964,https://www.youtube.com/watch?v=D3a8Seh3Cp4,a4cff44c06645381bf8b8db3d242722eeb903643ec498f62cde9caf69dc0f6c3,"Roy Orbison - Oh, Pretty Woman (Black &amp; White Night 30)"
 304,Lay Your Love on Me,Racey,1978,https://www.youtube.com/watch?v=P4rmaIzIDSc,d93f820fe44e111ceb02a244f96fd5a1d02413ca1c7705742d8febc2be0ed4e8,Racey  -  Lay Your Love On Me (1978)
 305,Rote Rosen,Freddy Breck,1973,https://www.youtube.com/watch?v=1xHjSWssks4,824e25618ec5a13964662c9ce1b07afcf217503e13a1631ba4c5e1e4392bf99a,Freddy Breck - Rote Rosen
 306,Daddy Cool,Boney M.,1976,https://www.youtube.com/watch?v=rYoALQp7BfY,25939fa76e64524898d29fb578e5292bf24c3bb5dad92066e2173ddfb6d3657a,Boney M. - Daddy Cool (Die aktuelle Schaubude 30.10.1976)

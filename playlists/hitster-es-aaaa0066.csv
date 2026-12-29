@@ -1,7 +1,7 @@
 Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 420,Real Gone,Sheryl Crow,2006,https://www.youtube.com/watch?v=HdimnI4Xtc0,dc5c3ef7df0014decc1d62e4c13d3614926bbb6b2d7389438a4d4ccb8d79974b,Real Gone
 419,My Love (feat. T.I.),Justin Timberlake - T.I.,2006,https://www.youtube.com/watch?v=3LmSjmcUNh8,60bb2d81c51eb541a4d90711f1c57b7990fe4666d638f747eda29bab34867ab0,My Love
-418,Green Green Grass,George Ezra,2022,https://www.youtube.com/watch?v=SDNIJRbNSc4,19b016e1d98afbffe57cba9a211ecb003e706a4caf67faf21d5dc4e29227dcc6,Green Green Grass
+418,Green Green Grass,George Ezra,2022,https://www.youtube.com/watch?v=VQeW62X8rEA,1370b21a7ac9a687be72e82d4d50509a76deb5f62a9f8e5bddadfe0ab16ce4cb,George Ezra - Green Green Grass (Official Video)
 417,Me Rehúso,Danny Ocean,2019,https://www.youtube.com/watch?v=-R4cfUgDRWY,06a1e021a64feb4af65047f3867afbe219b6bf1a0e13569aaa1c234c95386ef3,Me Rehúso
 416,A-Punk,Vampire Weekend,2008,https://www.youtube.com/watch?v=7yINQ_iszOg,6ae78b33747c86952c271e4550c13535dc9a0b87eb39251a5dcc69e3a74beb3d,A-Punk
 415,Speed of Sound,Coldplay,2005,https://www.youtube.com/watch?v=04tC72kZM_o,a6185ed549c0982a1ae668c2982c3e7078396f0ef8b73fd9087b15ce2bc1e4f6,Speed of Sound
@@ -40,7 +40,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 382,Ride,Twenty One Pilots,2015,https://www.youtube.com/watch?v=w1Smzzw_w7Q,1df39e5e4438c2cd6e23f5ecfc0c211467c8ffba506b4398a9bdf1c25fb96eed,Ride
 381,Todo,Pereza,2005,https://www.youtube.com/watch?v=OY7Sad4bakE,40694e527baf70b1cb30a68aaf3f719bf56306960622613373360501d6f60bc4,Todo
 380,Otro Trago,Sech - Darell,2019,https://www.youtube.com/watch?v=C7vfCJTQ-rw,2645d8557b4bbdc55b718c2f0db575135faa3e52e621d2e086659b75c834a433,Otro Trago
-379,Save The World,Swedish House Mafia,2011,https://www.youtube.com/watch?v=9TJGY8_22Kk,18fe13e3e3788f1327bbf88f8067202860283e9279831841c971846aee1990c4,Save The World
+379,Save The World,Swedish House Mafia,2011,https://www.youtube.com/watch?v=x25JkDZQWOQ,4abc6549d8c8c56afb3429d13c0675020d955acd29e3a0dee29c1ed1e5e51e57,swedish house mafia - save the world (official music video)
 378,Natural,Imagine Dragons,2018,https://www.youtube.com/watch?v=pXu6JC6-d_o,067a4f9cfe1be185e24e607c6463c43194e0fd56c60a470846b10c8998529781,Natural
 377,Watermelon Sugar,Harry Styles,2019,https://www.youtube.com/watch?v=KPM_BYl-EaQ,a5500de51e32c32dfc66cab5e1383b56e46fda20991c7cdcaaaf5b9416e7b90f,Watermelon Sugar
 376,Loco,Justin Quiles - Chimbala - Zion & Lennox,2021,https://www.youtube.com/watch?v=XF-NGLOfWxQ,15c077fb2b649718aa77ec2c6689e201fd99af1d50341aa9b2920851be7bd78a,Loco
@@ -53,7 +53,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 369,Ruby,Kaiser Chiefs,2007,https://www.youtube.com/watch?v=Q2IeFx48Bas,f8b3fd7d0c1eb6a69fff3b9cedb8f6ff39cb0fc05ec197527df908faacffeca7,Ruby
 368,Meet Me Halfway,Black Eyed Peas,2009,https://www.youtube.com/watch?v=n02efead1C4,0ed9b0bf61e67f0cfe899338be53ea05f0edc0a617a7172dfb0e7bb681eef961,Meet Me Halfway
 367,Hot N Cold,Katy Perry,2008,https://www.youtube.com/watch?v=vd3cv_FW5Jo,aee12db5afdead47bea13a80b43de9e555d35861d5ac1f75531a3889c1616a16,Hot N Cold
-366,Pa' Madrid,El Barrio,2007,https://www.youtube.com/watch?v=X3letp9NwSI,353e804a42cd88d5a6d435ffb113c5e45a6ba29460838d0f3d4a747748884039,Pa Madrid
+366,Pa' Madrid,El Barrio,2007,https://www.youtube.com/watch?v=W9JAFUTEacs,790ca33e9db3c23106ea8bf7a675fa7835aaef9775bff4926f760be567bfed7f,el barrio-pa madrid
 365,La Plena - W Sound 05,W Sound - Beéle - Ovy On The Drums,2025,https://www.youtube.com/watch?v=SEY1UKEmOrQ,3ca64aab0889e0cdc9890799f430ef990c0b3349e4405dee286a8fb8d7aebc6e,La Plena (W Sound 05)
 364,Team,Lorde,2013,https://www.youtube.com/watch?v=zTz_qdgEgMg,dbd63c2fe8f387de257bef81ed8780de53ba3b18bc4bc8c2a0fe4e0471ba202d,Team
 363,7 Years,Lukas Graham,2016,https://www.youtube.com/watch?v=brvvoFqFKd0,cc3cb16c28907645b29955c3f1560d67a8e19c436692ce43ed26bcc9e6e2dc81,Lukas Graham - 7 Years [Official Music Video]
@@ -216,7 +216,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 206,Clocks,Coldplay,2002,https://www.youtube.com/watch?v=8Xv_Hg8o1fw,d6f0fee702b80e9499167a06e4c5e75e79f7aa7d0efdd32dbed3cb2c0ac4d0d4,Clocks
 205,Fields Of Gold,Sting,1993,https://www.youtube.com/watch?v=_Am11wcyXig,024356aaaf80c9c6ef730d3d0ab2e2bd2dec12ce0293349d32fc8fa088d9c1e5,Fields Of Gold
 204,Listen To Your Heart,Roxette,1988,https://www.youtube.com/watch?v=XY6HBpLCkwg,b71ac2423c1d8cff587fa2476c7c9626a9d5e790d073efe50d8a4e06b1efc3db,I hired a Homeless MAN to Work in the PARK he SLEPT IN
-203,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=5-Nkknmx44Q,1bb99deb120df07e41c7fccc84dd28bcf2fe891cb25d7a09f4213226d95a29bd,That's The Way Love Goes
+203,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=2b_KfAGiglc,ce8daf3da6708ff5c23e8cd441016b01d4a33153a887261311432026f9c941bf,Janet Jackson - That&#39;s The Way Love Goes
 202,Disappear,INXS,1990,https://www.youtube.com/watch?v=rxVNUNnzL6Y,54ee4fc9eca224a1558412c7b4a6b04c1b9d0fabd2422c50a06151ac58e5117b,Disappear
 201,Lento,Julieta Venegas,2003,https://www.youtube.com/watch?v=ZSIzwYzCkHQ,0c510ff199c15a2576eb400dc0c31d8c3fa2dd0c44970ec6c3e905996a097e88,Lento
 200,Mmm Mmm Mmm Mmm,Crash Test Dummies,1993,https://www.youtube.com/watch?v=NHOE0tcjtl4,525dd26fe0e30ef364e63da2d01f3e21576d4d34c52983990dac8aa9fd327285,Mmm Mmm Mmm Mmm
@@ -307,7 +307,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 115,If You Want Me to Stay,Sly & The Family Stone,1973,https://www.youtube.com/watch?v=jkzWSL-gEO4,5dcd6aefb5e0f9b4f428a0f279dd61a257630a1fa23880105fc73459937c2201,If You Want Me to Stay
 114,So Lonely,The Police,1978,https://www.youtube.com/watch?v=ewdBRb7RTNc,04a5bbbacfb2838ffd30fe068774ea7aae3d0bbea72789771f0a38234c7b78e7,So Lonely
 113,Breakfast In America - 2010 Remastered,Supertramp,1979,https://www.youtube.com/watch?v=D6bA59wDgYE,7eaf7457bb222ae1b272da382ddf9e2304a89580158f03f21697ab9f69763ae4,Supertramp - Breakfast In America (Official Audio)
-112,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=T358p-F4HRs,8a048d01529eaf6d622254f2e2950a99232c67f004354d745d3f21746ee6026e,We Are The Champions (Remastered 2011)
+112,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=04854XqcfCY,6cdd33de5038026e1e1cc24283de9be7b96e425d7ff63e2fdd9b4a85a0348545,Queen - We Are The Champions (Official Video Remastered)
 111,Back In Black,AC/DC,1980,https://www.youtube.com/watch?v=9vWNauaZAgg,6ea70c426613428d08e0065f4adf2fd2f6f955a13a4ba0aaeb32ff507ecdfdb8,Back In Black
 110,Soul Bossa Nova,Quincy Jones,1962,https://www.youtube.com/watch?v=tCP2aN7bqC0,48c96c0ea3cd8bd103d46bb342d06e32f072f6121b51e94a48d2c6569c7dc06f,Soul Bossa Nova
 109,Return to Sender,Elvis Presley,2002,https://www.youtube.com/watch?v=IFEkEsch5wM,c2355f1c0337dc293877d70e40da1c123165311b3cafbf82c84658d31892930a,Return to Sender
@@ -398,7 +398,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 24,Changes - 2015 Remaster,David Bowie,1971,https://www.youtube.com/watch?v=7fdhI3qUdSs,663981de9e0e7f11eb8a6f334a13348c28d9bab1f51ebe5043543bbc85964ad7,Changes (2015 Remaster)
 23,Dónde Están Tus Ojos Negros,Santabarbara,2000,https://www.youtube.com/watch?v=f-NySVys9D4,d2393633a181492e66f8fcdaa939167f41b2ea64841c56d72b8bff2b7a67a809,Dónde Están Tus Ojos Negros
 22,Get Down Tonight - 2004 Remaster,KC & The Sunshine Band,1975,https://www.youtube.com/watch?v=6js7Nwf_Svg,33cf000c637efbc9253def447007f7a97904ff153ed7cddecc3b08ae3503690d,Get Down Tonight
-21,Go Your Own Way - 2004 Remaster,Fleetwood Mac,1977,https://www.youtube.com/watch?v=W-AMl3VTP9I,c21a11e0ebad94f2b75775f86ba53afda6a7a5835f017363590d4becd69ad574,Go Your Own Way (2004 Remaster)
+21,Go Your Own Way - 2004 Remaster,Fleetwood Mac,1977,https://www.youtube.com/watch?v=Fz8oX5JCuLA,e10d1017b1d6e3a27d0a1582fb1b56e2568b2113c6c6ea75acfa1bd987bf8c1d,Go Your Own Way (2018 Remaster)
 20,No Particular Place To Go,Chuck Berry,1964,https://www.youtube.com/watch?v=QaAuiu8BLfs,6860514ee4f8ec98ffc1103a5433914074030f2afd264a170d580d3474910a4f,No Particular Place To Go
 19,Town Called Malice,The Jam,1982,https://www.youtube.com/watch?v=7owr1JRdtkE,07609175532104c4ff7441d44a0a5c04f5832c1a2eae680af12114ff1c770b59,Town Called Malice
 18,The Power Of Love,Frankie Goes To Hollywood,1984,https://www.youtube.com/watch?v=3-APuH5b46M,4ee47f19f2a0f444db1f7d45d8fdb2018fc443fe337d6f6f9321274d07b8f79f,The Power Of Love

@@ -31,7 +31,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 391,Lonely No More,Rob Thomas,2005,https://www.youtube.com/watch?v=KlbnUjv_-yI,a759e7f4af28c38d3b8b85051e9f558a42de9e7a25627ec7abda189f4f0e28b4,Lonely No More
 390,Fight Song,Rachel Platten,2016,https://www.youtube.com/watch?v=y5h_dukaB1I,bceb75610cdac0f21690e1441a072bfdd305d588e3e4c5f8d8ad89fc56aadbde,Fight Song
 389,Savage,Megan Thee Stallion,2020,https://www.youtube.com/watch?v=YICbV3MjRTE,65637ccae7c10f3257e77f8277bef900e6449eb274052fce7d3222458cab5518,Savage
-388,Teenagers,My Chemical Romance,2006,https://www.youtube.com/watch?v=GS1fFWNrIEM,7c30772d2c8e9fcb665242d4dcaa3d47a74228ef089a535691fb779502182f51,Teenagers
+388,Teenagers,My Chemical Romance,2006,https://www.youtube.com/watch?v=-JnaUZZaJNo,7dbcf3c0f3be4ea22d06784f6f7d903efad6825a5239aa806feb0d8597a55bfb,My Chemical Romance - Teenagers (Guitar Backing Track)
 387,ily (i love you baby) (feat. Emilee),Surf Mesa - Emilee,2019,https://www.youtube.com/watch?v=U5AfCwh1J9Y,8d31f7d711171a7043fbe37c233eb7660dd70d533afb1f3895d393ff11ee4315,ily (i love you baby)
 386,I Feel It Coming,The Weeknd - Daft Punk,2016,https://www.youtube.com/watch?v=qPRNIHxLhmc,b30ab778d3e5849901487def106222747101d65792ea2deabef0a35813014096,I Feel It Coming
 385,Baby,Justin Bieber - Ludacris,2010,https://www.youtube.com/watch?v=GqWYJT-iMTw,90d989c8c2aab265e9b8290808fdebc373e53952ee99639743b109137c8fc5ba,Baby
@@ -132,7 +132,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 290,Harlem Shake,Baauer,2013,https://www.youtube.com/watch?v=78PjJ1soEZk,a51354405671527a878bb000f90096d572efc39f3a5684a5eedeaedbf80785af,Harlem Shake
 289,Burn,Ellie Goulding,2013,https://www.youtube.com/watch?v=lFX_15NRpmw,ce3749dbcbc824e52609097ff8c48e1d3d4cfcbb754b27b8edb396ecad0df2e0,Burn
 288,vampire,Olivia Rodrigo,2023,https://www.youtube.com/watch?v=aHmg0jsmNhg,790f8f41f8fded0c74293b33d3eb7c9bc2cd8ee60b6ced493211c63e654ecb4e,vampire
-287,With You,Tyler Shaw,2018,https://www.youtube.com/watch?v=uucmbzIkOng,746ad124548f1c765a370f3f79a39307f4b7f34d68e39f62e2a0014c57887b86,With You
+287,With You,Tyler Shaw,2018,https://www.youtube.com/watch?v=wm_QAEQUs9A,8b0212fa821b75aeb34f1e585e2a8c6fb98e5a69512a519e767c264f591e4cc9,Tyler Shaw - With You (Official Video)
 286,Forever After All,Luke Combs,2020,https://www.youtube.com/watch?v=tfKddO3gXIk,043d138a4b97f965f01e0c109a834067ad113c86674ad54d4a1fd57fdafbe252,Forever After All
 285,If I Can't Have You,Shawn Mendes,2019,https://www.youtube.com/watch?v=ORgOsy_9WB8,c5c7ffa1e9b2cbf31077b321f206ff86417dd8c5dd54bc42aa96cf88befabb5a,If I Can't Have You
 284,Good as Hell,Lizzo,2019,https://www.youtube.com/watch?v=xZdj3LM5X1M,c8a9c023569168a4fe7ae8dc29e2d554f5ea7330c2f7b070b778b14c3e1174b4,Good as Hell
@@ -241,7 +241,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 181,Like a Prayer,Madonna,1989,https://www.youtube.com/watch?v=ilottRbDnGY,9bc2689deda2fad42b621946c56e6a83e97e427f461e0fcd7c00dfab66349a47,Like a Prayer
 180,Emotions,Mariah Carey,1991,https://www.youtube.com/watch?v=0BEf5AWLvJc,260e9e1ac279bf16e492d3840804ffb9473768066d2406bcfaa4d3ec598f3f81,Emotions
 179,Lovesong,The Cure,2001,https://www.youtube.com/watch?v=m71ou80YwQs,4969d834efe72e7932e4c62ed83997de1f9dcf825a1f139176064787ac35e1d9,Lovesong
-178,Suicide Blonde,INXS,1990,https://www.youtube.com/watch?v=SiuqfBI3mVs,3dc6a8e5f0efa7188017ac1d071c4faeff2b5ff798c30ffed2ed41886efa2b91,"INXS - Suicide Blonde | Live At Wembley Stadium, 1991 | Live Baby Live [4K]"
+178,Suicide Blonde,INXS,1990,https://www.youtube.com/watch?v=Ma4TOv2f_WY,c5a4085fc90d18c3c803624b0f764f4fe693ebc2f318a7cd05c36a27284c4670,INXS - Suicide Blonde (Official Music Video)
 177,Venus,Bananarama,1986,https://www.youtube.com/watch?v=T6DK_rJ7Kyw,ad2c010df8da75b98356065950e056844329c3e953ab78d6c7e4cfd6d9d18845,Venus
 176,Talk to Me,Stevie Nicks,1986,https://www.youtube.com/watch?v=CaPXFcbKDYs,f8a293309540d50f038915a777b138006465da1f0c4c5d2cb60200934c172b22,Talk to Me
 175,Hungry Eyes,Eric Carmen,2012,https://www.youtube.com/watch?v=x653F7beSpY,fa429ae9b37f83168cc4407b4f87e7de963ffbedb6782d067e5c836fe42c80ac,Hungry Eyes
@@ -307,7 +307,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 115,Alone Again (Naturally),Gilbert O'Sullivan,1972,https://www.youtube.com/watch?v=vXL7y6km0a8,2342ab49f02050af9f4007102af08dca30e15a3c73510ca9d40ab2f878a33e74,Alone Again (Naturally)
 114,Baby I'm Burnin',Dolly Parton,1978,https://www.youtube.com/watch?v=pl0q1x7nRf8,11e902b4765c1c6d1cb0705196fc1b1f1e7835c8146f2ebfe499a1f3122dde75,Baby I'm Burnin'
 113,Renegade,Styx,1978,https://www.youtube.com/watch?v=E9eLz4DrwF8,e28a5781e49501a59de69b2e1a59e2c96b48126611cef4b3174b60f022cf5dff,Renegade
-112,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=T358p-F4HRs,8a048d01529eaf6d622254f2e2950a99232c67f004354d745d3f21746ee6026e,We Are The Champions (Remastered 2011)
+112,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=04854XqcfCY,6cdd33de5038026e1e1cc24283de9be7b96e425d7ff63e2fdd9b4a85a0348545,Queen - We Are The Champions (Official Video Remastered)
 111,On the Road Again,Willie Nelson,1988,https://www.youtube.com/watch?v=ZihlvPIx3qM,f9d5b93501148b8071662a714deb7cf5f5319291db6e3e23f90f025a41db87be,On the Road Again
 110,Stupid Cupid,Connie Francis,1996,https://www.youtube.com/watch?v=Y3edk9xfoUI,d8ed29e20b7bb5d242cbe7c7e0471e7b871b689330d7100cd1936a15913c0dd2,Stupid Cupid
 109,Stay,Maurice Williams - The Zodiacs,1987,https://www.youtube.com/watch?v=iO615rTYEmc,0aa9a433c3f48f3dbed97eb2ce9aee5ea66f584891240af79a7cffcf1620dd70,Stay

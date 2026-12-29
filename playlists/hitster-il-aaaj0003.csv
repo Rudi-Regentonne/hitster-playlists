@@ -9,7 +9,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 8,Milkshake,Kelis,2003,https://www.youtube.com/watch?v=pVfFPuUYRXY,973cec51a7cbea86500db6d28bd83a6802a5ad888bb22c45b7ff6399adebdd4b,Milkshake
 9,Get Busy,Sean Paul,2022,https://www.youtube.com/watch?v=j0DjzHwZekY,1b7d7d3fa371675a185d20933d6dbd2b5b837f618c11b0c0e5e1dd907b0c88e7,"4 MIN DANCER BARRE ARMS (Sean Paul ""Get Busy"")"
 10,Walking On Sunshine,Katrina & The Waves,1985,https://www.youtube.com/watch?v=HmR2IZjuMVc,79e14c532281b39611b4f550a937e3b6207a56b5fc66d1dbb9a72fedd1237eca,Walking On Sunshine
-11,Don't Stop Me Now - Remastered 2011,Queen,1978,https://www.youtube.com/watch?v=5LLXGTyBqkU,072b4a3caf1f91085fda1ce42101bae5e5572d96e23933df4eae6c09e98bbf62,Don't Stop Me Now (Remastered 2011)
+11,Don't Stop Me Now - Remastered 2011,Queen,1978,https://www.youtube.com/watch?v=R8xYWbRNzyA,9a0eb7336dac884d35af4f215b011435827d1efbf42ad80711d478d798184160,Don&#39;t Stop Me Now (Remastered 2011)
 12,Family Affair,Mary J. Blige,2001,https://www.youtube.com/watch?v=byFdFFgTnCc,88334c12a7dbb1eccbcc04fe8b4b49e0bb89d00db1a063ac8e3b487c589a985b,Family Affair
 13,Together Again,Janet Jackson,1997,https://www.youtube.com/watch?v=n8a95tCt4E8,f9b2b5d8e33bb3f644006d643fff736c3d6d48ef655c3f95a2c458ba963129e8,Together Again
 14,MMMBop,Hanson,1997,https://www.youtube.com/watch?v=S3Oyipl36YQ,39537c1ef56e3a018c3923989fb28d07cc488ac6ee4f0767d8aa8d88340a940b,MMMBop
@@ -46,7 +46,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 45,How Deep Is Your Love,Bee Gees,1979,https://www.youtube.com/watch?v=lQkB4i0KQa8,f4283d11b3db74aa709d6ece19a1a40b62f83d0d66c0c51b77f6e82a5933a77c,How Deep Is Your Love
 46,A Sky Full of Stars,Coldplay,2014,https://www.youtube.com/watch?v=KWuyx6yZ21U,28ba52b4e8b18afa3606a9211de1c6b77ca34085fcfc657d4fe0004ea5c22d3e,A Sky Full of Stars
 47,Don't Go,Yazoo,1982,https://www.youtube.com/watch?v=Wg6VS3OL06Q,c74a3b4c1f258f3815250d3dbd7a6822b52eaaf82d65543c55f09c0ecc33b070,Don't Go
-48,קצת משוגעת,Sarit Hadad,2003,https://www.youtube.com/watch?v=1MAEmYwnoc0,d1c23123f8ba1af0a01306bb895964ccf11de4c937c6764db3ef60625febfbe4,Ktsat Meshugaat
+48,קצת משוגעת,Sarit Hadad,2003,https://www.youtube.com/watch?v=on7hVLltYSY,f86b30f936b5d8aa2b18f563244edb8e1f2ece0f33615e473ecc1078d187cd2b,כמו סינדרלה
 49,One More Time - Radio Edit [Short Radio Edit],Daft Punk,2000,https://www.youtube.com/watch?v=WYhv-hR6Q2U,ff5e8c335f5b0021e69a64246fd0d0f2246b35fec6cce3a3efe7eb67c6b750ad,One More Time (Radio Edit)
 50,Prayer in C - Robin Schulz Radio Edit,Lilly Wood and The Prick - Robin Schulz,2014,https://www.youtube.com/watch?v=aczouaO5L_k,5fda9088dee8574b01a5ea414a82411cb8706f48bbb72f582c898bf7f7487d98,Prayer in C (Robin Schulz Radio Edit)
 51,Great Balls Of Fire,Jerry Lee Lewis,1989,https://www.youtube.com/watch?v=0VJ1NuAbEBI,326e98bf9c1b187fb5c52fea90a1bd6e49d9dd6566f01874d4e202d6909fc536,Great Balls Of Fire
@@ -74,7 +74,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 73,Back To Life (However Do You Want Me),Soul II Soul - Caron Wheeler,1995,https://www.youtube.com/watch?v=oUOKf-UzHVo,2dcfca637f3c2b48d4e63e1810da2aef583ead0e0fe28baf078ad0a6759f9f86,Back To Life (However Do You Want Me)
 74,ישנן בנות,Lehakat HaNachal,1967,https://www.youtube.com/watch?v=ARrHZM_dOqw,6e71ee1af90d4687f6e8d4c4e30d2f1773233c74a34dd155abe24ab39b509dfc,ישנן בנות
 75,This Is How We Do It,Montell Jordan,2015,https://www.youtube.com/watch?v=Gxa7WeTCoQE,311c1072ad37a8e8499d363dba4adc17b160781c2924aa26aae34377e2659836,This Is How We Do It
-76,It's a Hap-Hap-Happy World,Ambrose & His Orchestra,2017,https://www.youtube.com/watch?v=-45EuAFjycc,f18b795f7eebe30ac6cf5ab6d620534656645c9469f33fdb105d86fd9fce0cc1,It's A Hap-Hap-Happy Day
+76,It's a Hap-Hap-Happy World,Ambrose & His Orchestra,2017,https://www.youtube.com/watch?v=QxofvyTBdXo,69df0cad5f3f4f11c495d870ca6e868042662b0feeed66f6205d7c67584e829d,"Ma, I Miss Your Apple Pie"
 77,(It Goes Like) Nanana - Edit,Peggy Gou,2023,https://www.youtube.com/watch?v=XOsY3W3dlI0,37403f48bf94a49dbe52b4ace2aea8650f1433d422f8eae66249e029e7a21b77,[It Goes Like] Nanana (Edit)
 78,הפיג´מות,HaPijamot - Yoni Bloch,2003,https://www.youtube.com/watch?v=l05CneUnp8U,063c599d3a67c180e0fd1cc82d99a6010dfdf25435b812b1b1a9f05d7ed2d9e2,הפיג´מות
 79,Like a Prayer,Madonna,2009,https://www.youtube.com/watch?v=zz_yJrQ5u5o,f798b454843641f5af488560f0e36ad4d36a2f1ceeac0f792298d48a548979ef,Like a Prayer
@@ -90,7 +90,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 89,Bananza (Belly Dancer),Akon,2005,https://www.youtube.com/watch?v=_cW5R6OOPhE,1a30640b9d862e0a3254d3ca5dface23f61a5ba02eb55299eccc760844332ef9,Bananza (Belly Dancer)
 90,Let's Twist Again,Chubby Checker,1961,https://www.youtube.com/watch?v=Frw7U5X8dhg,dfd240ac9820347ce881ce7353a1b7eb69b02f35892f4147ffe9e81c1f0afa36,Let's Twist Again
 91,ג'סיקה,Ethnix,1993,https://www.youtube.com/watch?v=4l7oVVke1YU,d9430d292bbd6500a2df5f4d259057997849cbc0956d207395e50bbd7065cf0e,ג'סיקה
-92,לזוז,Hadag Nahash - MC שירי,2003,https://www.youtube.com/watch?v=v5xfDZdWsPk,1739d206da6e9e37593d03e9497b729b122abdc88fb6d2dcc053635472ae5278,Lazooz (To Move)
+92,לזוז,Hadag Nahash - MC שירי,2003,https://www.youtube.com/watch?v=G7yGqTLqdDM,87ba5ea68497c1eed4cd94fd9d6dccaa38e3a67f55ee51d9830f5b8025c975b6,הדג נחש ואמסי שירי - לזוז
 93,Mo Money Mo Problems (feat. Puff Daddy & Mase) - 2014 Remaster,The Notorious B.I.G. - Mase - Diddy,1997,https://www.youtube.com/watch?v=ioYkj7SjhbY,2f0711a1d66996aa5d5939c58c32dc0c5b8fd9c54b6258521fa92156387898d9,Mo Money Mo Problems (feat. Puff Daddy & Mase) [2014 Remaster]
 94,ילדים זה שמחה,Habrera Hativeet,2019,https://www.youtube.com/watch?v=TcisDAr8Buo,5e63a4f15074f6b5392fb09ec357cf77412657270c1bd202159b0b517b1ee281,ילדים זה שמחה
 95,Without Me,Eminem,2002,https://www.youtube.com/watch?v=tqxRidAWER8,038e73a9d18ba5a70ac2af68f31cbc3914f69d64c5bf1a9e54d12d9beee30efc,Without Me
@@ -125,7 +125,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 124,Lucid Dreams,Juice WRLD,2018,https://www.youtube.com/watch?v=hHtv2XMZlKs,237b8440f785f0bc4498a3ab986be30ae3e794b030dca33804493257e718cbe5,Lucid Dreams
 125,רוזה,Yehoram Gaon,2010,https://www.youtube.com/watch?v=s7bOBoTCeM4,26f423108449cbb624ac77ef13e5c854bde7129aa87322cfc3bbfa9110bf0454,רוזה
 126,...Baby One More Time,Britney Spears,1999,https://www.youtube.com/watch?v=91Niv2q4gvc,074136d41a8f97a56bf3d162f7072b24ddf3cb62d3e2f31f7510bafe969ba0ff,... Baby One More Time
-127,Danza Kuduro,Don Omar - Lucenzo,2010,https://www.youtube.com/watch?v=FqmVq4TrvxY,33da779d3ec180cb8ab784b9a0d2e3e7a4c3660cc239995a7e9d7dc7de142193,Danza Kuduro
+127,Danza Kuduro,Don Omar - Lucenzo,2010,https://www.youtube.com/watch?v=71sqkgaUncI,3359f835b877a200f9e7741614ec7bcef985375a68e421d208e6b841b67ddb6b,Lucenzo And Don Omar Danza Kuduro
 128,9 to 5,Dolly Parton,1980,https://www.youtube.com/watch?v=OPoSuyu0dsY,2532ff97034bcbabaf63e8d950f1019b939d4dfd88cddc5be1c1e7c10895fe76,9 to 5
 129,Last Friday Night (T.G.I.F.),Katy Perry,2012,https://www.youtube.com/watch?v=hCFxVNm98Rs,4b6867102bdd9964db35a811d147cd19c1fed4a8c730225a8034ee5ec75297af,Last Friday Night (T.G.I.F.)
 130,Come on over Baby (All I Want Is You) - Radio Version,Christina Aguilera,1999,https://www.youtube.com/watch?v=o_1m7ZFK60I,29876cd48f34623d4b0b56ce5b60c8b85e4d5acfabd3dd1196398a03c08cf190,Come on over Baby (All I Want Is You) (Radio Version)
@@ -136,7 +136,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 135,אז מה,Margalit Tzan'ani,2005,https://www.youtube.com/watch?v=3TLaqAvCq-Y,21e4c780158c8710ac6ee7b8748c433490ca936c862a4a3f8fa9b68489bab6af,אז מה
 136,Beautiful Girls,Sean Kingston,2008,https://www.youtube.com/watch?v=_Wxfu7Th2S8,8598d731e80b9db312aaa4e0b3b5cea4f001f82f3beb7798f391054029315edd,Beautiful Girls
 137,"Baby, I Love Your Way",Big Mountain,1999,https://www.youtube.com/watch?v=mjrBNF0-TvY,431aa127acb4da01c6c4547594b7a759fb9e9918777c4d83b7f487fcaad898cc,"Baby, I Love Your Way"
-138,Show Me Love,WizTheMc - bees & honey,2025,https://www.youtube.com/watch?v=wapa1-S03Ek,521a59706bab738d1ca54f9e1b133aa3fd0cfb6349b0f2c4b23ec60808cd6a84,Show Me Love
+138,Show Me Love,WizTheMc - bees & honey,2025,https://www.youtube.com/watch?v=Z3aduh5fxCo,ce8f4c1a25e5b427df5286644c088e3e08d334678f5c9fec09e9fff043ae4344,"WizTheMc, bees &amp; honey - Show Me Love (Official Music Video)"
 139,תגידי שטוב,Knesiyat Hasechel,2007,https://www.youtube.com/watch?v=Ar4c2pPIDrE,876d7bf281a253ff431163cefb52f2c7cb50439d9a56a632a48fe379fcefc409,תגידי שטוב
 140,"Freed From Desire - prod. Molella, Phil Jay",Gala - Molella - Phil Jay,1997,https://www.youtube.com/watch?v=Qvu033SBMYU,5ad6848d1c439f35a1817ea21f117b7425edb76ac663497f1107954736b5f609,Freed From Desire
 141,Marry You,Bruno Mars,2010,https://www.youtube.com/watch?v=6evHzTWeB3I,225f395290db11ef4887be7232a1e91f88fdc7bd43fa4606d211ea96ad439130,Marry You
@@ -200,7 +200,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 199,אני לא יכולה בלעדיך,Dana International,1998,https://www.youtube.com/watch?v=d0C8rVplaO8,05c8103f43504017f43a5893b4100126ce1e0d225e157c8a1e2d34123f710512,אני לא יכולה בלעדיך
 200,Love Grows (Where My Rosemary Goes),Edison Lighthouse,1970,https://www.youtube.com/watch?v=HFwsONQdthI,cfd0153912e4a651a70057b19dbe420217031ecb3ef418551f576d153c9c9baf,Love Grows (Where My Rosemary Goes)
 201,What Goes Around.../...Comes Around (Interlude),Justin Timberlake,2006,https://www.youtube.com/watch?v=bxBiTm7vtCs,5ba2971a7a7635d3fa09bc86f5e9988ba5e18f1562760cae09633b692f000fab,What Goes Around.../...Comes Around (Interlude)
-202,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
+202,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
 203,קופידון (Prod. By Triangle),Agam Buhbut,2022,https://www.youtube.com/watch?v=Ra6hHsRq0Yc,bc2f90a538f5163c2366e7a74f612402dd5cf75b4e2d795cc74c22f9d1091cc1,קופידון  (Prod. By Triangle)
 204,La Bomba,King Africa,2009,https://www.youtube.com/watch?v=WCQuf90qf9U,372a1d3465c84975853b609ecd1679eecacae7776636b9fa41754f10b021366d,La Bomba
 205,Fly Away,Lenny Kravitz,1998,https://www.youtube.com/watch?v=2KeFjLDkOrI,97ae7f1279aaf43387b3904d846651232efb668bb7a9c01448ccefec88ff6ed1,Fly Away
@@ -284,7 +284,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 283,משוגעת,Gal Adam - NOROZ,2022,https://www.youtube.com/watch?v=1W2SzG_ETdE,16d99e70a0b2e20801ece726d55321982b1dc219cfb7eefd84d9b17fffde0fd5,משוגעת
 284,Super Freak,Rick James,1981,https://www.youtube.com/watch?v=wnKc4zi0MLA,8f383370cb72000066edfc8659a5ee96c38e4f30facafdc67416beea6169792d,Super Freak
 285,Jerusalema (feat. Nomcebo Zikode),Master KG - Nomcebo Zikode,2020,https://www.youtube.com/watch?v=sHatfoYEQo0,d2a6c675f852377d3913bc2539875603b0adc65a38695bce8402b5bacec4d7b9,Jerusalema (feat. Nomcebo Zikode)
-286,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=xu1MLfCD5Mo,019b6539a7a930fc39c51451c250ed46dd18a09bcff09ddd96a88b017d8b70c0,Gimme Hope Jo'anna
+286,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=R-ZplG81oZg,ca8cf7452d9699c38e958594a5b154dd1fa5ae1fc0ecbaea1ce14797e887cfb3,Eddy Grant - Gimme Hope Jo Anna  1988
 287,This Is What You Came For,Calvin Harris - Rihanna,2016,https://www.youtube.com/watch?v=inCm3ByI17o,85838bc0fae65a064ff5acba42556164fba7a174c9bc7f52552a78829b5844dc,This Is What You Came For
 288,"Accidentally In Love - From ""Shrek 2"" Soundtrack",Counting Crows,2004,https://www.youtube.com/watch?v=GEo7W-uJNkc,ada3caa681fed1f7fcc7cfdc8731218e5ebbe8f57ccf1797a07ffa73211628f1,"Accidentally In Love (From ""Shrek 2"" Soundtrack)"
 289,I'm Gonna Be (500 Miles),The Proclaimers,1988,https://www.youtube.com/watch?v=oUv0NbjbGzQ,98458474e71128a14cb544d82ebac93aa18d5b4790322f93b808f68ba3a3d385,I'm Gonna Be (500 Miles)
@@ -302,7 +302,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 301,Lose Control,Teddy Swims,2023,https://www.youtube.com/watch?v=AeedWEyMYYo,48d1f770bdc29876d66afaea11d8927701bec7eb7632b49a9be898de7da8c686,Lose Control
 302,Don't Go Breaking My Heart,Elton John - Kiki Dee,1975,https://www.youtube.com/watch?v=VHK5k2ieudc,4516b78db731f27730844053f196e893b824d4bc30bdfde63a131355e6ca63fa,Don't Go Breaking My Heart
 303,Venus,Shocking Blue,1969,https://www.youtube.com/watch?v=L4oK_b82hxU,2e958dd7bf00fc1910a0a3964b262eed0a8199081cac67ae0dd280b4bab9345c,Venus
-304,I Want To Break Free,Queen,2018,https://www.youtube.com/watch?v=wIqa9uVnXCQ,6f385ad4aab085ec4742985fff373f19bf1dd113a43b10e8a279a0cdba0b16dd,I Want To Break Free
+304,I Want To Break Free,Queen,2018,https://www.youtube.com/watch?v=f4Mc-NYPHaQ,f4d96a57cd75411499f81549d3b06365eb2b2ada59a88a27781359de1834433e,Queen - I Want To Break Free (Official Video)
 305,Voulez-Vous,ABBA,1979,https://www.youtube.com/watch?v=0X2mn7Sk9lQ,d2e928dae7c949f992ff95c453beafa8bc8964475ad3d54f56208255d4513560,Voulez-Vous
 306,I'm Still Standing,Elton John,1983,https://www.youtube.com/watch?v=Ye9hGotPPVk,1355626c84aead6c4d5f9bf3edba1e20bf05e02c8c138e1e5b4c3e9c7a3831bb,I'm Still Standing
 307,Love Is in the Air,John Paul Young,2006,https://www.youtube.com/watch?v=cul-tq340Lc,513499f77629531cc0b0be0d06b42e28457c5fc9d7217e50105f4759c7cae42c,Love Is in the Air

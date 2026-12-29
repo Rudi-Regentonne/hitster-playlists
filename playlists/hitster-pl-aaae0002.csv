@@ -3,7 +3,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 307,Love Is In The Air,John Paul Young,1989,https://www.youtube.com/watch?v=cul-tq340Lc,513499f77629531cc0b0be0d06b42e28457c5fc9d7217e50105f4759c7cae42c,Love Is in the Air
 306,I'm So Excited,The Pointer Sisters,1982,https://www.youtube.com/watch?v=I57hkclh3kk,7fbddec7168fec9c6cafcbcc5234e1398516ce327a2b9dbdad80c2f6312c16ea,I'm So Excited
 305,A Kto Się Kocha W Tobie?,Zdzisława Sośnicka,2015,https://www.youtube.com/watch?v=AeVwC2MSLzY,f4af241f83420bbe484c0a1fd632bc6094fb9fdb5faf64fe53086ceffdcbd1fd,A Kto Się Kocha w Tobie?
-304,Mała Maggie,Azyl P,2014,https://www.youtube.com/watch?v=vm8qtYzjEmw,7a2acd29b2b616bc5366670999a82c5857402e0c6cb1593a35dada7f13a621bf,Mała Maggie
+304,Mała Maggie,Azyl P,2014,https://www.youtube.com/watch?v=TtZv3OwpZOA,4bc8c154ebdfcf5b15255edf8a9803924cd66bdf44f08c0b3f9ccee79fe018ce,Azyl P - Mała Maggie [HQ]
 303,Kiedy byłem małym chłopcem,Breakout,1971,https://www.youtube.com/watch?v=aIGwqBc2nlg,32f97ad10f3fa92025940d54da46a56f64c91bff2a484c37b59d708d22609638,Kiedy byłem małym chłopcem
 302,Rzuć to wszystko co złe,Zbigniew Wodecki,1976,https://www.youtube.com/watch?v=RvfrqDLqKtQ,90ae0c05990d06e8fd93dfb25d18c86a682626140f11db71fc2271ddc2d71d48,Rzuć to wszystko co złe
 301,Fiołkowe Pole,Sobel - Piotrek Lewandowski,2021,https://www.youtube.com/watch?v=-hS3ZNuXHGI,008e39b2719284f624cca7577e6b4ac825c46a36d23d9aba99053dfc3b2103fb,Fiołkowe Pole
@@ -23,7 +23,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 287,Wake Me Up,Avicii,2013,https://www.youtube.com/watch?v=2NiyrtYegso,7192ca9a494082ac2913476c6cef61bc2d1c9d34dc364e56dbd3a3d99ba19719,Wake Me Up
 286,Zaopiekuj się mną,Rezerwat,2011,https://www.youtube.com/watch?v=3ypsxv4VKwA,133566634fc004a83b0ead14869703d8ea611db069dd98703b28e4381581bdfe,Zaopiekuj się mną
 285,Rockabye (feat. Sean Paul & Anne-Marie),Clean Bandit - Anne-Marie - Sean Paul,2018,https://www.youtube.com/watch?v=TOi1Ipwv5Qc,2ccc8d14fd16f185a8f1ea4e1e0b36ce89dcc9800d77a86d3fe9d6ee66aa621b,Rockabye (feat. Sean Paul & Anne-Marie)
-284,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=bdf_ll68Z8o,75873239e35a1b8a31d8da29555efcd69b4238792fc7f4254bb3b71b53e4de2f,Another One Bites The Dust (Remastered 2011)
+284,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 283,Autobusy,Ralph Kaminski,2019,https://www.youtube.com/watch?v=tyfoWvytQG0,0dd208b687e63596bd8030124674608467f810c14f57fc7e8cafe5b9d1b5e2b4,Autobusy
 282,"Supermoce (feat. Igo, Mrozu & Vito Bambino)",Męskie Granie Orkiestra - Igo - Mrozu - Vito Bambino,2023,https://www.youtube.com/watch?v=pKqVj-ermPY,86dfb96ad1ee9b8002bd092c0361356533b1ec3272485353ba9a45343d72465e,"Męskie Granie Orkiestra 2023 (Igo, Mrozu, Vito Bambino) - Supermoce"
 281,Just Can't Get Enough,Depeche Mode,1981,https://www.youtube.com/watch?v=kcaEdOBAQXU,90b90712de64108061c6a6013d7987c43c73d3e64246fa7e67a61199bedaf16c,Just Can't Get Enough
@@ -116,7 +116,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 194,Anywhere,Rita Ora,2017,https://www.youtube.com/watch?v=QMAT1wJd9MQ,598c5a5d47f01c8184bf1f86671c645d804e16097e26aa116ddcf0b44026269d,Anywhere
 193,No Money,Galantis,2016,https://www.youtube.com/watch?v=tXfL9hK_Fl8,1a0b254a530afba9446f84aaca9f27a140d253251a6f58e78b53107e540076c4,No Money
 192,All Star,Smash Mouth,1999,https://www.youtube.com/watch?v=8ay_BkRuv-o,858b2bd21b9b98507092b683347f820e06af18ca1bab2078d574f4afa0c8a4c8,All Star
-191,Satisfaction - Original Mix,Benny Benassi - The Biz,2012,https://www.youtube.com/watch?v=PMXGXMZYhbg,eaae15b0230e79ed475b8fb478133b74740b0197e0c277f82a2837437cb6364b,"Satisfaction (Benny Benassi Presents the Biz, Isak Original Extended)"
+191,Satisfaction - Original Mix,Benny Benassi - The Biz,2012,https://www.youtube.com/watch?v=Fwwj5nhYMfc,9466a84da0bd15813a6bf1cba0f6008b4810dd2c268fb57e1429c3a8339f8d1d,Satisfaction (Isak Extended Mix)
 190,Jest taki samotny dom,Budka Suflera,2010,https://www.youtube.com/watch?v=Q7uT_kvn228,3776ffd45edb8f52b68464f5920101dc855877b5d2a56e67f49dbd1805b70cdc,Jest taki samotny dom
 189,Wierniejsza od marzenia,Skaldowie,2008,https://www.youtube.com/watch?v=1XEmswL58xA,e1821f0f51825b22c6844effa5139605c57221aa9a4f3563e52dbe6aeb7c7a4c,Wierniejsza od marzenia
 188,Bleeding Love,Leona Lewis,2007,https://www.youtube.com/watch?v=wfipx3OkFuo,785fab68a605c133e6ea36d9346264584d5292b2fd39a1b693844eb3d5a741c7,Bleeding Love
@@ -125,7 +125,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 185,What Can I Do,The Corrs - Tin Tin Out,1998,https://www.youtube.com/watch?v=RibtqL3Y0Cg,647febbaab0e99ec262a928d82bd72b461e45376dcc74b5b6abcce68ec26cd32,What Can I Do
 184,Believer,Imagine Dragons,2017,https://www.youtube.com/watch?v=S8M4YFa9xng,2a28c7c88ff6c6ed8247b114c744e4a1d0a4cf27788716ada87161f5d95cbc91,"Marvel Studios Avengers Endgame : ""Believer"""
 183,My Słowianie,Donatan - Cleo,2014,https://www.youtube.com/watch?v=K4iq_XzwzSc,58946a8ad3f0d69cc715cbf8fc33ae9a7488bab7091d8f4da849e3e98f4dc4a6,Donatan ft.Cleo - My słowianie
-182,Seven Nation Army,The White Stripes,2003,https://www.youtube.com/watch?v=RDuzszjrdcc,13ba6e0110c1304d28b0b29a6c377def5828645c16fcf1017aa611cb11d8d6fc,Seven Nation Army
+182,Seven Nation Army,The White Stripes,2003,https://www.youtube.com/watch?v=0J2QdDbelmY,a746acd314616527c453c3e2fcec485ad1646b34f87f9e1e1cc03bd00ce16b46,The White Stripes - Seven Nation Army (Official Music Video)
 181,Uptown Funk (feat. Bruno Mars),Mark Ronson - Bruno Mars,2015,https://www.youtube.com/watch?v=tYvFa2ARD24,fcf1c120a393c0352f961bc25ca29360d37d42cc42828a0a0a344bed75e43a17,Uptown Funk
 180,"Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",Calvin Harris - Pharrell Williams - Katy Perry - Big Sean - Funk Wav,2017,https://www.youtube.com/watch?v=fqqcXP1D0Fw,1ba46f391e334977515fea6a7d6a7642976905972ea69d130026acfe6b13ae93,Feels
 179,Evacuate The Dancefloor - Radio Edit,Cascada,2011,https://www.youtube.com/watch?v=FrGiD2yompY,5cfe1795833d12257e77d2dfa16c6ebcbbf98689b5a64aa2c394ce22aef6f9cb,Evacuate the Dancefloor
@@ -161,7 +161,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 149,Café de Paris,Dawid Kwiatkowski,2023,https://www.youtube.com/watch?v=nWbPoHH8PIY,df39c82ef0edbb8c4a875ebc8a48a8ed00e28b8902f607990440b4b2b6979148,Café de Paris
 148,Made You Look,Meghan Trainor,2022,https://www.youtube.com/watch?v=79vxRvYqeT4,18f894f7809ab47d20e598c1e76d1c4594836416e3ca38dc733afabcec91407f,Made You Look
 147,ABC,The Jackson 5,2022,https://www.youtube.com/watch?v=ISqzbbZVIiU,ffe0d28a2165ec0a6bd81b902a6702c292dcd7d8a70fd90ac0739a5eb76f3c9f,ABC
-146,Ciągle pada,Czerwone Gitary,1974,https://www.youtube.com/watch?v=lobriqWe3Pk,7d794b4225bbd79d32c008beef27b74f6cbf0b9e3f13ff47623be38c102fb82e,Ciągle pada
+146,Ciągle pada,Czerwone Gitary,1974,https://www.youtube.com/watch?v=r1CM68Z3z0A,3e24b4adf184ef6f33d60d36e98a0ead3409a8faf1840d27fde026c0d1a47688,Czerwone Gitary - Ciągle pada [Official Audio]
 145,Crazy,Gnarls Barkley,2006,https://www.youtube.com/watch?v=vBtvhPM2GHc,5919e05c277d9cd73819f9c3aab0b5e7f27fdc068eb7e156f01d0bc658a9f33a,Crazy
 144,My Girl,The Temptations,1965,https://www.youtube.com/watch?v=zlCT2VZf7ag,41fd5576e8afca3ff18ef8ee13f3f6113eb40fe3438bcbd1fcd902ad297e4c62,My Girl
 143,Love Generation,Bob Sinclar - Gary Pine,2011,https://www.youtube.com/watch?v=v0NSeysrDYw,630617bbdafaa63f169fb9279d9cb5aba681d0bf8dd78ef096646546494f62b6,Bob Sinclar - Love Generation (Official Video)
@@ -175,7 +175,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 135,I'm Outta Love - Radio Edit,Anastacia,1999,https://www.youtube.com/watch?v=vp17rgWeJtQ,13ee8e73cea138a46838f7fd7bd76eff809a803541781d6c95e979f3748c0fa5,I'm Outta Love (Radio Edit)
 134,Angels,Robbie Williams,1997,https://www.youtube.com/watch?v=ezvBR_jakk0,9632e6fcc55929c150d0d22db87b3d5def07b8e9de8c4b36bb5039cff7ebd255,Angels
 133,Stereo Love,Edward Maya - Vika Jigulina,2009,https://www.youtube.com/watch?v=3wHyz7uUAO4,5d0619344c8e868aa363e62ed48d845a00ba93eb514a9af163a890ac703a3336,Stereo Love
-132,Raz po raz (Straszą nas),Perfect,2010,https://www.youtube.com/watch?v=KnA4tyk0BMM,d564c44f53da3dbfacbcbb5444495c4d379779334b7327579c78ae93e2711b20,Raz po raz (Straszą nas)
+132,Raz po raz (Straszą nas),Perfect,2010,https://www.youtube.com/watch?v=eZKErNyPHyg,5c090224301d405185c74cee3a89c758db5c8b5cb41380029b710388604a3c4e,Perfect - Raz Po Raz (Strasza Nas) [Official Music Video]
 131,Tolerancja / Na Miły Bóg,"Stanisław Soyka - Janusz Iwanski ""yanina""",1992,https://www.youtube.com/watch?v=dIonZ_CMWUg,e6062ab2cb5e28a032e13b2bfd6863e55252ce4cb2ca0253acb94ba2289b4fb9,Tolerancja / Na Miły Bóg
 130,Imie Deszczu,MAFIA,2008,https://www.youtube.com/watch?v=WfXZSVVk49w,dbc01b5ebdb53434345eaf3fb02a2dd68541e5b8e251e3abdba46f1237ba041a,Imie Deszczu
 129,Cry for You - UK Radio Edit,September,2008,https://www.youtube.com/watch?v=9gS01bm6EUM,f662558125116f497ee70ebd03b883be8a1bbbfc9774eed3d7072423fa4aefd3,Cry for You (UK Radio Edit)
@@ -270,8 +270,8 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 40,Helena,Igo,2022,https://www.youtube.com/watch?v=0qD5Na7LmPU,8d358382b0866ec1d1f9c26f0bc626cf1c1e71cec375c592a5504315beff4bce,Helena
 39,Here Comes the Hotstepper,iNi Kamoze,2001,https://www.youtube.com/watch?v=ebRHwYNB5GY,79e0234e1582133e5a38e483dc21afd261bc646cdf80f24865b8489aa3c7962c,Here Comes the Hotstepper
 38,Don't Worry Be Happy,Bobby McFerrin,1997,https://www.youtube.com/watch?v=qTuntvl6oLQ,2b0a4511364c05e3cb44d7ec5a0e56744fe79ae2158271155b3a7351456e677f,Don't Worry Be Happy
-37,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
-36,Byłaś serca biciem,Andrzej Zaucha,2014,https://www.youtube.com/watch?v=3Ou1D0YRyCg,ea26317ffa1a02c26c407f9da711285c18c953163ff74f1ad36b4052cb0ecaea,Byłaś serca biciem
+37,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
+36,Byłaś serca biciem,Andrzej Zaucha,2014,https://www.youtube.com/watch?v=SNn5ZuWS8JQ,5aa9c7d9c110642a6a99ea423a65ed79351d6e94eaa62489a7798b16cad15575,Andrzej Zaucha - Byłaś serca biciem
 35,Nie Płacz Ewka,Perfect,2013,https://www.youtube.com/watch?v=iuikxnqbOPA,657c98cf266522d65b6514078f3d6de93e6793a5dbc64a8588a66dfce7ddbd24,Nie Płacz Ewka
 34,Moonlight Shadow,Mike Oldfield,2009,https://www.youtube.com/watch?v=ICKOVZePhc0,6b6071126159966480091ba94662a022f78634f458e30fba37495ca158cce5c4,Moonlight Shadow
 33,Beds Are Burning - Remastered,Midnight Oil,1987,https://www.youtube.com/watch?v=9t5OWixuUI8,b39a533115415b346fb0e43a516fa29034c471bd9c069f3aef380f0859156595,Beds Are Burning (Remastered)
@@ -285,14 +285,14 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 25,"Whenever, Wherever",Shakira,2001,https://www.youtube.com/watch?v=fFW91xwQFXk,d639f33d2f84d413d7e6e4e032b713226a73cff8e94b7605221a0bf9c43c651a,"Whenever, Wherever"
 24,Lustra,Natalia Szroeder,2016,https://www.youtube.com/watch?v=D-boXOPFnxk,9dceccf2d1f4db45eac7278ed4b7875512e4f731e7a1dfd528ec9f332d109a62,Lustra
 23,Angie - Remastered 2009,The Rolling Stones,1973,https://www.youtube.com/watch?v=aVLBF-UKevY,3881be9c1a335767688f70e01094597220d6145fb5d1434b3829955e8e5d7519,Angie (Remastered 2009)
-22,Weź nie pytaj,Paweł Domagała,2018,https://www.youtube.com/watch?v=uAEh9KiG0BU,56755f3c92bc08306c4e19f33106b8723d1c65d65234e16e10efc135807921d8,Weź nie pytaj
+22,Weź nie pytaj,Paweł Domagała,2018,https://www.youtube.com/watch?v=iAc6Qr_sAXw,85b8f53f05b6e8764dff2e3e80d384695372d4dc987102473fb487176d8ae905,PAWEŁ DOMAGAŁA - Weź nie pytaj (Official video)
 21,Ramię W Ramię,Viki Gabor - Kayah,2020,https://www.youtube.com/watch?v=7SXozmxxCwM,ce6f0a6a9ec9632e81aae427ee91eff3573258d0c4bdacc7a228671a89c8cce0,Ramię W Ramię
 20,"Chodź, Pomaluj Mój Świat",Dwa plus Jeden,2014,https://www.youtube.com/watch?v=JKbV-CiC5yc,6ba59f8e64a20782a40daf8213edebc7e3713e714c14c02374e334dec702da67,"Chodź, pomaluj mój świat"
 19,Lubię być z nią,BARANOVSKI,2020,https://www.youtube.com/watch?v=DFyA0467_iI,3304bacf633a69f0e27a3cd3516e843b10345522205eedc97ab476c3c5f808bd,Lubię być z nią
 18,Takie tango,Budka Suflera,1997,https://www.youtube.com/watch?v=wQ8j_ew4Hso,13f7063ebe88a9890b4b6a9dea2f13d26a91d408030acbc17d2f178c48bf58cd,Takie tango
 17,Losing My Religion,R.E.M.,1991,https://www.youtube.com/watch?v=zttk-uY14SQ,c891abf208e8cccb7d19aa29aaf169b71cf8258cf698746b871568f8c95bc335,Losing My Religion
 16,Ostatnia nocka,Yugopolis - Maciej Maleńczuk,2011,https://www.youtube.com/watch?v=UVjPo2dhjDo,6e37c917f81ab4979f5b363d36a84cc494b7c7ba620ed24ef3667668f5d0d774,Ostatnia nocka
-15,Agnieszka,ŁZY Adam Konkol,2023,https://www.youtube.com/watch?v=XHqLrK_Aags,5a0046c8d299c9dd7cdc7ab5ad92e37b61b303839147c565d32b01e3c4d36631,Agnieszka
+15,Agnieszka,ŁZY Adam Konkol,2023,https://www.youtube.com/watch?v=EVZ9dMp-eQk,d1506945df25ce46ea7c3a6568d9fe5e08a2bc7b38923f0538d9e249f578d73d,Łzy Adam Konkol - Agnieszka
 14,Ta sama chwila,Bajm,1993,https://www.youtube.com/watch?v=KenmwXMel7M,b5610561670631b10d3f7b872736ea96e4fede57a64b77f6d1e33093a884e6c3,Ta sama chwila
 13,Teksanski,Hey,1993,https://www.youtube.com/watch?v=-xiwVJiHfZw,2749b94436667f31ccc034825cfe1c1500f8f9cf8749084f2dd06caeab5288da,Teksanski
 12,Everybody (Backstreet's Back) - Radio Edit,Backstreet Boys,1997,https://www.youtube.com/watch?v=J47YIH1XCGE,35ffe8f15df6d425f4f941484436e72988d56c9d4c0ed2c2a3a762e510ae0608,Everybody (Backstreet's Back) (Radio Edit)

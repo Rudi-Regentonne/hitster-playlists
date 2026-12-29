@@ -295,8 +295,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                         }
                     }
                     Err(e) => {
-                        error!("API availability check failed: {}", e);
-                        error_count.fetch_add(1, Ordering::SeqCst);
+                        error!("API availability check failed: {e}");
+                        std::process::exit(1);
                     }
                 }
             }
@@ -329,11 +329,23 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                             song.hashed = song.generate_hash();
                             info!("Reused cached Url: {}", song.url);
                             modified = true;
-                        } else if checker.update_song_url(song).await? {
-                            replacement_cache
-                                .insert(id, (song.url.clone(), song.youtube_title.clone()));
-                            info!("New Url: {}", song.url);
-                            modified = true;
+                        } else {
+                            match checker.update_song_url(song).await {
+                                Ok(true) => {
+                                    replacement_cache
+                                        .insert(id, (song.url.clone(), song.youtube_title.clone()));
+                                    info!("New Url: {}", song.url);
+                                    modified = true;
+                                }
+                                Ok(false) => {}
+                                Err(e) => {
+                                    if modified {
+                                        parsed.write_songs_csv(&args.output_folder)?;
+                                    }
+                                    error!("{e}");
+                                    std::process::exit(1);
+                                }
+                            }
                         }
                     }
                 }

@@ -140,9 +140,9 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 139,Macarena,Los Del Rio,2002,https://www.youtube.com/watch?v=Z7EsuR5I8SE,806393703b3658f48c7121b5437bf8bc8052e6646f78bbdbdf0ca63e037853fe,Macarena
 140,Don't Worry Be Happy,Bobby McFerrin,1997,https://www.youtube.com/watch?v=qTuntvl6oLQ,2b0a4511364c05e3cb44d7ec5a0e56744fe79ae2158271155b3a7351456e677f,Don't Worry Be Happy
 141,Get the Party Started,P!nk,2001,https://www.youtube.com/watch?v=1bfLou9Y2BU,b51af259f5dc776cb73218ebd1f5e1b10e5976de4767f7a2d661ca9ded8d376c,Get the Party Started
-142,Satisfaction - Original Mix,Benny Benassi - The Biz,2012,https://www.youtube.com/watch?v=PMXGXMZYhbg,eaae15b0230e79ed475b8fb478133b74740b0197e0c277f82a2837437cb6364b,"Satisfaction (Benny Benassi Presents the Biz, Isak Original Extended)"
+142,Satisfaction - Original Mix,Benny Benassi - The Biz,2012,https://www.youtube.com/watch?v=Fwwj5nhYMfc,9466a84da0bd15813a6bf1cba0f6008b4810dd2c268fb57e1429c3a8339f8d1d,Satisfaction (Isak Extended Mix)
 143,How Many Licks? (feat. Sisqo),Lil' Kim - Sisqo,2000,https://www.youtube.com/watch?v=AvjrdxGAo9I,c95267e06a18b0230e4b363640bfb7e528acc4aba85310b684a2bad9a23a1d05,How Many Licks? (feat. Sisqo)
-144,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=eRg15NbzqT0,2a7a6e21fc39fa9a03595c740779659ce3c5706085032604da561fa8ec0a2e20,Hit the Road Jack
+144,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=Kqnb6rRaBhM,e069daa35a6debb2906243d40f448a1f8df13de76cf2c3a5cd0f69ea56f609a2,Hit the Road Jack
 145,Whole Again,Atomic Kitten,2001,https://www.youtube.com/watch?v=JyghDKI9fD8,e0e1081b826a49aa9643260b348a50eca6ccfbc708fd1c95b377cabb0e9157af,Whole Again
 146,Pour un flirt,Michel Delpech,1993,https://www.youtube.com/watch?v=fQqz1_SMxqY,a3c9cd7fdb8d8fe1f778e8188229e4fc6df51eb74ba01feafc7be0a442433e3a,Pour un flirt
 147,The Sound of Silence,Simon & Garfunkel,2012,https://www.youtube.com/watch?v=_tyiKAmcyww,962f12b04cbdfbffe6d3b6febb939abd6edff5b94b954766637f4458e19627fc,The Sound of Silence
@@ -260,7 +260,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 259,Hot,INNA,2009,https://www.youtube.com/watch?v=Vh_3zdmaHbk,92a9c50801a4c30618f9b670385736afe5ff2c709068b004f6c29ec00c18d5b1,Inna - Hot (Official Video HD)
 260,You're The Greatest Lover,Luv',2006,https://www.youtube.com/watch?v=5BkRqm9OOHk,013675fe199da35c75d0e6a97cda9bb59f9683cbb83e913bff2c699eb0f784a8,You're The Greatest Lover
 261,Do Wah Diddy Diddy - 2007 Remaster,Manfred Mann,1963,https://www.youtube.com/watch?v=IMb8wL7Z85A,201264eb509c51dee2185582dc188d8b81eee0809a3d888b74b7289f7bbcf887,Do Wah Diddy Diddy (2007 Remaster)
-262,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
+262,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
 263,Mundian to Bach Ke,Panjabi MC,2003,https://www.youtube.com/watch?v=c3P3lKFqYYM,577ceb5fefc2ba4031a8cd729dd77cb644d3d0ba5b64390d3a76b77ff8fbe25b,Mundian To Bach Ke
 264,From Paris to Berlin,Infernal,2004,https://www.youtube.com/watch?v=sMMxTMSIyvE,7d1cc1783cdf06d9a8ec851a93dbdba2428a1f075527a12aa9fc5047cf924ae3,From Paris To Berlin (Radio Version)
 265,Zijn Het Je Ogen,Koos Alberts,1988,https://www.youtube.com/watch?v=4c6IVYoffzw,de414e06822a1920da688972df14b19e5b167036cf22c80d5569af7b800209e8,Zijn Het Je Ogen
@@ -288,7 +288,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 287,Mi Rowsu (Tuintje In Mijn Hart),Damaru - Jan Smit,2009,https://www.youtube.com/watch?v=xAdITYeo4XA,36742f93390ce68911a78c611592e3a3ae76cf1d92dfd7248e7ad2601b25bdd6,Mi Rowsu (Tuintje In Mijn Hart)
 288,Scatman (ski-ba-bop-ba-dop-bop),Scatman John,1995,https://www.youtube.com/watch?v=Eht9W25tDZo,f23f94166308c072a9345e3a2b2c508075433d3f167a8f9c652cb1fc3f087867,Scatman (ski-ba-bop-ba-dop-bop)
 289,Karma Chameleon,Culture Club,1983,https://www.youtube.com/watch?v=h5WA79F4UCs,0f4427d35340f6d57380bbb9c29d10b2dffce8301fdc2a0d3319f3bfb30224b6,Karma Chameleon
-290,Frans Duits,Donnie - Frans Duijts,2021,https://www.youtube.com/watch?v=o3jHveTWrSE,ce6e7181de4b3ffd0cea60aabafdbe61958c2485cc35f989020b2d077f2b59a1,Frans Duits
+290,Frans Duits,Donnie - Frans Duijts,2021,https://www.youtube.com/watch?v=xqCmW05GmAo,5abccbdb04e4f0014aacd4d55257a3dd975ccd7d8da8fc46710a1a68cdfcf65b,Donnie &amp; Frans Duijts - Frans Duits (Officiële Video)
 291,Wereldbol,Kav Verhouzer - De Hofnar,2019,https://www.youtube.com/watch?v=JD1yO_rmNhs,350fa5f8f2b8754c707d173849e9aaea8e68fdb305712563789d5a49e575704b,Wereldbol
 292,Frikandel Speciaal,Stefan en Sean - Bram Krikke,2019,https://www.youtube.com/watch?v=diFJMDC2XY8,f692e2ad5ddc8287dffd748c50e412732d7cadb3a96bff6e43fa00bfc08f68a5,Frikandel Speciaal (feat. Bram Krikke)
 293,Plage,Crystal Fighters,2010,https://www.youtube.com/watch?v=gkyqmIfqHIg,3fa9bd33604833b940903922b94748b1c64eae4cbbba1f905be54620707aae70,Plage

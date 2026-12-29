@@ -83,7 +83,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 144,Su Di Noi,Pupo,2012,https://www.youtube.com/watch?v=dtBRsrC8QYE,8dba9bcc512231a86a7ff373031f7b22a123c39745e6351daf4f3e8a25421db8,Su Di Noi
 143,Lets Go Surfing,The Drums,2010,https://www.youtube.com/watch?v=qRxA0iJTcK8,939a69dbf3feed87948d90bd30ed7ea04f1d2f67eed4778ee09067e2706c2020,Let's Go Surfing
 142,Unstoppable,Sia,2016,https://www.youtube.com/watch?v=cfhwSpSDA9c,99d1af7152de5df4d7d684d0f2306448d0bf9e6b1553c69b6f0368b0adfc5484,Unstoppable
-141,Depende,Jarabe De Palo,1998,https://www.youtube.com/watch?v=woDlUupkNaE,d22c1a0cdc1a967fb7f9d513a0d04fd0fbed4601e3fb9b5e695322dd48d6570b,Depende
+141,Depende,Jarabe De Palo,1998,https://www.youtube.com/watch?v=dgf5QlcyTFY,54b4abb92eb463e87913ac3c77a9bf067da32a137324da9c998e7ece7f4382f2,Jarabe De Palo - Depende
 140,Without Me,Eminem,2002,https://www.youtube.com/watch?v=tqxRidAWER8,038e73a9d18ba5a70ac2af68f31cbc3914f69d64c5bf1a9e54d12d9beee30efc,Without Me
 139,Nothing Else Matters,Metallica,1991,https://www.youtube.com/watch?v=tAGnKpE4NCI,02522d5c1119833eb87547a9435520d7c269c97c9fe7fb6c0072e2cb49b0b5d7,Metallica: Nothing Else Matters (Official Music Video)
 138,A Khatmandu,Rino Gaetano,1974,https://www.youtube.com/watch?v=42NfU5rAQxY,abc6ac7a4caf96e27cb14f2c84ad418c3acaba982ed8741691092bceb2efb62d,A Khatmandu
@@ -148,7 +148,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 79,Walkin' On The Sun,Smash Mouth,1997,https://www.youtube.com/watch?v=GrrygZHK4z4,a9de63adab74bbcdb99690dea05150dc43376993d3eaf7ef2c16008b0ada8e35,Walkin' On The Sun
 78,Give Me Everything (feat. Nayer),Pitbull - AFROJACK - Ne-Yo - Nayer,2011,https://www.youtube.com/watch?v=E2lX1ZovtcA,59fe3c4bf032c831c389f4febe25ac5a13463ba8871b1699f066f40c84d4f334,Give Me Everything
 77,Ain't Your Mama,Jennifer Lopez,2016,https://www.youtube.com/watch?v=_ZZq2WBm3ww,def619d0fca056672e29643da7ed77530d521acb3fdc0c6f7407a6af5f45bbf5,Ain't Your Mama
-76,Wicked Game,Chris Isaak,1989,https://www.youtube.com/watch?v=y8vMUaNSQyM,7c6a70bb6d7409a6d63a7a80e67531262d71a5cc0542e77493178a6b03001313,Wicked Game
+76,Wicked Game,Chris Isaak,1989,https://www.youtube.com/watch?v=rslMMY64BVg,24a5659608c1f678ee0dc75f7a7353c71a06a27fa42879bcc3b7bbca989106ca,Wicked Game
 75,Waiting For Love,Avicii,2015,https://www.youtube.com/watch?v=iR1sAex__VA,8116f2ed9842bf9ecaca40c5a54b0798c5b5668dbae849ce377fe8c00662e54b,Waiting For Love
 74,Completamente,Thegiornalisti,2016,https://www.youtube.com/watch?v=_gJxG3-S150,949a87b705c373a4b53a97a61b25a271a850650dd42fb2c30ce8c484a63c423e,Completamente
 73,Killing In The Name,Rage Against The Machine,1992,https://www.youtube.com/watch?v=5Q63kGJpuLQ,a37cc458ef92fedca638442a6dda90b54499040d5bb9adc56c0cdc5e72cdfbfd,Killing In The Name
@@ -219,8 +219,8 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 8,Halo,Beyoncé,2008,https://www.youtube.com/watch?v=VqQeT7wKqvs,5431ff5b8d0ed0366720da98a0e98f49d2eb9a3e7e2e822e54708f39e55af134,Halo
 7,Everybody Wants To Rule The World,Tears For Fears,1985,https://www.youtube.com/watch?v=bgITZIvFIqA,382306a1cb7bec0c4872e07b2600dcb2afce4184f35be155dacaff449ef01657,Everybody Wants To Rule The World
 6,In the Navy - Original Version 1979,Village People,1979,https://www.youtube.com/watch?v=nmGuy0jievs,077bb7c64cce80e438e8aa3655d85026ec3f628cefcbeea1120eec9ab599f41e,"IN THE NAVY---VILLAGE PEOPLE, Official Music Video (1979) HD"
-5,Voglia di infinito,Selton,2016,https://www.youtube.com/watch?v=6lvKNCmSGhs,70d917a07ee9b54423949b1f9ebb4e0b7221daf9de49fe7fb654db22f29884bb,Voglia di infinito
+5,Voglia di infinito,Selton,2016,https://www.youtube.com/watch?v=xTmIq9xZwks,a6260176119caf4898f65d429a74ab73edfd8254fa16e2f332ec8720fa09563e,Selton - Voglia di Infinito (official video)
 4,Material Girl,Madonna,2009,https://www.youtube.com/watch?v=9tteAAghrR4,3eae1a56763e00042b2810794d3407f4f826e86c644f21177bab2fe5b60bb26d,Material Girl
 3,Island In The Sun,Weezer,2001,https://www.youtube.com/watch?v=beX-9wW5rL0,75a1ed19d7ecbd0650bf1d9bb6dafbb9c3a9240b391e2a90cabb18219bb4e820,Island In The Sun
 2,The Way (feat. Mac Miller),Ariana Grande - Mac Miller,2023,https://www.youtube.com/watch?v=MBc7Ykm31hE,579e17252a9a0bb265e74ce38bb4bd3e09306a7fef7f479533c536826ace3ea6,The Way
-1,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=aBT7CA1QpVw,921f56b59246584d84b83436e465beb3111e64a53657ef1522d75357311fe581,We Will Rock You (Remastered 2011)
+1,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=ipDEXJHEfTI,c9566277060837697a4cc9d7f40d9cc5a2ee3af4e9a79d16c5c6e8a5ead8f423,Queen - We Will Rock You (Official Video Remastered | 1978 Edit)

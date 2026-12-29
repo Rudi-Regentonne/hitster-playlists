@@ -1,6 +1,6 @@
 Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 154,We're All In This Together,High School Musical Cast - Disney,2006,https://www.youtube.com/watch?v=Bz73c8rz4QA,f92a97dc9a385138443ab65b3272ac9194ed2953a6d01fbe337fd7f698686653,We're All In This Together
-153,Here I Am - End Title,Bryan Adams,2002,https://www.youtube.com/watch?v=prURci1foro,ced79a1d6e058ab5d0480330d2f02453f8cef93c9b63cfd711aebc6dabceda4d,Here I Am (End Title) - Bryan Adams
+153,Here I Am - End Title,Bryan Adams,2002,https://www.youtube.com/watch?v=DuDdoRo9Seg,778d59285b91c30bc572ada93f065e442e081f65e90a4520de1be53e392b0004,Here I Am - End Title
 152,"Murder, She Wrote: Main Theme",John Addison - Rumon Gamba - BBC Concert Orchestra,2007,https://www.youtube.com/watch?v=8ZolhTBepo4,a610c8d5dbb62c391f3a86b96524902948eac3fc48eafde7c07662fc0e998fc8,"Murder, She Wrote: Main Theme"
 151,1988: Let The River Run (Working Girl),Movie Sounds Unlimited,2010,https://www.youtube.com/watch?v=cv-0mmVnxPA,dab67be654aed037aa0dc6c6b667d953411f7640c93b50624e21a681f13e7440,Let The River Run - Carly Simon
 150,What's New Pussycat?,Tom Jones,1966,https://www.youtube.com/watch?v=YJ6vu6GBSzg,2c416f288f9ac9a2d49d0dd6bd68f9ee920218f5575e2709e1b4c2e79a9ef8a2,What's New Pussycat?
@@ -53,7 +53,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 103,Un Poco Loco,Anthony Gonzalez - Gael Garcia Bernal,2017,https://www.youtube.com/watch?v=MalsRkzmnWU,a3ef80a376c70425a05fd5d4291d75a05ead429dd637fcaf35935a461b827cbe,Un Poco Loco
 102,Prologue,John Williams,2001,https://www.youtube.com/watch?v=UuPb1J_RCJM,6877760c37279cdacd7799994c51a5b2be5807a84239a85ad580611447b0232e,Prologue
 101,Fame,Irene Cara,1980,https://www.youtube.com/watch?v=uN1BS-L1vx8,109be26608f9360b48bcafce458019de442428b7b4f2530704a479ba66311efd,Fame
-100,The Crown Main Title,Hans Zimmer,2016,https://www.youtube.com/watch?v=sqgchhZcNP0,1f8fffc94e3bf5e10f61a4f9774579231057fa334b013fc65bc471df142bfc48,The Crown Main Title
+100,The Crown Main Title,Hans Zimmer,2016,https://www.youtube.com/watch?v=EIEqXWHPf88,55412f3782093e934cff5ab3454c651ce7e1cd8473cbcb9e953f9bd2915a76fc,The Crown Main Title| The Crown: Season One (Soundtrack from the Netflix Original Series)
 99,Halloween Theme - Main Title,John Carpenter,2010,https://www.youtube.com/watch?v=pT4FY3NrhGg,8aba4757eecd890e7c495ac6aaf6e3048b978a6c0de7ca7eda810b64a00f768e,John Carpenter - Halloween 1978  (main Theme)
 98,"Clubbed to Death (From ""The Matrix"")",Robert D.,2016,https://www.youtube.com/watch?v=DZMT7KRu7UQ,26e87336a2a482d3b14a6c6ce7b6454559d73579096bf16e9858e88ccaf6893b,"Clubbed to Death (From ""The Matrix"")"
 97,The Office - Main Theme,Geek Music,2018,https://www.youtube.com/watch?v=tFXjflvbBJo,b844f6f3ee326f8d03181eea48ec0d3dd7036aa34329b034109a1822f9534c8f,The Office - Main Theme
@@ -67,7 +67,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 89,Hero (feat. Josey Scott),Chad Kroeger - Josey Scott,2003,https://www.youtube.com/watch?v=ZjhkSjb41VQ,af61749a40e3bd5a2f889f8412a23b1721f73e6de57ee262097da6d6c84150df,Hero (feat. Josey Scott)
 88,"Theme - From ""Bonanza""",Ray Evans - Jerry Livingston - The City of Prague Philharmonic Orchestra - Nicholas Charles Raine,2010,https://www.youtube.com/watch?v=WNt089sPno0,e38001faeaffd76b1366211c88e9d24bb8795be44874852a444dbe589c7c6120,Bonanza
 87,Nothing's Gonna Stop Us Now,Starship,1987,https://www.youtube.com/watch?v=SZ_I0KZvezw,5e485074f8c7ba94df87538209f9693cc0212d6cbfa87e0dd66572dbabfd3d31,Nothing's Gonna Stop Us Now
-86,Princes Of The Universe - Remastered 2011,Queen,1986,https://www.youtube.com/watch?v=Ipp6Hsp0L4c,03da06da1f8a93eae664a1074b57c6b9045f0d002da824836100e96bdb76d67d,Princes Of The Universe (Remastered 2011)
+86,Princes Of The Universe - Remastered 2011,Queen,1986,https://www.youtube.com/watch?v=b7dFnCZjick,2537d3c4a89af97bbb5e2f3841d83da894dfb6c2c2f074678b67d965c829d3a7,Princes Of The Universe (Remastered 2011)
 85,Charlie's Angels: Theme from the TV Series,Dominik Hauser,2012,https://www.youtube.com/watch?v=dpFRrDEy8b4,51bd5a67c78d0a13bc5c71197b2848b84e7685553d8b060f1128816d1896377b,"Charlie's Angels: Main Theme (From the Original Score to ""Charlie's Angels"")"
 84,For The Love Of A Princess,James Horner - London Symphony Orchestra,1995,https://www.youtube.com/watch?v=HSW9UPQbeVQ,a4ba81179720db3af6254ae148d1d2d699acb421b3b164ba9746601566e81817,For The Love Of A Princess
 83,The Shire,Howard Shore,2001,https://www.youtube.com/watch?v=IlmiRndxkU8,481eb82f2e8f3161f6242d7139ac30befd9f64b629cfec051c45d9bf37502f2a,The Shire

@@ -1,6 +1,6 @@
 Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 308,Best Of Me,BTS,2017,https://www.youtube.com/watch?v=iefN_3a0Rqk,6fa4eeb2b5226605bc2e1b2bbe9239a39a91aa4839d49b24db6bfbe005b82808,Best Of Me
-307,Don't Stop Me Now - Remastered 2011,Queen,1978,https://www.youtube.com/watch?v=5LLXGTyBqkU,072b4a3caf1f91085fda1ce42101bae5e5572d96e23933df4eae6c09e98bbf62,Don't Stop Me Now (Remastered 2011)
+307,Don't Stop Me Now - Remastered 2011,Queen,1978,https://www.youtube.com/watch?v=R8xYWbRNzyA,9a0eb7336dac884d35af4f215b011435827d1efbf42ad80711d478d798184160,Don&#39;t Stop Me Now (Remastered 2011)
 306,Livin' On A Prayer,Bon Jovi,1986,https://www.youtube.com/watch?v=YBdyc1WDlBQ,d67096569eeb7dfafb6e2cf51d7a490d39f22f1aa00b5b548ab4b92884f4344d,Livin' On A Prayer
 305,Just Can't Get Enough,Depeche Mode,1981,https://www.youtube.com/watch?v=kcaEdOBAQXU,90b90712de64108061c6a6013d7987c43c73d3e64246fa7e67a61199bedaf16c,Just Can't Get Enough
 304,Together Forever,Rick Astley,1987,https://www.youtube.com/watch?v=i_Q88T1HI_w,1119976caa4d3cf8e9c808250736de0b905bab25c5a4e2a220cb49b97078edc3,Together Forever
@@ -56,7 +56,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 254,HOT TO GO!,Chappell Roan,2023,https://www.youtube.com/watch?v=GJAt8bqW00E,b4c074fd04898146eadf7202e9fc806f95698935a98197d4659489997a0e35d5,HOT TO GO!
 253,Bara Bada Bastu,KAJ,2025,https://www.youtube.com/watch?v=QOehBj0nCMU,40369ac34b67f32d783ce6e3c57b2fd3926298505f505755b67d4ab32b333eca,Bara Bada Bastu
 252,My Favourite Game,The Cardigans,1998,https://www.youtube.com/watch?v=o_UBvlWJPWQ,33af419b5e357b71d3dbe38c5dabb1e8dbd385e0680530404349c6ec150d670b,My Favourite Game
-251,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=FqmVq4TrvxY,33da779d3ec180cb8ab784b9a0d2e3e7a4c3660cc239995a7e9d7dc7de142193,Danza Kuduro
+251,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=71sqkgaUncI,3359f835b877a200f9e7741614ec7bcef985375a68e421d208e6b841b67ddb6b,Lucenzo And Don Omar Danza Kuduro
 250,Crying at the Discoteque - Radio Edit,Alcazar,1999,https://www.youtube.com/watch?v=fcOw5v8P-S4,c567d0f88fd0a8a34311eae8e467f11e4af7f66071a77977903ff4c01bb99cea,Crying at the Discoteque
 249,Break Your Heart,Taio Cruz - Ludacris,2010,https://www.youtube.com/watch?v=P09-6KI2yqE,f42acc963b33986526b3f5b06e2e763b52e20854d2b73e118f78705b828f9094,Break Your Heart
 248,My Sweet Lord (2014 Remaster),George Harrison,1970,https://www.youtube.com/watch?v=6wHBsMoHFWs,f1646abe1345c6ac40c4913a73a77ce723694fb9b78e215332ae29460b36ccc5,My Sweet Lord (2014 Remaster)
@@ -176,7 +176,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 134,Sonne,Rammstein,2001,https://www.youtube.com/watch?v=KUZ7jG7BKE8,487a6e160ade6b5f32ebe063e934fa83b5a2fee0983829adb75230e5f39d9d40,Sonne
 133,Harlem Shake,Baauer,2013,https://www.youtube.com/watch?v=78PjJ1soEZk,a51354405671527a878bb000f90096d572efc39f3a5684a5eedeaedbf80785af,Harlem Shake
 132,Hey Brother,Avicii,2013,https://www.youtube.com/watch?v=OjpX8ILe2N4,63fa8802aeb6b083872ef25de25cf58e1447fb692b8adf3629a354f80b31de97,Hey Brother
-131,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
+131,Coco Jamboo - Radio Version,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
 130,Who Let The Dogs Out,Baha Men,2000,https://www.youtube.com/watch?v=KYgK97aioNA,fb9f020f46a0653fd5ef3b0f45c0146dac5c2d8ae7f91dd668734b2dae027d03,Who Let The Dogs Out
 129,Right Round,Flo Rida - Kesha,2009,https://www.youtube.com/watch?v=iaeeZLnrFbA,ab5904c81ddcb759923c6caecce5ee95786ecd429419f08b674c9250bd706dc4,Right Round
 128,99 Luftballons,Nena,1983,https://www.youtube.com/watch?v=AT_0zXw2rRo,1b088412c7d959d8f63a8c0ba5ef4888ad39e24e8c8d24c43efd3e4d04b33392,99 Luftballons
@@ -236,7 +236,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 74,Strangers In The Night,Frank Sinatra,1966,https://www.youtube.com/watch?v=BTOeRwIUnG0,5e0517ffe73461374a221c644ed50ce71918347653d74bd95088bba0d3e22573,Strangers In The Night
 73,Sweat (A La La La La Long),Inner Circle,2010,https://www.youtube.com/watch?v=P-i4oRmNbb0,a3a2e35402eb344756011abf04e7d3767550413aa35f24c9b36f45b4d690950d,Sweat (A La La La La Long)
 72,Havana (feat. Young Thug),Camila Cabello - Young Thug,2018,https://www.youtube.com/watch?v=mJLDjIWuPXU,6f65402106d3c73e66d878910503447503505155d82063fae492f575c004da40,Havana
-71,Love Tonight (Edit),Shouse,2017,https://www.youtube.com/watch?v=ZLpY32XFBMc,f7600bfe39239375daeff1551dbda2bd8a732cb091bfc06a7e36ae2ed3b125f5,Love Tonight (Edit)
+71,Love Tonight (Edit),Shouse,2017,https://www.youtube.com/watch?v=-d72XNa4yIM,4f896f97ad4088ff5e904f9b8b0b95452c0384837b663b67712519bfe9f4a38f,SHOUSE - Love Tonight (Official Radio Edit)
 70,Saturday Night - Radio Mix,Whigfield,1994,https://www.youtube.com/watch?v=ztVxSgXQo_k,16e0d6297e5055fe2ffca77dc20f16776f015803413712e88240e1205b42b607,Saturday Night (Radio Mix)
 69,Viva La Vida,Coldplay,2008,https://www.youtube.com/watch?v=ALsvdSA9tOU,7725f2654a90ef70bf85ac059d6557b4ba1a2ddfa6e8a4d2ef349ade35c4d680,Viva La Vida
 68,Cry Me a River,Justin Timberlake,2002,https://www.youtube.com/watch?v=CIk45fEWBok,6c19b5e7fe57a7aaebaccc9ec2dbd131e74589bcfb413a652941bd4a0943f787,Cry Me a River
@@ -299,7 +299,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 11,Super Trouper,ABBA,1980,https://www.youtube.com/watch?v=cBjAZvpJDQs,d62c1b56c4785da10deab2875d9aa59ec7c5659df811b9392d40f5fc38ab95e9,Super Trouper
 10,Another Day in Paradise - 2016 Remaster,Phil Collins,1989,https://www.youtube.com/watch?v=x_XS5q0EUQs,e74799a0237c37dca26d9f1f644c79896ca91191e11a709fa2e4c1c38264fe15,Another Day in Paradise (2016 Remaster)
 9,Papi Chulo... Te Traigo El Mmmm - Radio Version,Lorna,2003,https://www.youtube.com/watch?v=TaZDYMVIXUc,d3573d7faa5f39739d419ff40bf5097cdfa1fd765667c73a88d6cde59d743e46,Papi Chulo... Te Traigo El Mmmm (Radio Version)
-8,I Know What You Want (feat. Flipmode Squad),Busta Rhymes - Mariah Carey - Flipmode Squad,2002,https://www.youtube.com/watch?v=qjzNsIYHIns,4cc35e6df82e99fc4b77f4e9be6ac0ba514d9c2ba331cf0937d0f63025725557,I Know What You Want
+8,I Know What You Want (feat. Flipmode Squad),Busta Rhymes - Mariah Carey - Flipmode Squad,2002,https://www.youtube.com/watch?v=WDaNJW_jEBo,7afd4f6d431a8b55b11bdf47e7176ff9ce7c897bc16d629770880ba5c24ce3b6,"Busta Rhymes, Mariah Carey - I Know What You Want (Official HD Video) ft. Flipmode Squad"
 7,Friday,Rebecca Black,2011,https://www.youtube.com/watch?v=Sw9X43IerL0,5242d164df7e9a4110275b9cb863e377979f17de4c30b5972e94e945eedde3d4,Friday
 6,Soldi,Mahmood,2019,https://www.youtube.com/watch?v=42R7C821MpI,18bf19685a01b6b64d1ee8b3e37f44ddada7242bd0837e40ca384c0b4cca99ac,Soldi
 5,STAY (with Justin Bieber),The Kid LAROI - Justin Bieber,2021,https://www.youtube.com/watch?v=XfEMj-z3TtA,81a837f1c020c63277642a195470d4f31836202bc90022d328135361cf133c2f,STAY

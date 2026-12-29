@@ -31,7 +31,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 279,Mañana Campestre,Arco Iris,1972,https://www.youtube.com/watch?v=hCi1wts37iY,b1f006524424eca16ede066131c2a38f712bb2852403d56e9942057adf105ad5,Mañana Campestre
 278,Luna Tucumana,Atahualpa Yupanqui,2015,https://www.youtube.com/watch?v=PTPX4WOagMg,4424e276d97e3928d89a7e3cb31bce1200d3caff8d4e0614f4dcb0eb603a510c,Luna Tucumana
 277,Eres,Café Tacvba,2003,https://www.youtube.com/watch?v=6cjUGT6vcfU,baec75f80a4376243598a5b5fa01b9c7be72fd37df77c4170a591ac37e6f18b8,Eres
-276,Life on Mars? - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=xUqbaAHt1qI,b0fcb3661d1df902baba9ebd2b491a73b1e88e3703d629fc888942026e8ee39c,Life on Mars? (1999 Remaster)
+276,Life on Mars? - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=ft3b1-Cm-0M,65fccf53c5b30bacdbade58a62d23a258156f3e0fbda9d9a24992463ce07c4d3,David Bowie - Life On Mars? (Original Ending) [Official Video] [4K]
 275,If You Leave Me Now,Chicago,1976,https://www.youtube.com/watch?v=OaOQdWyN67U,a5e506dbcc692646bb9df891dfc326b0647a4ef8c08458fd827d09ab29c65132,If You Leave Me Now
 274,Piece of My Heart,Erma Franklin,2009,https://www.youtube.com/watch?v=QsRo9JNrNe8,746cbd8018d6fbbf1cf7a82992a2a7371d6dc5c5510004e313ab94d163893ed9,Piece of My Heart
 273,Have You Ever Seen The Rain,Creedence Clearwater Revival,1970,https://www.youtube.com/watch?v=Xwy-3aI435o,9a5523c11ebfe42f16edcc5f950b431b5a72128f640ca10e9ce8f6a0844f3494,Have You Ever Seen The Rain
@@ -114,7 +114,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 196,I Love It (feat. Charli XCX),Icona Pop - Charli xcx,2013,https://www.youtube.com/watch?v=JeSkFRTj7kU,68c03ebfa18c4ba4cfcb24dfa3e37c15c845b66f6b08e6b2b1a2b30a6cfb0e6d,I Love It (feat. Charli XCX)
 195,Without Me,Eminem,2002,https://www.youtube.com/watch?v=tqxRidAWER8,038e73a9d18ba5a70ac2af68f31cbc3914f69d64c5bf1a9e54d12d9beee30efc,Without Me
 194,Rompecabezas de Amor,Las Pastillas del Abuelo,2015,https://www.youtube.com/watch?v=aYDcYBNuq44,e39299ea9987e1be049cd097afdb7ef4e02f29cf1f3ac1fba3764492af0efab1,Rompecabezas de Amor
-193,Mírenla,Ciro y los Persas,2012,https://www.youtube.com/watch?v=l4sSjMSO0gc,8ad2d62a3f906edb9817f2cf87991255911bbb99ea0839198991f84dd0defb79,Mírenla
+193,Mírenla,Ciro y los Persas,2012,https://www.youtube.com/watch?v=P-hA2F2p_9g,fb335c021afc9ae7a9067137532f3d4a26738267b375296501d6fa3082ed4248,Ciro y Los Persas | MÍRENLA (Video Oficial)
 192,Hacelo por Mí,Attaque 77,1990,https://www.youtube.com/watch?v=GoMg-IUetzk,c484b24a7f820db4b48c7cc3060b03547b4749bf9fc71e4286dac7e082072b35,Hacelo por Mí
 191,"I Like To Move It (feat. The Mad Stuntman) - Erick ""More"" Album Mix",Reel 2 Real - The Mad Stuntman - Erick Morillo,1994,https://www.youtube.com/watch?v=_NkpHLq76ro,e0babbf0f4c7047fb11292eca82028fb131219af4565832055f3dd7982a20bd6,"I Like to Move It (feat. The Mad Stuntman) (Erick ""More"" Album Mix)"
 190,Surfin' U.S.A. (Mono),The Beach Boys,1963,https://www.youtube.com/watch?v=sT8FTWrYG6A,4a8218a7f945e36660d0dd5d9647396a3309cfb60432e9ffddd03ac60214d497,Surfin' U.S.A. (Mono)
@@ -170,7 +170,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 140,Sweet Dreams (Are Made of This) - 2005 Remaster,Eurythmics - Annie Lennox - Dave Stewart,1983,https://www.youtube.com/watch?v=eRhg7qPLeN8,d7c76ed4d6f53e3a64cd61eece9982ef132350bee6dbe8edce0b2dd2c46825f7,Sweet Dreams (Are Made of This) (2005 Remaster)
 139,Vasos Vacíos - Remasterizado 2008,Los Fabulosos Cadillacs,1988,https://www.youtube.com/watch?v=3fWjLmt8xzI,30acff35c9c43214671057fa9761a59790b5557e0df745dfa0274984f81bab5d,Vasos Vacíos (Remasterizado 2008)
 138,Flowers,Miley Cyrus,2023,https://www.youtube.com/watch?v=BkSSOGNeWTM,c1115d7503478982a958fc75ab8405f7b19c150d36ef559c6fac72f490f3a9e0,Flowers
-137,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=aBT7CA1QpVw,921f56b59246584d84b83436e465beb3111e64a53657ef1522d75357311fe581,We Will Rock You (Remastered 2011)
+137,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=ipDEXJHEfTI,c9566277060837697a4cc9d7f40d9cc5a2ee3af4e9a79d16c5c6e8a5ead8f423,Queen - We Will Rock You (Official Video Remastered | 1978 Edit)
 136,"Love Is All Around - From ""Four Weddings And A Funeral""",Wet Wet Wet,1995,https://www.youtube.com/watch?v=HuPGXnY9Odg,1d4ce019d9bfd263addae542784e0af310007777e4b33febe2d7d4fb46d4314d,"Love Is All Around (From ""Four Weddings And A Funeral"")"
 135,Smells Like Teen Spirit,Nirvana,1991,https://www.youtube.com/watch?v=7TDeBi34OtE,e9c10b0d228cdcdda10e9b914b171772fe3f8db21204ff33e7dd761ccb0e62ec,Smells Like Teen Spirit
 134,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,1987,https://www.youtube.com/watch?v=6xzN8Nt0Pok,9f2cfa38df26b5bc0bd1e929a27d3f95c7ef0968063c73870efb85dca9552218,I Wanna Dance with Somebody (Who Loves Me)
@@ -257,7 +257,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 53,Ella,Tan Bionica,2010,https://www.youtube.com/watch?v=LFNUZDosneQ,0d8d71eeb187c4b985166f8e37f63431f58b7d2b35ccb6656fb6cabfe2bcd52c,Ella
 52,Dynamite,BTS,2020,https://www.youtube.com/watch?v=HaEYUJ2aRHs,41ecab702ab182eedee5d615c23e2c312d01f96ee099268a2727511c16022cdb,Dynamite
 51,Por Una Cabeza,Carlos Gardel,1974,https://www.youtube.com/watch?v=I6A6J9iQX2c,6496cc61c91176aaf1d02e79261a7768aae332dc8f4a25e6942197f56858f029,Por Una Cabeza
-50,Como Alí,Los Piojos,2003,https://www.youtube.com/watch?v=VowAxiK6bo0,bb4055cdf3f7d7598686848d4cb9b0135c47b9f7636cce583786578b5b0b0e49,Como Alí
+50,Como Alí,Los Piojos,2003,https://www.youtube.com/watch?v=9H98hpXxc8Q,0a5461fdfa433327f8a6863a7483e8515f73950ed33c98c1016119c1f2313005,Los Piojos - Como Alí (Video Oficial)
 49,You Can Call Me Al,Paul Simon,1986,https://www.youtube.com/watch?v=OMbfT3Wppjo,6f1f649fbb7e72eb75beabfbe2d6c22103f415eae4c21eb5024734afa9868742,You Can Call Me Al
 48,Barbie Girl,Aqua,1997,https://www.youtube.com/watch?v=77zog6Up_Yg,811a243ff4d5eb4d8fa922978ab2d3920241c6828065ff64545307831ed7f2ea,Barbie Girl
 47,Immigrant Song - Remaster,Led Zeppelin,1970,https://www.youtube.com/watch?v=5eHkjPCGXKQ,d5696ed387f1ba678f598580e81fc2745020b08f6e147cc0c7bfa70711b518b2,Immigrant Song (Remaster)
