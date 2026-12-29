@@ -137,6 +137,9 @@ impl Checker {
 
         debug!("HTTP status: {status}");
         debug!("Body: {body}");
+        if !status.is_success() {
+            return Err(format!("HTTP {status}: {body}").into());
+        }
         let response: VideoResponse = serde_json::from_str(&body)?;
         let mut videos: std::collections::HashMap<String, bool> = response
             .items

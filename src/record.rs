@@ -23,6 +23,20 @@ impl Record {
         };
         Ok(records)
     }
+
+    /// Builds the Hitster card URL from a filename like `hitster-<lang>-<sku>.csv`.
+    /// Returns `None` if the filename does not contain a SKU (e.g. `hitster-de.csv`).
+    pub fn card_qr_url(&self, card_number: u32) -> Option<String> {
+        let stem = self.file.strip_prefix("hitster-")?.strip_suffix(".csv")?;
+        let (lang, sku) = stem.split_once('-')?;
+        if lang.is_empty() || sku.is_empty() {
+            return None;
+        }
+        Some(format!(
+            "https://www.hitstergame.com/{}/{}/{:05}",
+            lang, sku, card_number
+        ))
+    }
 }
 
 #[derive(Debug, Clone)]
