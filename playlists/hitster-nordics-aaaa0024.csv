@@ -3,7 +3,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 307,All By Myself,Eric Carmen,1975,https://www.youtube.com/watch?v=wDfHksKVy8E,80aa9c5c20ddbc8faf043ed3e491d8e5715d5c4993af6d4e770ec5247f879742,All By Myself
 306,Relight My Fire - Single Version,Dan Hartman,1979,https://www.youtube.com/watch?v=zxNTvVkTQ1M,cbfae5a28b5db01cb3d33baa8ee941e4321350fab89fac7ff2000a32d413d86a,Relight My Fire
 305,Sir Duke,Stevie Wonder,1976,https://www.youtube.com/watch?v=ETFvmkIA6S4,8ff0139c21e72ccf6f01aa18cee2ab277e8adac9e6cde8a53dace84f5aae694b,Sir Duke
-304,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=bdf_ll68Z8o,75873239e35a1b8a31d8da29555efcd69b4238792fc7f4254bb3b71b53e4de2f,Another One Bites The Dust (Remastered 2011)
+304,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 303,"Monday, Monday - Single Version",The Mamas & The Papas,1966,https://www.youtube.com/watch?v=sWGh92O9kxU,675c146cc3b8e981d4ba917635dff392384ee07eafd3571e1999bf70b0f11bef,"Monday, Monday (Single Version)"
 302,Angie - Remastered 2009,The Rolling Stones,1973,https://www.youtube.com/watch?v=aVLBF-UKevY,3881be9c1a335767688f70e01094597220d6145fb5d1434b3829955e8e5d7519,Angie (Remastered 2009)
 301,Sucker,Jonas Brothers,2019,https://www.youtube.com/watch?v=73ouhDibImA,76834661679cad9c07bef306151a57090827662084d884249e1b0019bfb92aa2,Sucker
@@ -42,7 +42,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 268,abcdefu,GAYLE,2021,https://www.youtube.com/watch?v=xn0-IZZ6YO4,8bdb25cc0210b596f1716d80f65ed0556930725d066a90394bccfcccc3aa0b52,abcdefu
 267,Don't Cha,The Pussycat Dolls - Busta Rhymes,2005,https://www.youtube.com/watch?v=wjMAT9y9ju4,20680d122cfd9938cc6074111bec3be23c777d207d71f596695bcd9dd9cde7dd,Don't Cha
 266,Warwick Avenue,Duffy,2008,https://www.youtube.com/watch?v=xu3KrAykHdQ,a89f008b3697824e64b2ebb7a3d843ef54f334c152c620143806b2e36559ce93,Warwick Avenue
-265,Wicked Game,Chris Isaak,1989,https://www.youtube.com/watch?v=y8vMUaNSQyM,7c6a70bb6d7409a6d63a7a80e67531262d71a5cc0542e77493178a6b03001313,Wicked Game
+265,Wicked Game,Chris Isaak,1989,https://www.youtube.com/watch?v=rslMMY64BVg,24a5659608c1f678ee0dc75f7a7353c71a06a27fa42879bcc3b7bbca989106ca,Wicked Game
 264,Temperature,Sean Paul,2005,https://www.youtube.com/watch?v=W0g_9OGdH-o,0fe0bd77035b11ef5ed5436b71d264d242c7c1fa3f4874f01544301cdde59cc1,Temperature
 263,Milkshake,Kelis,2003,https://www.youtube.com/watch?v=pVfFPuUYRXY,973cec51a7cbea86500db6d28bd83a6802a5ad888bb22c45b7ff6399adebdd4b,Milkshake
 262,2 Times - Original,Ann Lee,1998,https://www.youtube.com/watch?v=e_s49nGBrgQ,0b469b9cc5d739c66051eb8a1e3a1390bf2093b75ab9125a183720f8dd9c72a0,2 Times (Original)
@@ -163,7 +163,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 147,"Hold On, I'm Comin'",Sam & Dave,1966,https://www.youtube.com/watch?v=ZAM97iNJJpE,b814b85256ec68124cb29ca7a7ca41b8307810f4affeebcfb18a92aff3f20752,"Hold On, I'm Comin'"
 146,Yellow River,Christie,1970,https://www.youtube.com/watch?v=KueMOCJFX9A,bc098c4f89419179c5751fa2625c9e7302fe17659bcea4ba4eb24174239ab7f0,Yellow River
 145,The Ketchup Song (Aserejé) - Spanglish Version,Las Ketchup,2002,https://www.youtube.com/watch?v=hLeUL4i9PNw,c36e5e6843c1a57493af7746193c554d1ad23c34cf69b2e44df44ff4402f4f87,The Ketchup Song (Aserejé)
-144,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=eRg15NbzqT0,2a7a6e21fc39fa9a03595c740779659ce3c5706085032604da561fa8ec0a2e20,Hit the Road Jack
+144,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=Kqnb6rRaBhM,e069daa35a6debb2906243d40f448a1f8df13de76cf2c3a5cd0f69ea56f609a2,Hit the Road Jack
 143,Perfect Gentleman (feat. Hope),Wyclef Jean - Hope,2000,https://www.youtube.com/watch?v=SiDECgBR9fA,d9f19f6faec50289510cd7dcafb3928db5026d3924bbbaa395edc6a301186245,Perfect Gentleman
 142,Superstar,Jamelia,2003,https://www.youtube.com/watch?v=m7DjsP8Xr2k,03ba132cd8c3b0df476a8cd7d0d644af77bf2e1262b7c558a056a0ffb479b360,Superstar
 141,Soak Up The Sun,Sheryl Crow,2002,https://www.youtube.com/watch?v=xczfN7EwRwg,35dc0c93f4cfddf1527a2519853b664097df091ac05a0b51a4aef44ec43996e5,Soak Up The Sun
@@ -182,7 +182,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 128,Love Is In The Air,John Paul Young,1989,https://www.youtube.com/watch?v=cul-tq340Lc,513499f77629531cc0b0be0d06b42e28457c5fc9d7217e50105f4759c7cae42c,Love Is in the Air
 127,Fuck It (I Don't Want You Back),Eamon,2004,https://www.youtube.com/watch?v=HLMyeAh2u20,e53f93227fb8cbedb53d33ae4710bf22780ed447ff1fafe3ae7f0f2e11619a2a,Fuck It (I Don't Want You Back)
 126,The One and Only,Chesney Hawkes,1991,https://www.youtube.com/watch?v=mzXmFJv4uvI,f6e413ee990269ab9c18234b8bae1583e0ed5d2bfb81615ddd12a2192c0ca0a7,The One and Only
-125,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=6fZ6cpPSKZM,9ee46b7373c2f1992df128ea24ffc7c98af039d6c385f6201eeb3b1c1ab35a7b,Think
+125,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=Vet6AHmq3_s,2bb07c8bf24f367a57a6b6d59b4d8584e34df0fb20f86f1f4a9199a65d802764,Aretha Franklin - Think (feat. The Blues Brothers) - 1080p Full HD
 124,Story of My Life,One Direction,2013,https://www.youtube.com/watch?v=8M3Vlnu_i3c,119227f8462fac81748688862877108e90223c81f6ac92a694ff0d4741b261de,Story of My Life
 123,I Love to Love,Tina Charles,1997,https://www.youtube.com/watch?v=d5QdZZimu3k,6a98deef317b9f5428a1e6189bbdfcb23d8a958707eb9eaeaa8731193da832f7,I Love to Love
 122,The Edge Of Glory,Lady Gaga,2011,https://www.youtube.com/watch?v=B6Xmbo1APOI,575d4bcd8a2690ae2a4822bfb07eedf18ede9690c292b41b5be90886039408ab,The Edge Of Glory
@@ -240,7 +240,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 70,The Boys Of Summer,Don Henley,1984,https://www.youtube.com/watch?v=bEaWaifQPJg,5f66d4b1c4d32bf21da74b8722cef15e2871aac684bb7a5d8a0f558a2ca4665d,The Boys Of Summer
 69,Can't Get You out of My Head,Kylie Minogue,2001,https://www.youtube.com/watch?v=uYANAvwvPBg,1f2abba9d779dcbb89fdee6d18510fa226c92dbde417537f7e2674817ff54f24,Can't Get You out of My Head
 68,Movin' Up,Dreamworld,1996,https://www.youtube.com/watch?v=sQAjI2WHb78,74154d03cdb150edd501073e32fed7c31c80e4cb74ac164fd67ec9897d935825,Movin' Up
-67,I Know What You Want (feat. Flipmode Squad),Busta Rhymes - Mariah Carey - Flipmode Squad,2002,https://www.youtube.com/watch?v=qjzNsIYHIns,4cc35e6df82e99fc4b77f4e9be6ac0ba514d9c2ba331cf0937d0f63025725557,I Know What You Want
+67,I Know What You Want (feat. Flipmode Squad),Busta Rhymes - Mariah Carey - Flipmode Squad,2002,https://www.youtube.com/watch?v=WDaNJW_jEBo,7afd4f6d431a8b55b11bdf47e7176ff9ce7c897bc16d629770880ba5c24ce3b6,"Busta Rhymes, Mariah Carey - I Know What You Want (Official HD Video) ft. Flipmode Squad"
 66,Girl on Fire,Alicia Keys,2012,https://www.youtube.com/watch?v=mVuSfxqpZa4,9ee4e960dece7bffafbcd2b1936ed71fa5a63d7c78088b44b1870dc09f414500,Girl on Fire
 65,My Way,Calvin Harris,2016,https://www.youtube.com/watch?v=We0SMj9ET8w,c3dd1eb850b4be786f25b83239d6816a94de21b67491c9703041385f8a273111,My Way
 64,More Than This,Roxy Music,1982,https://www.youtube.com/watch?v=wwXtPu-iA4Q,6302d79770be635599920592d2f15f1574c5c20a53dfac718ba073e65a1ab2a4,More Than This
@@ -263,7 +263,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 47,I Don't Like Mondays,The Boomtown Rats,1979,https://www.youtube.com/watch?v=VPtu5V3kHTM,cb50191dfed78890c2eb5830b20c6d6be4397c0b81f31c322f303a8a8f7b8a61,I Don't Like Mondays
 46,Beautiful Girls,Sean Kingston,2007,https://www.youtube.com/watch?v=_Wxfu7Th2S8,8598d731e80b9db312aaa4e0b3b5cea4f001f82f3beb7798f391054029315edd,Beautiful Girls
 45,Please Mr. Postman,Carpenters,1975,https://www.youtube.com/watch?v=KGmgHjSX0wY,c192f9c6f382cbdf780f75cf2190fc31571979fc93deacd769c3e6aa59052cf6,Please Mr. Postman
-44,Satisfaction - Isak Original Extended,Benny Benassi - The Biz,2003,https://www.youtube.com/watch?v=PMXGXMZYhbg,eaae15b0230e79ed475b8fb478133b74740b0197e0c277f82a2837437cb6364b,"Satisfaction (Benny Benassi Presents the Biz, Isak Original Extended)"
+44,Satisfaction - Isak Original Extended,Benny Benassi - The Biz,2003,https://www.youtube.com/watch?v=Fwwj5nhYMfc,9466a84da0bd15813a6bf1cba0f6008b4810dd2c268fb57e1429c3a8339f8d1d,Satisfaction (Isak Extended Mix)
 43,La Isla Bonita,Madonna,1986,https://www.youtube.com/watch?v=JZZWHnK6piM,fe790dd9268bc9fc27adcb6daf7fde1a15db298c5089daddeecad197918208aa,La Isla Bonita
 42,No Limit,2 Unlimited,2014,https://www.youtube.com/watch?v=HMTCw8CtX0E,0e1f36100a4d244a4550caa373266f4929978a3df3cd8c4d0f87a5f998d077f4,No Limit
 41,High,Lighthouse Family,1997,https://www.youtube.com/watch?v=PSz7Y8hAdlc,709d9fc9b39168f25f32f048a9f4860dc7c062f976e4f19b02d1830586f16e07,High

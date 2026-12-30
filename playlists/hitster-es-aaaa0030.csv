@@ -29,7 +29,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 282,1000COSAS,Lola Indigo - Manuel Turizo,2024,https://www.youtube.com/watch?v=Gp6Y_JEIucc,7a2e46529ab0dd8ddb6f333689868f2e29e0266c6e98a7c142d2ea931adc828e,1000COSAS
 281,Pedro Navaja,Willie Colón - Rubén Blades,1978,https://www.youtube.com/watch?v=ERVhkEtdrPY,e8101ba244431c3b08be033b390723239457bf5f8e01676b19f73134745f8c27,Pedro Navaja
 280,Hey - Spanish,Julio Iglesias,1978,https://www.youtube.com/watch?v=NOgsMKtE9nM,82c0b87822ee4479e96be7f2ea3679478dbc9d608724c81f3b22d88553571bb1,Hey (Spanish)
-279,Me Llamas,José Luis Perales,1979,https://www.youtube.com/watch?v=T7vzxIJ9C9E,88e1194366ba473a14750cf271b5b9a5d7f53de785be6c1e5d8abc49920ac4d9,Me llamas
+279,Me Llamas,José Luis Perales,1979,https://www.youtube.com/watch?v=HThwascSkzA,fabcc63120c8e480b8bfb1153db77f69f38fb55a80686eb5b167fa40f5c357da,Jose Luis Perales - Me llamas
 278,Bonito y Sabroso,Beny Moré,2001,https://www.youtube.com/watch?v=8DTiMS0BFDc,171f2c816ee340c020f16349d644ab813ccdc8ec416a1625929ad60c2ffe741f,Bonito y Sabroso
 277,Puede Ser,Conchita,2007,https://www.youtube.com/watch?v=7efkZS8nr5M,2d67a960bed4033da69edb1d2ac93a00d4ad8b2c0518b2984a02efa0a428894b,Puede Ser
 276,Súper Supermán,Miguel Bosé,1977,https://www.youtube.com/watch?v=PJ92wvhp8y0,48aefd7ac6a1ed13db30c2846492a0f0dd643affb0ed2cf0ae4739af8270399e,Súper Supermán
@@ -74,7 +74,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 237,La Quiero A Morir,Manzanita,1980,https://www.youtube.com/watch?v=49qJ8T9VR9U,ee7b965f18da4023fe52fce382ade4d35db1dd2a036311ad9d9d3ab1e8464446,La Quiero A Morir
 236,Feliz,Bustamante,2014,https://www.youtube.com/watch?v=u7HwgHEhKjU,8e014af596777ee72b256a49e5adc884a450f8e5ee9e21b3a7f57c850ee043b5,Feliz
 235,El Toro Guapo,El Fary,1984,https://www.youtube.com/watch?v=Dikyn_zwhow,4c836837f4016b66f10d324ef9f6331c04131ae5dd6ba42ba0bf991669b528e6,El Toro Guapo
-234,Quiereme,El Barrio,2003,https://www.youtube.com/watch?v=6n6mdQYp_7g,27a03908aec0766f976f9b0ce5f56f194f94b8e90ab204baaf30b46dcfb48575,Quiereme
+234,Quiereme,El Barrio,2003,https://www.youtube.com/watch?v=xz-ufjce1ow,698af336d54b4118a332fca5fa92822f6a668e2017e754d392af2d41c72f160f,El barrio - Somos los barrieros
 233,Una Dos Y Tres,Patxi Andion,1985,https://www.youtube.com/watch?v=UTomUsxKiLw,cadeb794c813c2d45134211ed9a9f462b27422fe20502b8bc7974e3ec9454b86,Una Dos Y Tres
 232,Solamente tú,Pablo Alborán,2011,https://www.youtube.com/watch?v=7_L_3hchnrc,024af128662a08f282055884b1aa247b7bd35edc5ef539299c2b2dbf67df6e58,Solamente Tú
 231,Amiga mía,Alejandro Sanz,1997,https://www.youtube.com/watch?v=ako2NoZrUKk,f3ffbf3025aa45e437823201403f290b2cdd394c0a94cb56cd0029232dc98806,Amiga mía
@@ -220,7 +220,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 91,El imperio contraataca,LOS NIKIS,1986,https://www.youtube.com/watch?v=_XWRi2e9Gjg,24bc977618e71477e54e109147af9157585cef1c53bee2d9d51d9c23e24d9d57,El imperio contraataca
 90,Fumando Espero,Sara Montiel,2001,https://www.youtube.com/watch?v=bLAx2EaxtmM,ccdb5da491b2d2f9c26b89ecac7bbacc0f43a0f6392e32cbcc570a44e7513574,Fumando Espero
 89,¡Que Bonito!,Rosario,1996,https://www.youtube.com/watch?v=m-i9tNBQfbY,2938a61ae5313b2294eb3137c4a6955f98da13448c1fa808411dd5a8d458ae49,¡Que Bonito!
-88,A Dónde Vamos,Morat,2019,https://www.youtube.com/watch?v=bEJh4TZuLNY,3c7179d9ba2de42e276d5afd4061f4a0179e9d02ec908ee5a7ab717acf515bf4,A Dónde Vamos
+88,A Dónde Vamos,Morat,2019,https://www.youtube.com/watch?v=TYrcdhots80,eeaae1dd32167126975c1206fea48fdc7a4d4c534ada91761ae523f204c2593a,Morat - A Dónde Vamos (Video Oficial)
 87,Cartita de Amor,Niña Pastori,1999,https://www.youtube.com/watch?v=3tAEPIKRVtE,5e3ba754460695694900dd59f448295363f4ff3c805fb3f364d5adfca0185bcf,Cartita de Amor
 86,Causa Y Efecto,Paulina Rubio,2009,https://www.youtube.com/watch?v=LernnBOgEeA,d58b72598d78824daa529d2e9413d2871749ce3f458ab035b6c8b7d925d435d9,Causa Y Efecto
 85,Ateo,C. Tangana - NATHY PELUSO,2022,https://www.youtube.com/watch?v=E7H9HGkxSs8,afaa28279072e136c1c7f719e233b742b5a8c2d15a7cd06f479bc73dcc51a183,Ateo

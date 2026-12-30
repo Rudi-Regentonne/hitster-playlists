@@ -193,7 +193,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 192,Out Of Reach,GABRIELLE,2001,https://www.youtube.com/watch?v=Js6VH5TyV8g,ef25f401aab180aab222501bb1ca2a3ede7f962d3805fb44afa85acf7ae76976,Out Of Reach
 193,Blinding Lights,The Weeknd,2020,https://www.youtube.com/watch?v=H64a2ggVIWc,d578815c8829db7025b839819898a27a8c13457872f61a88c02f59acbbc75098,Blinding Lights
 194,As It Was,Harry Styles,2022,https://www.youtube.com/watch?v=nujn6wbr-e8,fb7ed13b382f78948a76986a895be73effcf1e092c9014fa23155575b6591b3e,As It Was
-195,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=3mWbRB3Y4R8,cc5e7d5ca987968e691d85854a00bf3fbe3a91003667f3ff5cbdb3dc04a8bbb4,Don't You Worry Child (Radio Edit)
+195,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=1y6smkh6c-0,290030ff19840ba8df32a3ad39e7e3407c0dc711e412a8d94c0fb923e16723b5,Swedish House Mafia - Don&#39;t You Worry Child ft. John Martin
 196,Me vas a ver,Beret,2019,https://www.youtube.com/watch?v=-L6vGLJ1WHI,4a5c68a049e85614f74502ecccd70e612419df0c492421782ebbe4f04c21211f,Me vas a ver
 197,Can't Hold Us (feat. Ray Dalton),Macklemore - Ryan Lewis - Macklemore & Ryan Lewis - Ray Dalton,2012,https://www.youtube.com/watch?v=96L5sV7rqX0,ee2b753bd3dda1641ac185b7b278fdaa0884a76994fa4b40d6aa0290f7afde43,Can't Hold Us (feat. Ray Dalton)
 198,Clima Tropical,Dani Fernández,2022,https://www.youtube.com/watch?v=7wzg7PIgKIE,30b6bdd329eed655e1ae0bc2a5fb27c5d55a873c1772b56d4b0b55e263c49780,Clima Tropical
@@ -223,8 +223,8 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 222,Something Just Like This,The Chainsmokers - Coldplay,2017,https://www.youtube.com/watch?v=owTWCbq_nSk,f9f30c12849a3753dfda86c331308a8ebd15f7b1a26c96a9221deaea07b481e5,Something Just Like This
 223,"Speak Softly Love - Love Theme from ""The Godfather""",Andy Williams,1989,https://www.youtube.com/watch?v=3l3xsKBPqQw,287df4e84aaa58e8c87e29389754925d9cf10410c6f0c8e7642d57e9a50fae14,"Speak Softly Love (Love Theme from ""The Godfather"")"
 224,Ave María,David Bisbal,2002,https://www.youtube.com/watch?v=eJ2fooiVhGg,5e3d723d11022c667ed0485cb27721a0793f5205d0cb59efbf4144bffdf6e9d6,Ave María
-225,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=FqmVq4TrvxY,33da779d3ec180cb8ab784b9a0d2e3e7a4c3660cc239995a7e9d7dc7de142193,Danza Kuduro
-226,Another One Bites The Dust,Queen,2018,https://www.youtube.com/watch?v=kU6uO40D6Tg,f9db01118472ab4b0704e053f17718531b0ef918edad01b4d7d9f2860105d260,Another One Bites The Dust (Remastered 2011)
+225,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=71sqkgaUncI,3359f835b877a200f9e7741614ec7bcef985375a68e421d208e6b841b67ddb6b,Lucenzo And Don Omar Danza Kuduro
+226,Another One Bites The Dust,Queen,2018,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 227,Un Beso Y Una Flor,Nino Bravo,1976,https://www.youtube.com/watch?v=iGAeBpQx3bo,7f10e6fbdb2ceb0a18c77bf57888e44fd63f2fb5319cf81b64062ca7e4764782,Un Beso Y Una Flor
 228,Tu,Umberto Tozzi,1978,https://www.youtube.com/watch?v=N-AcQqMvmQ4,fd98df266e2a1f4f0fbc89b18aab76e6caa8f2b2b3eacc07d44c075c8ce6e25a,Tu
 229,Love Again,Dua Lipa,2020,https://www.youtube.com/watch?v=moqudgfeBuA,7397fbd9c2774a7d4d3e96271a8b4a3f21d03a5c0fffed2203d94bfa53a5eff4,Love Again
@@ -235,7 +235,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 234,Blanco y Negro,Malú,2010,https://www.youtube.com/watch?v=F9Jwoz1VcwA,056bb5f0a4e5663feb75ae778a31ca549f939f5beae75c9ee7f09ca8e7f26504,Blanco y Negro
 235,Soldados del amor,Ole Ole,1990,https://www.youtube.com/watch?v=-dhleiJwnJU,8a625c7e488a4828050668d53a30d3a5a1f4e7c3466077f749540c79574d02af,Soldados del amor
 236,Lo siento,Beret,2018,https://www.youtube.com/watch?v=Td8u6G2DTOY,e97bb21d20d1b17c4fb0b3f16383980989cffcd2bf0ab7ba5fb2d2f69632a322,Lo siento
-237,All Together Now,The Farm,1991,https://www.youtube.com/watch?v=dmeMPHBrS14,7dd20423dbfbc227c6667fc8748acb8ea668b4cedfa28f0e69faee249e652500,All Together Now
+237,All Together Now,The Farm,1991,https://www.youtube.com/watch?v=CLy2f9yl_4E,0ce4005028887885cb73aec5406daba11e3e3f19c7cdb9f4663ee2540b09613f,The Farm - All Together Now - Live | Signature Live Sessions
 238,Thriller,Michael Jackson,2008,https://www.youtube.com/watch?v=Z85lxckrtzg,fa933292f2704c357c26342406d6d5312f6fb5c020910275cd5253cdd59fbd26,Thriller
 239,Say It Right,Nelly Furtado,2006,https://www.youtube.com/watch?v=7JFtfM9rVvQ,621c2e0f77d58e12c1313884f215e60613ae8a3bdb763ae6743b38aa026a03ca,Say It Right
 240,Woman To Woman,Joe Cocker,1987,https://www.youtube.com/watch?v=WVW5W9BkSBA,7201cce197ebdcb823c655fc25d4548b136c094d667891afd02a7e55299cabf9,Woman To Woman
@@ -254,7 +254,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 253,Homewrecker,sombr,2026,https://www.youtube.com/watch?v=E9onENVBmKY,464f059dddf57424fd279ac87bcf83f60458d2739413ca4944d399dc81971b5e,Homewrecker
 254,no tiene sentido,Beéle,2025,https://www.youtube.com/watch?v=4euOs3qqcmE,07533a57e13f8ac2453dcc765e4bceffa09d6dd0d2a0bbd66a452001ddbb2cd8,no tiene sentido
 255,Libertad Sin Ira,Jarcha,1974,https://www.youtube.com/watch?v=DxLRORpG-oY,3ab8c1d4e8eb7361562dc4de78b2686f3ac603fa37014c8d90dd38efb3ed7a91,Libertad Sin Ira
-256,Que La Detengan,David Civera,2002,https://www.youtube.com/watch?v=VfBK0lxKls4,57023de5a181688e51ac474c1c2cdc75c76e1cbeba506323f5305f3b374fa533,Que La Detengan
+256,Que La Detengan,David Civera,2002,https://www.youtube.com/watch?v=xDN4lw-ogG0,bbf2d5338d9e66491b6cbbae084e0925897e926b660d2c0727afc1ef3b3ce6af,David Civera - Que La Detengan
 257,Si Antes Te Hubiera Conocido,KAROL G,2025,https://www.youtube.com/watch?v=mi-JD4jGVUQ,5b9945114134365c3073346df804463493594039b846633a83947fb3cbf92620,Si Antes Te Hubiera Conocido
 258,Como Camarón,Estopa,1999,https://www.youtube.com/watch?v=QguqESND8pk,bbd8e8006c154bf8c192848b90c6576db6ce578778356e1a5d9a25aba78a5541,Como Camarón
 259,Lush Life,Zara Larsson,2017,https://www.youtube.com/watch?v=RG-D4bcg54s,aa0080b7732ce0ec51672d147c99adf9d93b5404de0fa21841c21424a3fc814d,Lush Life

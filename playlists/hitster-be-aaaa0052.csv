@@ -11,7 +11,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 299,Axel F,Crazy Frog,2005,https://www.youtube.com/watch?v=_M1iPYsHZvU,697203686078dadc69b89085af33ac3fad44572058130e1d29a148f5f561470e,Axel F
 298,Spacer,Sheila,1980,https://www.youtube.com/watch?v=tNEZIqw9aoQ,a90c0763d4dab6c03b6c0503081d309a9757d556401ac6c509fab262624bd5bb,Spacer
 297,La vie en couleur,Rémy Bricka,2016,https://www.youtube.com/watch?v=RnRpWz63PKk,c6b4e3ec6c8858090a1ca857535843c592c727be5f87b24c19194c20a2bc6895,La vie en couleur
-296,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=FqmVq4TrvxY,33da779d3ec180cb8ab784b9a0d2e3e7a4c3660cc239995a7e9d7dc7de142193,Danza Kuduro
+296,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=71sqkgaUncI,3359f835b877a200f9e7741614ec7bcef985375a68e421d208e6b841b67ddb6b,Lucenzo And Don Omar Danza Kuduro
 295,"Ob-La-Di, Ob-La-Da - Remastered 2009",The Beatles,1968,https://www.youtube.com/watch?v=_J9NpHKrKMw,7f2fade0731147734ef832c62cd2bf0526ba15f1ba012fe2dcad324170dc7b69,"Ob-La-Di, Ob-La-Da (Remastered 2009)"
 294,Englishman in New York,Cris Cab - Tefa & Moox - Willy William,2015,https://www.youtube.com/watch?v=8xCUDRrbxHU,b447a89b8a43cd63a9bd14b3b86ad1082b97d4cbbf6339553ab2d0e6358e0ac3,Cris Cab - Englishman in New York (Official Video)
 293,Turn Down for What,DJ Snake - Lil Jon,2013,https://www.youtube.com/watch?v=MGuM2SlZBJ4,bf37436a5697fe4123d0436be103dfafc3a05158fa02dfa61abe80d9058c9f6d,Turn Down for What
@@ -26,7 +26,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 284,Lovely Day,Bill Withers,1977,https://www.youtube.com/watch?v=QCgeitX5xg0,109ad4d9b6c70736d7362706abf5b600a101770b26fabc315dddd20319494c2c,Lovely Day
 283,Tahiti,Keen' V,2020,https://www.youtube.com/watch?v=kB2QUfRL8VM,c108cba7014a7a23b6a3206e592bfa309cf856bfc04ca45f542034bbd258a5d3,Tahiti
 282,Houdini,Eminem,2024,https://www.youtube.com/watch?v=xIQpLlYC8xA,7cbf47f772d9822282cf29bd822eb826123fcf7addac3dc4a7f5837c8b1a7159,Houdini
-281,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=aBT7CA1QpVw,921f56b59246584d84b83436e465beb3111e64a53657ef1522d75357311fe581,We Will Rock You (Remastered 2011)
+281,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=ipDEXJHEfTI,c9566277060837697a4cc9d7f40d9cc5a2ee3af4e9a79d16c5c6e8a5ead8f423,Queen - We Will Rock You (Official Video Remastered | 1978 Edit)
 280,Relight My Fire - Single Version,Dan Hartman,1979,https://www.youtube.com/watch?v=zxNTvVkTQ1M,cbfae5a28b5db01cb3d33baa8ee941e4321350fab89fac7ff2000a32d413d86a,Relight My Fire
 279,Y.M.C.A,Village People,1983,https://www.youtube.com/watch?v=MDMUBKufNFc,8be21f0a4ad98a7720c0a6200c37f02f944be4d434ae562e0a8110e57f34af35,Y.M.C.A
 278,At The Hop,Danny & The Juniors,1983,https://www.youtube.com/watch?v=D5lc0-f04sk,81014fbc67528fcac08c3e0b2c42ce2d4f6525b312af6970fb71cddbe18ac913,At the Hop
@@ -97,7 +97,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 213,What's Your Flava? - Radio Edit,Craig David,2002,https://www.youtube.com/watch?v=UMba5VPgKEA,b0ff4bfd5f791e2641d7abaf5c71e0c43b2d8c8cdc795e85b7f38d6157b84df3,What's Your Flava? (Radio Edit)
 212,L'ultimo della sera - Verlanzi Edit,Sir J,2007,https://www.youtube.com/watch?v=YS6zSVYolMw,70df55f04f7599745c6dd8ebb358ca33a66415fe9c911f29bd46cbc918e5fdd7,L'ultimo della sera (Verlanzi Edit)
 211,Şımarık,Tarkan,1997,https://www.youtube.com/watch?v=JJPlzNajdUs,af448fc9242514e86426a5d89b1a7a9142cff402e9473bbfbba1269c226e2e4b,Sımarık
-210,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=eRg15NbzqT0,2a7a6e21fc39fa9a03595c740779659ce3c5706085032604da561fa8ec0a2e20,Hit the Road Jack
+210,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=uSiHqxgE2d0,a11e7152e03c930f70669aea34ab1c97ced473a645496b2a3a1fa51847cb1167,Ray Charles - Hit The Road Jack (Official Lyrics Video)
 209,Crying at the Discoteque - Radio Edit,Alcazar,1999,https://www.youtube.com/watch?v=fcOw5v8P-S4,c567d0f88fd0a8a34311eae8e467f11e4af7f66071a77977903ff4c01bb99cea,Crying at the Discoteque
 208,Outro Lugar - Edit,Salomé de Bahia,2024,https://www.youtube.com/watch?v=kL58LYoiCj8,a94aa5a3b707e244f50784fb44610448a92145569b2c7480e10ccb5a8f34360b,Outro Lugar (Edit)
 207,Mais Que Nada (Ma-Sh Kay Nada),Sérgio Mendes,2018,https://www.youtube.com/watch?v=yvtuZoTgfrM,c435c3f9b6308a2df2d79c6dc131b8cad5a2b2b55056596f29b7136851a058a2,Mais Que Nada (Ma-Sh Kay Nada)
@@ -113,7 +113,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 197,Sorry,Madonna,2005,https://www.youtube.com/watch?v=B_NFYleguso,ff9a970cf7c7b366648594919baf7e521162ac53088e3b22b4112a8fc8704c50,Sorry
 196,C'est la vie,Collectif Métissé,2015,https://www.youtube.com/watch?v=XweJyfyq5U8,4ffeafa98451dedcd25bb925ac4e55746267b64a847dc3f6ca4cef3a0d8b0fcd,C'est la vie
 195,Destination Calabria - Radio Edit,Alex Gaudino - Crystal Waters,2007,https://www.youtube.com/watch?v=kE0unyetlBw,7a64514b6aa94d1d859cd57c428b0fceab34e5814cecf1f9f10c3feb6a69fa08,Destination Calabria (feat. Crystal Waters) (Radio Edit)
-194,Bella ciao - HUGEL Remix,El Profesor - HUGEL,2018,https://www.youtube.com/watch?v=_SnP9-JoeC4,5afc907ed43a7f88c63f42d823f3d870c1db4c335f0a49edfdf771a8bece3900,Bella Ciao (Hugel Remix)
+194,Bella ciao - HUGEL Remix,El Profesor - HUGEL,2018,https://www.youtube.com/watch?v=E4agkiTNA0M,64a0c4bf8f28e14771e08078d79214d9d96eed423fab98348f2c617423a3e02b,El Profesor - Bella Ciao (Hugel Remix) [Official Video]
 193,HandClap,Fitz and The Tantrums,2016,https://www.youtube.com/watch?v=5AtkWnBjGBU,9443e4c22e88b3f0df2782bb9af79cfe78b7bd71a0877875dd2a47f30145fe64,HandClap
 192,Push The Feeling On - Radio Mix,Nightcrawlers,2020,https://www.youtube.com/watch?v=OUOZrGA6oMk,3dba803738ca2855d0e50f575863fd8e679caef597f07ab62ae7510f999593a3,Push The Feeling On (Radio Mix)
 191,Feel It - Radio Version,The Tamperer - Get Far - Alex Farolfi - Maya,1998,https://www.youtube.com/watch?v=oy-N6gfgyl0,26a1fb32c974ea3ce15f5072c594298913644f44b5204149573142c5857ab764,Feel It (feat. Maya) (Radio Version)
@@ -127,7 +127,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 183,Far l'amore,Bob Sinclar - Raffaella Carrà,2012,https://www.youtube.com/watch?v=LANWiqptUJU,e518d91e625eed79e116124656315e183d85ca5f826c6d69db30c8b933312bfa,Far l'amore
 182,Right On Time - Ragga Mix,Syndicate Of L.A.W.,2009,https://www.youtube.com/watch?v=Ltw_V7xVUXM,f50e1792c6eeb56426fa7fb0326248282d22a42b7d86928e3c68431c37ecab47,Right On Time (Ragga Mix)
 181,2 Brazil! - Hit Radio,Vengaboys,2014,https://www.youtube.com/watch?v=mqoKyAzgK3w,1f5ae66db2eff152ef0d3c84018cf66d88f17b3b642984ce765321153ff0282c,2 Brazil! (Hit Radio)
-180,More Than You Know,Axwell /\ Ingrosso,2017,https://www.youtube.com/watch?v=Rs1HqzgM-q8,f8b1d978b7ac21a96d2fffeea032fe518a456e1d81581a0c678b4411b06dc990,More Than You Know
+180,More Than You Know,Axwell /\ Ingrosso,2017,https://www.youtube.com/watch?v=8yGKJl_U4Gg,e1205dcd950ed4e5528b5f7671083be0e2d0cda9af9b72fb258c3272006d220b,Axwell Λ Ingrosso - More Than You Know (Lyrics)
 179,SOS,Rihanna,2006,https://www.youtube.com/watch?v=pHQvdENN8GM,372daaf37e930ced53417fd6fc5bf5a5ed69f63052c02a69c1672620d7007058,SOS
 178,Chillin',Modjo,2001,https://www.youtube.com/watch?v=hYeqlUgZuwQ,d6babe46d5d3cbdaead0fe03f4870eb153f5d3fa56d3c9236d32a1ab6514c894,Chillin'
 177,Trompeta,Willy William,2022,https://www.youtube.com/watch?v=9unO4oSFqbo,da11fa55cb5a91644269c41e688006b827ac090d53661ae22c815552f19cbc80,Trompeta
@@ -144,7 +144,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 166,"Get Up, Stand Up",The Wailers,1973,https://www.youtube.com/watch?v=KP0V15PgFaQ,0ff8bab278bba4b29be9f613a292e3f7c91b3361f84291f9428fbc2f21c9e5c4,"Get Up, Stand Up"
 165,Thunderstruck,AC/DC,1990,https://www.youtube.com/watch?v=lhg9bYNLvOg,44bd79a799c69960a6660b636757aa23943ce9d3e96d0c23af134b508fc1f591,Thunderstruck
 164,Les démons de minuit,Images,1986,https://www.youtube.com/watch?v=OP1Q1flNbVA,34d7f1dd32fa16f5543ec1282ec13e6a148a9baf3a3d332ccf1ba3fd8ee195ac,Les démons de minuit
-163,Gimme Hope Jo'Anna,Eddy Grant,2011,https://www.youtube.com/watch?v=xu1MLfCD5Mo,019b6539a7a930fc39c51451c250ed46dd18a09bcff09ddd96a88b017d8b70c0,Gimme Hope Jo'anna
+163,Gimme Hope Jo'Anna,Eddy Grant,2011,https://www.youtube.com/watch?v=R-ZplG81oZg,ca8cf7452d9699c38e958594a5b154dd1fa5ae1fc0ecbaea1ce14797e887cfb3,Eddy Grant - Gimme Hope Jo Anna  1988
 162,"Bouba, le petit ourson",Chantal Goya,2008,https://www.youtube.com/watch?v=hrUuL3I1m90,21fc4a757689a1826b30f911de6971c80437b366869e77a597ac1ca95ce5d368,"Bouba, le petit ourson"
 161,Hold the Line,TOTO,1978,https://www.youtube.com/watch?v=ZP69PLBqFUo,364bdc5db790d25a8f676bdc219510396f89ba3bbc2d45035c3c5fcdc4b75a53,Hold the Line
 160,Car Wash - Long Version,Rose Royce,1976,https://www.youtube.com/watch?v=fb6ucBdI8w4,5563ffc3282c6ff4b42ec48c8b677096e37624466e846ad51a690ab6eaf71545,Car Wash (Long Version)
@@ -154,7 +154,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 156,I'm Good (Blue),David Guetta - Bebe Rexha,2022,https://www.youtube.com/watch?v=pIb7QoXdP_k,ce5e0a5754775cf26f8a960d5f7e99bf7a1cdd310fa234aacc5c86f961fd4c46,I'm Good (Blue)
 155,Video Killed The Radio Star,The Buggles,1980,https://www.youtube.com/watch?v=LrjdpNDfZLo,38b06695f33e8da7406db8e8e3e3691f4a59b33c4fd854f044d751d3e67845d6,Video Killed The Radio Star
 154,Centerfold,The J. Geils Band,1981,https://www.youtube.com/watch?v=zjcmeLEik0Q,6d08b21e0cd09f92b21177246e7d3acc46eb7a6ebd19b57b8b11ddda3afc76f7,Centerfold
-153,California Dreamin' - Tek-House Extended,Royal Gigolos,2017,https://www.youtube.com/watch?v=Zzm52eNPFzE,f57ac315fc2ccedef3b9aed47f508b45e5e3a9cc2c7d1e81cd597b3dd5e4422d,California Dreamin' (Tek-House Extended)
+153,California Dreamin' - Tek-House Extended,Royal Gigolos,2017,https://www.youtube.com/watch?v=iLi4r7MlR3E,0700deeb6aac1dff1a57f97a50a5ba246ac94f9d329a16db9a37df027551252b,Royal Gigolos - California Dreamin&#39; (Tek-House Extended) [Audio]
 152,Oh o o o Oh Ooh (a.k.a. 7 Nation Army),D-Me,2006,https://www.youtube.com/watch?v=iR1WQUXGze4,b2c721783149ea34fd526fb7202fd3e246c6de56ff8cb592a8ea8d6d4959d57d,Oh o o o Oh Ooh
 151,Ride It,Regard,2019,https://www.youtube.com/watch?v=sf2s8US-Pfw,f440e5fb6d3e44ef0df62979b097e85db5c6dbc337762973b03338ae48b4a31c,Ride It
 150,This Girl (Kungs Vs. Cookin' On 3 Burners),Kungs - Cookin' On 3 Burners,2016,https://www.youtube.com/watch?v=kNtk-CnpL-Y,87627a623a84b6171d9289ffc619635816843a5b34a07533f018edf65568ce54,This Girl (Kungs Vs. Cookin' On 3 Burners)

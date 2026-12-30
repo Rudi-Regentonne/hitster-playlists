@@ -91,7 +91,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 90,Moi mes souliers,Felix Leclerc,1989,https://www.youtube.com/watch?v=aF80WSPx2ZI,f0b00675681e35aa4111209c16a5b99d11207b1839c69342f11eccfaa6735a3f,"Félix Leclerc  ( Moi, Mes Souliers video )"
 91,Coeur de Rocker,Julien Clerc,1998,https://www.youtube.com/watch?v=NB9jMk1pf_I,ab9bf0c28e35e4995d7890dde3db634e4c721af8d3e827fb05e490ec79123045,Coeur de Rocker
 92,Sèche tes pleurs,Daniel Bélanger,1992,https://www.youtube.com/watch?v=A5KXY5Ssy5E,9bf4ad5a3c89793240aed237a5d6adf62d40ffcd72997ce0406e47b46009dc17,Sèche tes pleurs
-93,Chats sauvages,Marjo,1985,https://www.youtube.com/watch?v=_u4orVmAuFo,6755273d79b5231d0cda854270ad6ecb25de4c4646a12e51dcd61cec02d076a5,Chats sauvages
+93,Chats sauvages,Marjo,1985,https://www.youtube.com/watch?v=UmnFMe_WUZY,2c1e5b3d17cdc3443f561a49805f5695ba1688045a4fc8b9933947d8f37e5f90,Marjo - Les chats sauvages
 94,Le frigidaire,Tex Lecor,1967,https://www.youtube.com/watch?v=QU0jcGWo0Bk,e9d02e29d84c2d280184b120077179e6da68590f8fcc619383072e91ac3a13d0,Le frigidaire
 95,J'ai vu,Niagara,1990,https://www.youtube.com/watch?v=VbMROfiXbaQ,321d62ae343824934a0c695136a3ca1fb14b78e36eedbf320608941a0ac87597,J'ai vu
 96,Hola décadence,Les Respectables,1999,https://www.youtube.com/watch?v=l3YCuvgH9cM,bab238fc7398d0e69294336d8149abb836c6febfc23bad5926ea7c8e5268d56a,Hola décadence
@@ -113,7 +113,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 112,Vol à l'étalage,Les Trois Accords,2022,https://www.youtube.com/watch?v=EK-ne8F-HFY,febb424ebef77a2a42e5d7c58441aa8571812393eff99f5cba08040e37be0aa9,Vol à l'étalage
 113,Il est où le bonheur,Christophe Maé,2016,https://www.youtube.com/watch?v=aRL9sACxC6s,9c9743927c028ca9332645907ba485ff3cdf8f0a47e4f46df0dd3c915aac3183,Il est où le bonheur
 114,"Non, je ne regrette rien",Édith Piaf,1987,https://www.youtube.com/watch?v=t6wjCcWC2aE,97e50477694f6c187f7d732fb1c14302a38dd930d7a8a326ec8c6036f7b67b98,"Non, je ne regrette rien"
-115,Beach bodé,Bermuda,2020,https://www.youtube.com/watch?v=BSUwATQWUZg,01f31b05c3d278133ab30be22aa6abaab81075441604ecb91152cc2176c598ba,Beach bodé
+115,Beach bodé,Bermuda,2020,https://www.youtube.com/watch?v=VGld83zVQEM,328aa2db57cdb0d3167585eaf1d5aa090dbb926d85a24395a785ecd41febac46,Beach bodé - Bermuda - Vidéoclip Officiel
 116,Dominique,Soeur Sourire,2017,https://www.youtube.com/watch?v=J8l2pSE6Xd0,4d1c85c3986259f29355a3da998cb8629e76a12c15a29600bc89bb632b0221af,Dominique
 117,Tomber à l'eau,Annie Villeneuve,2009,https://www.youtube.com/watch?v=qXAoRiRS_mk,bb8fe0bd24fcb823c7399d7d97266a19ae977b2b3bab82ee31d251ac200e41f4,Tomber à l'eau
 118,On va s'aimer encore,Vincent Vallières,2009,https://www.youtube.com/watch?v=_ai1plnRMKI,134b60228510f801896cfc7c82a115ba407dbe899b751e7527ce650b4cdeca1d,On va s'aimer encore
@@ -129,12 +129,12 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 128,Un amour qui ne veut pas mourir,Renée Martel,2006,https://www.youtube.com/watch?v=FqxBlSy4rvc,6c445def2e10d6e2e5c961a694cec5abd94c0c6a1869f305c2012d4606fe5a2e,Un amour qui ne veut pas mourir
 129,Remède miracle,Mes Aïeux,2000,https://www.youtube.com/watch?v=fP1t-HR99Jk,b2e81b6071dda5904622bb5bc7e9e6148135f80f51dc6692c362fcb4bb6e04ff,Remède miracle
 130,T'es dans la lune,Les BB,1988,https://www.youtube.com/watch?v=G36cHcPrQG8,1fab3aa89302ba86f9db28fd7f89dad933536d48c8a6b84fbab509b134585766,T'es dans la lune
-131,L'amour a pris son temps,Nathalie Simard,2019,https://www.youtube.com/watch?v=jIMiHU-mFoc,15271dbf481516fd8263fd5e5b732d99fbff51735ad1b2ebe9b7a59e281271e8,L'amour a pris son temps
+131,L'amour a pris son temps,Nathalie Simard,2019,https://www.youtube.com/watch?v=Nu9COTASKRI,896ebc401fc128058fcd052a1089b7d7ba6443abea9c2bd326cc0fa7a04282e4,La guerre des tuques Nathalie Simard L&#39;amour a pris son temps
 132,Dale Hawerchuk,Les Dales Hawerchuk,2005,https://www.youtube.com/watch?v=_mKYHVn9Ua8,bb408c79d90783b699220af21f4ab6463e0c9e4cb75a92e4df0b3a5014c8921d,Dale Hawerchuk
 133,Femme Like U,K.Maro,2004,https://www.youtube.com/watch?v=2VHjhYGWBP4,1bbf9ba58dd6f78a7118090199645ae580bbfd7fe1dba90beafbfd0f09a76298,Femme Like U
-134,Provocante,Marjo,1990,https://www.youtube.com/watch?v=_g7pWYRGIIU,f074124d07f32648d5d88c2c7353a9c94359775bdcb2d40358be54dbce1a9cf3,Provocante
+134,Provocante,Marjo,1990,https://www.youtube.com/watch?v=9uBW2Qu20PA,5d51cc8046663da59183c04cce5843ee955c12e8e55124b1e8ce46909d6bf816,Marjo - Provocante
 135,La Rue Principale,Les Colocs,1993,https://www.youtube.com/watch?v=0hnc2618F80,4b284e2963b3c83442c80177dbc3f813be4d69251b05f9a7cc422967671c997f,La Rue Principale
-136,Mon voisin,Les frères à ch'val,2018,https://www.youtube.com/watch?v=-XhMbo_GmhY,7637a88b4cb589438cf3031357395fbc5e9020b2c83a91061aec9841162be12a,Mon voisin
+136,Mon voisin,Les frères à ch'val,2018,https://www.youtube.com/watch?v=HtNhkMs63bI,a705768acdcbe1199226a2514c7174e73e66eabff9335d6c0051f37338bb22fe,Les Frères a Ch&#39;val - Mon voisin.wmv
 137,C'est bon pour le moral,La Compagnie Créole,1983,https://www.youtube.com/watch?v=tIIHtDvFXrU,03472b20f25e70cf40a45e7a1fd80fcfe3de976d6886caee7e11cb7e03bb7676,C'est bon pour le moral
 138,On ira,William Cloutier,2022,https://www.youtube.com/watch?v=C64yaQ-rdiE,4746fc821d04f7aaee460b4f2ec0972283257127484ef568ea2bb072e8fff02c,On ira
 139,Isabelle,Jean Leloup,1990,https://www.youtube.com/watch?v=UX1GiYaPvxw,8df19bac2d2fd360fe6634510d00e4147b4ae86a1f56b4b00be526b0f824db77,Isabelle
@@ -166,7 +166,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 165,Tourne la page,René Simard - Nathalie Simard,1996,https://www.youtube.com/watch?v=KobZ1gIxunU,fffe10665766399c8e91db2eecf34b94eca8a06567362d491fdacbf7a527a0f3,Tourne la page
 166,Comme d'habitude,Claude François,1993,https://www.youtube.com/watch?v=FRW67d-IZZE,7c39abe31516070be4322eca7b79d5547c78b7a9798f0fd0e50d242638b95793,Comme d'habitude
 167,Cache-cache,Maxime Landry,2019,https://www.youtube.com/watch?v=-rYXn0WIg4M,7960dfabfd6417e1b7edf47b517ee37fee18c1fd3a2eebdb842074cfc0d31f23,Cache-cache
-168,Le train,Vilain Pingouin,1986,https://www.youtube.com/watch?v=wTrY-bazWpM,317dcdf43c83fb8d1b0456bbaad2b1045b23373123a6aa02c1127fa89d25e1a0,Le train
+168,Le train,Vilain Pingouin,1986,https://www.youtube.com/watch?v=_n0nfHQVmxo,ed88617ec9a5e0250ddcd8fcc85b1a5da87a6ba111f224a12df3fc222323bbd0,Vilain Pingouin - Le train (vidéoclip officiel)
 169,I Lost My Baby,Jean Leloup,1996,https://www.youtube.com/watch?v=D_GJnIeyukI,87a8a1e0b75fe832172a4936563773309a949d8b96986836ed02078dd5fe4d71,I Lost My Baby
 170,Aujourd'hui ma vie c'est d'la marde,Lisa LeBlanc,2012,https://www.youtube.com/watch?v=Wfno5yKaN_4,e0412130dadb86d14b722c474b4c07bb2a959d61de24f4fab3aad3633df4a219,"Aujourd’hui, ma vie c’est d’la marde"
 171,Pleine lune,Marie-Luce Beland,2007,https://www.youtube.com/watch?v=RX15F99IvPg,181d08174299e2acccc72616541056f331ee66ccf7418f9d18ddcab71c2adc40,Pleine lune
@@ -234,7 +234,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 233,Au bout de mes rêves,Jean-Jacques Goldman,1982,https://www.youtube.com/watch?v=eOWdxqoIvoU,a0a9fbeb8eca31cc5a1f3676a295a5a1f7e461f3afd98fde002ef75e3625ce96,Au bout de mes rêves
 234,Parce qu'on vient de loin,Corneille,2003,https://www.youtube.com/watch?v=Yg4yWdeW8C4,a420af1998b7e9f0673578d0e5718c159ff7aba25a830fad0984f22abb8ae039,Parce qu'on vient de loin
 235,Il était une fois des gens heureux,Nicole Martin,2015,https://www.youtube.com/watch?v=VVF36KW9Rng,6d33a3c9b7b973da14eaf9b68430a3149bea562c21b4f43986c973096f2cd396,Il était une fois des gens heureux
-236,Rock with Me (Commence aujourd'hui),Lulu Hughes,2002,https://www.youtube.com/watch?v=5e_rFebxfG0,73e4bc9cc3a4255d0a9908316a5fa118c615808fd0e43198927e84d3716f9071,Rock with Me (Commence aujourd'hui)
+236,Rock with Me (Commence aujourd'hui),Lulu Hughes,2002,https://www.youtube.com/watch?v=YKs0zbtzz6E,09660053d56d7a16345ade4d087a9a635a1550dd7671f0d6ccb9e7be1c452dbf,Lulu Hughes - Rock With Me (Commence Aujourd&#39;hui) - Audio
 237,Oxygène,Diane Dufresne,2009,https://www.youtube.com/watch?v=slPSz-PgQbg,83cd77df082d83fef2b5a1cd0fb35e89cfbf49646ceae8d5ccf2dedbcfe719d3,Oxygène
 238,Je suis malade,Serge Lama,1973,https://www.youtube.com/watch?v=Y6kzrntWJ9I,59350c260750aa15fbbf26ea8a8da41d6b63a8391b25df2eda2094edaf1422f4,Je suis malade
 239,Calvaire,La Chicane,1998,https://www.youtube.com/watch?v=luD2bV8vArU,d166b132a5fc7301fe9ca883ceffd38cc122490ccf4b67779cee6a23a2335383,Calvaire
@@ -247,7 +247,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 246,Confessions Nocturnes,Diam's - Vitaa,2006,https://www.youtube.com/watch?v=p8vzj51H-9g,799577922f7b89d3cbf95e6746e0725c87b1e8af69a680f29ef4e4b94a2d9b95,Confessions Nocturnes
 247,Bouge ton thang,Clay and Friends,2021,https://www.youtube.com/watch?v=AdQk4_hL70Q,ceb2dc1e97292c9dd0988b4db66a933df4b8a0c302dbe499192429f89cb72e3e,Bouge ton thang
 248,C'est le temps des vacances,Pierre Lalonde,1997,https://www.youtube.com/watch?v=S7aooSDl1_Q,7b78a1a9c5d2abd6dd7d539286fc8c853e0a7b7c588bcbd24492e8fc466b94e3,C'est le temps des vacances
-249,Ces soirées-là,Tubes variété française,2018,https://www.youtube.com/watch?v=bFGmmsutmIU,4b44d7c21559ce53b6910fb0e51dd2753a082a444e0f6aee271a1cfef10e5152,Ces soirées-là
+249,Ces soirées-là,Tubes variété française,2018,https://www.youtube.com/watch?v=9tpS-lzqHJo,1e3f5be2826f2d30254bf1d9fd3e08840931b5311dbeca0ed299513faa2f6f03,Yannick - Ces Soirée Là [HD]
 250,Bye Bye Mon Cowboy - Original Version,Mitsou,2006,https://www.youtube.com/watch?v=RCK4uqwiq-g,c289ca8211eb326aa62398a2999d97cc3cfe65abc7ae17ce3aa6ea3764ec922e,Bye bye mon cowboy (Original Version)
 251,J'ai demandé à la lune,Indochine,2002,https://www.youtube.com/watch?v=IwgWjOivKbA,b7f28edad491ae59ba82c938473c8ab51ab263ac11b7fea8a08f0d3823ccd044,J'ai demandé à la lune
 252,Vis ta Vinaigrette,"Marc Drouin, Les Échalotes",1983,https://www.youtube.com/watch?v=k-h4zZ1G7BU,c5d55e0f3e385fa4748a167e6673168f5cea3e7837f71915870f7f43aa9ee15d,Vis ta vinaigrette
@@ -281,7 +281,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 280,Lady Marmelade,Nanette Workman,2022,https://www.youtube.com/watch?v=C5i9SCZhaz8,770a47904af1c45a55a6bc96cff7cc47fbc1746024350a1a4b0d3d726101fa31,Lady Marmelade
 281,J'entends frapper,Michel Pagliaro,2010,https://www.youtube.com/watch?v=fKyS-b51GSI,b37ed6484a8a8a6ef33b0bf86ce072fa263d6d63980a73ea3d68b6aeaef5c79a,J'entends frapper
 282,80's,FouKi,2023,https://www.youtube.com/watch?v=A2QcmiFbPZ4,4f2f97b1b51b4e24f9772dc70415512a7090738e62b63f1eaa4e5c34b047dcee,80's
-283,Des p'tits bouts de toi (Version 2018),Roxane Bruneau,2018,https://www.youtube.com/watch?v=b7fH1fWMf40,7bed80d508681e6b0aacda96648c7da73e22d5ef827fe05187f9f9a42351ec84,Des p'tits bouts de toi (Version 2018)
+283,Des p'tits bouts de toi (Version 2018),Roxane Bruneau,2018,https://www.youtube.com/watch?v=jM1e7l5O2-U,105f52ba72bc9d1cabc4a2262a3704504e733fb020beacf870964d8ed7146442,Roxane Bruneau - Des p&#39;tits bout de toi (vidéoclip officiel) HD
 284,Salut les amoureux,Joe Dassin,2008,https://www.youtube.com/watch?v=fBtvtBYa0tA,be8c6e030fab8dc4243c6a7f3319c0566500af2e76b63ab2c05e4ae515618d07,Joe Dassin - Salut les amoureux (City of New Orleans) (Audio)
 285,On leur a fait croire,Alex Nevsky,2013,https://www.youtube.com/watch?v=bSNKcMdG_7E,5942c6603bbd4acb50f25f7ac3f0819085e800795342e91691cdbc7ed7a4e1b1,On leur a fait croire
 286,Le monde est stone - Remasterisé en 2009,Fabienne Thibeault - Starmania,1978,https://www.youtube.com/watch?v=pDMmh2Lcx_A,8e19e636154210a3072982364fe2b8223caefe397eae78ed980435b51ca56ab9,Le monde est stone (Remasterisé en 2009)
@@ -298,7 +298,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 297,Pour un flirt,Michel Delpech,2001,https://www.youtube.com/watch?v=0giSQePSJek,0bda6c2c588b1c6360b62761db9488b0957fdd15763e51775a6b568fd7e7e19c,Pour un flirt
 298,Ca Plane Pour Moi,Plastic Bertrand,1998,https://www.youtube.com/watch?v=-IBHxzg5tmA,2fcf73e846a43fa03236b5f4cd56128b04f9785646a999c60d3a883bba29d65a,Ca plane pour moi
 299,Feel Happy,Veronic DiCaire,2002,https://www.youtube.com/watch?v=WxQzf0DajM8,ec9e5c49ed4e4f7b5445daeedfc4bef052a88aad9b34450a8f04e7923142ca5d,Feel Happy
-300,Illégal,Corbeau,1982,https://www.youtube.com/watch?v=MXG_nVnk-yw,b2f588ecc3947e51ca0321dc6ab7a25d1657551fc060088591309a71832f616d,Illégal
+300,Illégal,Corbeau,1982,https://www.youtube.com/watch?v=WiNqPpv8hOg,9e3fe5f0cf0d73233371e01914fe7933ca886a75e470fccf98b662b0432a4dc3,Corbeau - Illégal (Clip Officiel)
 301,Alleys - Version française,Domeno - Kaïn,2019,https://www.youtube.com/watch?v=KbasZJWj_cQ,daa24b65fa34ce81696b7be4ff9b1fc035edf073a95ba01432185d18d5f3fa9c,Alleys (Version française)
 302,L'incendie à Rio,Sacha Distel,2014,https://www.youtube.com/watch?v=nxFudp8zWMk,8792fdb47c2385d1a19ad7ae68c4243472a2e55f694f7dd640500fe5cd56879e,L'incendie à Rio
 303,Louise,Michel Louvain,2021,https://www.youtube.com/watch?v=HuYizjplsaY,d9656aede9c8784677eab1057a09ad81b1c61994244f79e6129bcd002239c368,Louise
@@ -306,8 +306,8 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 305,Comme J'ai Toujours Envie D'aimer,Marc Hamilton,2021,https://www.youtube.com/watch?v=lk6Qar_XLoY,f9e220f11f39149f92e5b1d9adb47c72ef74f9c854918d22509c3c2c3d5c5e9c,Comme J'ai Toujours Envie D'aimer
 306,Agadou dou dou,Patrick Zabé,1999,https://www.youtube.com/watch?v=yTK0ZyZJ0vA,5c738542a44c3d4c3862ad7129a4360e97887e9a626e48ba446648db5d5f6931,Agadou dou dou
 307,Siffler sur la colline,Joe Dassin,1969,https://www.youtube.com/watch?v=GhcRIVn66B8,c41c6f2a1cc5076d67f5cb46fd972967d484170626fb00ea73698483559b244a,Siffler sur la colline
-308,Tout le monde en même temps,Louis-Jean Cormier,2012,https://www.youtube.com/watch?v=vQHrpwabXFM,a1ef13fbe5c7099f5c152839c4007c1b39dcacac0ae4b73f929d5a75075a73c9,Tout le monde en même temps
+308,Tout le monde en même temps,Louis-Jean Cormier,2012,https://www.youtube.com/watch?v=vTu2tPyWp2w,eeda45275641e73bc2d4f88efe6ce3eedfc1f9d124287671088a4bcab13d7974,Louis-Jean Cormier - Tout le monde en même temps (Vidéoclip officiel)
 309,La complainte du phoque en Alaska - 2008 Digital Remaster,Beau Dommage,2016,https://www.youtube.com/watch?v=JWKpzJrli9c,cfc92783096cba9cbc74ce06ff918363036172e78ec68248cd4ba49f36271ba6,La Complainte Du Phoque En Alaska (Remastered)
-310,On perd la tête,LGS - Jacobus,2018,https://www.youtube.com/watch?v=eNat_863KMw,f9e76dd48c6a696a706bc137db24d20e48d4b4b286e1f5c4e75232dfe25b1213,On perd la tête (feat. Jacobus)
+310,On perd la tête,LGS - Jacobus,2018,https://www.youtube.com/watch?v=SPHk-xOYjvA,54baa920aae1f1e42f558ba0db7ac0a0485a8730388a490b4dab8dfd4d7c3385,On perd la tête - LGS (Lyric video officiel)
 311,Baila,Ima,2002,https://www.youtube.com/watch?v=V23Kz-VyyXA,e9667559694a9fa244b8ecb95a6a3fa0e3d3e3a05f9292aa0b387c3966c62651,Baila
 312,Fous n'importe où,Daniel Bélanger,2001,https://www.youtube.com/watch?v=4IHnFvyr0P4,12f8f4618531fdcff2fb83e6f34284df5decc9f06b1dcce675d5f0fa5e2e7c40,Fous n'importe où

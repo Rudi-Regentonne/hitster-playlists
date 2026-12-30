@@ -1,12 +1,12 @@
 Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 1,I Wanna Be Somebody,W.A.S.P.,1984,https://www.youtube.com/watch?v=pAcxNO1YV60,703fe2a285cefa20cce1fc2110a385842d76f41163f96a6877eb3729acd1a705,I Wanna Be Somebody
 2,"Snap Your Fingers, Snap Your Neck",Prong,1994,https://www.youtube.com/watch?v=23rnAs9BHkk,99e4c4f370eb0c403397c05f06b05a3a366d43c3dc472e811afa9b74e799a8ad,"Snap Your Fingers, Snap Your Neck"
-3,Valhalla,Blind Guardian,2012,https://www.youtube.com/watch?v=cJfSWeb95C8,04244143713573dc5abd8b1fdd142c76a2be9444a2b534455774403984f27e0e,Valhalla
+3,Valhalla,Blind Guardian,2012,https://www.youtube.com/watch?v=VAHMFg14xac,8e308cf42f85e64483196fcf33a4484912def793f84500b09f0fa1837af72193,Valhalla (Remastered 2017)
 4,Feel like Makin' Love - 2015 Remaster,Bad Company,1975,https://www.youtube.com/watch?v=t8fa4j8IsjI,a28009718904c359d86943f6734b55c65a4d808916b7a78eff4a79befccd526a,Feel Like Makin' Love
 5,START A FIGHT,GHØSTKID,2020,https://www.youtube.com/watch?v=JdTZbALZjHE,ca438e59e49cb593306f25124f6f0ded261ddd5c03e428c8544c87a64ad766d0,START A FIGHT
 6,Ich finde nur Metal geil,Onkel Tom,2018,https://www.youtube.com/watch?v=D5Cubvpd-0Q,3c222b363daa0a2dca38c9536518ac2afe666e2ffa7185982ba71ae6d26fde94,Ich finde nur Metal geil
 7,The Downfall Of Us All,A Day To Remember,2009,https://www.youtube.com/watch?v=iXsZQ9qtAe0,7aeeb55049efda782d9fd0b50621e34d0867dd141bf7dc7212fd7d2b88c55708,The Downfall Of Us All
-8,Mirror Mirror,Blind Guardian,2012,https://www.youtube.com/watch?v=Z_p-FfinVTA,1eebb68cb4c4f11905ca9919d99bdf4515c4dde8b8f6fd44850752e5f9db38a8,Mirror Mirror
+8,Mirror Mirror,Blind Guardian,2012,https://www.youtube.com/watch?v=SVg8eP7KPNQ,4e58656f29895549ffd82047fbbcec96f8ce880d062cfe0e1f64c6e4e2914053,BLIND GUARDIAN - Mirror Mirror (OFFICIAL LIVE VIDEO)
 9,Emerald Sword,Rhapsody,2004,https://www.youtube.com/watch?v=AiOs7nNbPWU,bc3dbbe7e8ebda694dca88dd3ee921aa446e8129cfe42d3ea515bee77030016a,Emerald Sword
 10,Rock 'N' Roll Children,Dio,1985,https://www.youtube.com/watch?v=ePpw5_1L-AA,b0e9d738b90a77729563bb45113b08aee39d864a5bf8e0e0757fe839eec78183,Rock 'N' Roll Children
 11,Race with the Devil,Girlschool,1980,https://www.youtube.com/watch?v=OX0fH7OeWwo,ebe84e602efa8ca6e7b5b3024489961c1685640731897970c5898eae2ea922b9,Race with the Devil
@@ -169,7 +169,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 168,My Girlfriend's Girlfriend,Type O Negative,1996,https://www.youtube.com/watch?v=BREubW6lyHo,42a27961c7d9c67a511f00826ce86a2364326c819ca09dc44624c6be024b5c9f,My Girlfriend's Girlfriend
 169,Boom,P.O.D.,2001,https://www.youtube.com/watch?v=HR5WdoyYcjU,d763f26e15e0759203d5cfe468e52ef68175a2691c10141f1876ce5817bf84d4,Boom
 170,My Little RnR,Danko Jones,2017,https://www.youtube.com/watch?v=l6sRINbATyg,762663a6943b6ff0eb53ac2dc97bd88ba05bb074d32dd0017235d68749ea5120,My Little RnR
-171,Traum von Freiheit,Betontod,2015,https://www.youtube.com/watch?v=oOJUZ94urug,f72ff9218262762d3e60156897f9abd164907b4483d29e35e6c14243b970eb1b,Traum von Freiheit
+171,Traum von Freiheit,Betontod,2015,https://www.youtube.com/watch?v=sl7b1Ung-rc,fc8d2e3926ed3efea38dab6f616a678bc6663d9c4ea4691af81e046441f6d119,Betontod - Traum von Freiheit [ Offizielles Video ]
 172,Roots Bloody Roots,Sepultura,1996,https://www.youtube.com/watch?v=Urmz0fW_f4w,a5e04df0a772d50a941cced18f0a5573dc4cf3da49f2af0266d6fcf60f472452,Roots Bloody Roots
 173,Rock the Night,Europe,1986,https://www.youtube.com/watch?v=2ASMmke_J70,5093f7417bb9ae64930c984658b5ecec76faf0d224783d396edcd1fd2ef99208,Rock the Night
 174,Looking Down the Barrel of Today,Hatebreed,2016,https://www.youtube.com/watch?v=uGOBix21neQ,9e8ef33c9fd36e57396b7dc840c049d454e54b366b19eeb855adf1163d04270e,Looking Down the Barrel of Today
@@ -310,7 +310,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 309,Big City Nights (2015 - Remaster),Scorpions,1984,https://www.youtube.com/watch?v=xItSNVQShw4,ebc7e9b803fb86b6cc2e7e4618b33b275fc32dd731b5ac2def417a4b7dff7920,Big City Nights (2015 - Remaster)
 310,Future World,Helloween,2006,https://www.youtube.com/watch?v=u7ozEjfhcN0,07fbae86b6a7f7f9c4504779d61cb64761f99a593b5f5fad8e596218d8964984,Future World
 311,Hey Stoopid,Alice Cooper,1991,https://www.youtube.com/watch?v=qL0XlxFeP_o,c369a7a5be452f0bccfba9735cbb359504cd68f93fdb4ba024126a623a1072c8,Hey Stoopid
-312,The Bard's Song - In the Forest - Remastered 2007,Blind Guardian,1992,https://www.youtube.com/watch?v=TMSx95iU-yQ,62a8e7188d85fac3523b3d5234ed9d2f4cb5d5150bb5384b88b1861879eb995c,The Bard's Song - In the Forest (Remastered 2007)
+312,The Bard's Song - In the Forest - Remastered 2007,Blind Guardian,1992,https://www.youtube.com/watch?v=NVfPMe3aNC0,c97f69144dfd4ffd8f2b6f11e4958b49beaca33f03851771ee69745a27280c4a,The Bard&#39;s Song - In the Forest (Remastered 2007)
 313,Jumpdafuckup,Soulfly,2000,https://www.youtube.com/watch?v=hvEPIA23FTU,ee00e15e1cb1e024f95ca44f6ec8e6aaf3d99cac3e39786f56fedf9fa7a4b945,Jumpdafuckup
 314,Inis Mona,Eluveitie,2008,https://www.youtube.com/watch?v=mg_Gz8Xg2p4,8d47c0eef91b430f06bb2458eae6b5149c0df84c1367bd77e2697e3c35ec1689,Inis Mona
 315,Would You Still Be There,Of Mice & Men,2014,https://www.youtube.com/watch?v=SqQC_bq3l1o,52172995a8e8da73e3f9a5b4c37bf1cade63eb9d6ca2bebf1390650c972160ea,Would You Still Be There

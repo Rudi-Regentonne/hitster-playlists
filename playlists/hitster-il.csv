@@ -9,7 +9,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 301,Toy,Netta,2019,https://www.youtube.com/watch?v=PctzQsrVkPs,4b119cdee37ef21a8c206ebf2167f7a2d4e74e35cb256acb51d0c9336517b54e,Toy
 300,Don't Stop Believin',Journey,1981,https://www.youtube.com/watch?v=mM3Vmn4pdog,16d33310df23f27326dbcff57deaf7c8075fbcff4cb3a156be14edc3bb544c2e,Don't Stop Believin' (2022 Remaster)
 299,Hey Ya!,Outkast,2003,https://www.youtube.com/watch?v=jyyt0T-4dc4,074d258a4ec912c30fe9674b54caf61107a790cbaa58a4d1206ce137084e9ef3,Hey Ya!
-298,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=T358p-F4HRs,8a048d01529eaf6d622254f2e2950a99232c67f004354d745d3f21746ee6026e,We Are The Champions (Remastered 2011)
+298,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=04854XqcfCY,6cdd33de5038026e1e1cc24283de9be7b96e425d7ff63e2fdd9b4a85a0348545,Queen - We Are The Champions (Official Video Remastered)
 297,Let It Be - Remastered 2009,The Beatles,1970,https://www.youtube.com/watch?v=QDYfEBY9NM4,607ee409456c3d10afbfa296c61655a0d03f93ce99d1449fa40aef1bbcedb5a7,Let It Be (Remastered 2009)
 296,"Hey, Soul Sister",Train,2010,https://www.youtube.com/watch?v=_2qJy5r-WAY,26bfaf98b8f76233b201703357a8464c6d6159cebbbf557b52c64e03aeb5f51e,"Hey, Soul Sister"
 295,You Don't Own Me,Lesley Gore,1963,https://www.youtube.com/watch?v=cTpvirQ-hPA,8cf1f1012acd752a894c3ce704b9f45c49a58865d79ba8fc66b22904138c918e,You Don't Own Me
@@ -87,7 +87,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 223,The House of the Rising Sun,The Animals,2019,https://www.youtube.com/watch?v=VixdIglCZXk,03f8edb69d823e9e4f5d4cfb9facdfc84b4d34171545090cca6b592483d75e56,House of the Rising Sun
 222,The Lazy Song,Bruno Mars,2010,https://www.youtube.com/watch?v=6740Z634MX4,1f12dbbe6834998903250168ce7f110ebc7541053a39ba234c115d0261e833a8,The Lazy Song
 221,Careless Whisper,George Michael,1998,https://www.youtube.com/watch?v=4hzMRVY71hk,4391a08eb6724b756225e5ddd2376af6c824453dc7589239efcd1aca00514d6f,Careless Whisper
-220,Bohemian Rhapsody - Remastered 2011,Queen,1975,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+220,Bohemian Rhapsody - Remastered 2011,Queen,1975,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 219,צאי אל החלון,Eyal Golan - Ethnix,1997,https://www.youtube.com/watch?v=3yFZrpfczac,f43638b917e255c119504e8f88db8d6a851e99f5e92a336f5cd7351d39a55dc1,צאי אל החלון
 218,לא יכול להוריד ממך את העיניים,Meir Ariel,1997,https://www.youtube.com/watch?v=CnB0_XuctfM,e69e0539b7594969b2ae10c6adc9d7a2d763760aa575567536c72ff9da3a28ae,לא יכול להוריד ממך את העיניים
 217,You Can Call Me Al,Paul Simon,1986,https://www.youtube.com/watch?v=OMbfT3Wppjo,6f1f649fbb7e72eb75beabfbe2d6c22103f415eae4c21eb5024734afa9868742,You Can Call Me Al
@@ -109,7 +109,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 201,Barbie Girl,Aqua,1997,https://www.youtube.com/watch?v=77zog6Up_Yg,811a243ff4d5eb4d8fa922978ab2d3920241c6828065ff64545307831ed7f2ea,Barbie Girl
 200,Stand By Me,Ben E. King,1962,https://www.youtube.com/watch?v=IRjg8QkrkyM,eb659a81a39599415e09a7c91a922257dfdb6ddb7a80e56f923fcd4cd69c0907,Stand By Me
 199,Sweet Dreams (Are Made of This) - 2005 Remaster,Eurythmics - Annie Lennox - Dave Stewart,1983,https://www.youtube.com/watch?v=eRhg7qPLeN8,d7c76ed4d6f53e3a64cd61eece9982ef132350bee6dbe8edce0b2dd2c46825f7,Sweet Dreams (Are Made of This) (2005 Remaster)
-198,תזיזו,Eden Ben Zaken,2016,https://www.youtube.com/watch?v=U3h8ofR_TtA,57a1d242c514bb1e03248bda9f443c8fda0559aecf5ec2b0b6be167d51a1e5a4,Tazizu
+198,תזיזו,Eden Ben Zaken,2016,https://www.youtube.com/watch?v=CwUD7Jc2bzg,0373bb826fe97d5151678ef773881d865417a6419e75ea81f457a309866f7b8f,תרקדו
 197,בחום של תל אביב,Sarit Hadad,2004,https://www.youtube.com/watch?v=g10zUF4DIMg,cd3f12c66d894974f19c56fa19f7a9eca61d19eaf5517814d3757ca6d95fe284,בחום של תל אביב
 196,Riptide,Vance Joy,2014,https://www.youtube.com/watch?v=En_6WWOWh8E,65dad5281c059568dc08a1412609e546175dbe236c3d6d1559cbd7a5ff4d4ea4,Riptide
 195,פרח השכונות,Teapacks - Alma Zack,2006,https://www.youtube.com/watch?v=y62_9i_xEz8,a74a82253b6ef77d4efa8f7131e2c9c58315b07067766d71540c3a7b35fac758,פרח השכונות
@@ -267,7 +267,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 43,Don't You Want Me,The Human League,1981,https://www.youtube.com/watch?v=dcZjXy-_Fcc,20f6304b82ee09cd35df0806325950d50961e19f56be8866c9819b9e75f08afa,Don't You Want Me
 42,Don't Worry Be Happy,Bobby McFerrin,1997,https://www.youtube.com/watch?v=qTuntvl6oLQ,2b0a4511364c05e3cb44d7ec5a0e56744fe79ae2158271155b3a7351456e677f,Don't Worry Be Happy
 41,Cotton Eye Joe,Rednex,1994,https://www.youtube.com/watch?v=HAlspX_kjL4,ed5a4141d74a8bad9fe1df0def3a30beb757c7f80f627bef4080f84bad7b128d,Cotton Eye Joe
-40,אם תרצי,Hanan Ben Ari,2020,https://www.youtube.com/watch?v=loCcokBRgtA,e34a0f6d91a8a79b72f87e94f39871f266e8ede7d34d32de721843521ce6c555,אם תרצי
+40,אם תרצי,Hanan Ben Ari,2020,https://www.youtube.com/watch?v=Y-_XAt1OFNI,02ef8bee7d25cf7e1f945bbeb4bf6028365684e9da20a30e93dd5bc6e3c8b258,חנן בן ארי - אם תרצי (קליפ רשמי) Hanan Ben Ari
 39,Broken Wings,Mr. Mister,2010,https://www.youtube.com/watch?v=GDCwLqDwouw,d0cfa39cdbcea3f3b55ed9b5399f8393b2b85bbb6ec9737096dbde0742ddba70,Broken Wings
 38,Funkytown,Lipps Inc.,2018,https://www.youtube.com/watch?v=hbp53NNBzTw,a15a3f894684cae10a5770e4e1648d43d4afad4026e9bcc3edf43cf1e74afa28,Funkytown (Single Version)
 37,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,1987,https://www.youtube.com/watch?v=6xzN8Nt0Pok,9f2cfa38df26b5bc0bd1e929a27d3f95c7ef0968063c73870efb85dca9552218,I Wanna Dance with Somebody (Who Loves Me)

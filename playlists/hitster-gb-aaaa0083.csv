@@ -71,7 +71,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 239,Hard To Handle,The Black Crowes,1990,https://www.youtube.com/watch?v=t0VAgHzlmys,69237b5356b3ca364c6cdadb1869c3c51550eb8e1ccd56ec288f2413ddef29e8,Hard To Handle
 238,Paranoid (2012 Remaster),Black Sabbath,1970,https://www.youtube.com/watch?v=WfmXJuurKH8,fd7d6cc8652ee4896527536c0867ec71462c9e71cfd9cb4d2d8d0f68270be16d,Paranoid (2012 Remaster)
 237,Peace of Mind,Boston,1976,https://www.youtube.com/watch?v=tJ42CLtr7Jg,7d3b478a6bbdd30580f10e909affedeb25d6281cc20b227c9fb0b6cb5101b134,Peace of Mind
-236,Hard Rock Hallelujah,Lordi,2006,https://www.youtube.com/watch?v=gmhpUne5B5I,6a2cda328eca2dcfea784694bf52d10cfdf25009a1d04c61ca257f47d4edf11e,Hard Rock Hallelujah
+236,Hard Rock Hallelujah,Lordi,2006,https://www.youtube.com/watch?v=-6Xl9tBWt54,332afae22af1d395f7f810e9fccc2a9c78e41f735c5171ddce74776d46597190,Lordi - Hard Rock Hallelujah
 235,Stranglehold,Ted Nugent,1975,https://www.youtube.com/watch?v=-D4zME7jLUM,97e3026aea80b7e56f611ca3fc07bd7475b6a5fbb52f073323cbb6919179b860,Stranglehold
 234,Inside,Ray Wilson,2011,https://www.youtube.com/watch?v=ZfXlqnv-ZuM,145fa7b029e60159f15e47efc5f4cf8d4e7881e74597f21c1843a6a12eb2fac8,Inside
 233,Carry on Wayward Son,Kansas,1976,https://www.youtube.com/watch?v=tz6u9suVNlY,c39e26f46acba1eed6bd87847291cce927831098911d4c0c1c892f637b6cb548,Carry on Wayward Son
@@ -79,7 +79,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 231,Why Can't This Be Love,Van Halen,1986,https://www.youtube.com/watch?v=ybbfEzKfpts,f1fccb4938cb5c97a05844d01e05da2d8cffe0b14e90b0c8c4b0a384b27c66d2,Why Can't This Be Love
 230,Runaround Sue - Remastered 1991,Dion,2001,https://www.youtube.com/watch?v=VXz1Mcsl5Pw,666fe23ca5cfaa19a27c3148be20217c87845c69bab45f7cfc034e2bc39c0aba,Runaround Sue (Remastered 1991)
 229,Uprising,Muse,2009,https://www.youtube.com/watch?v=Y4R6k8_iIkE,4c458af8220c29d8aab200dbe77671880067180d42890dd9d10a4e50ff8524d4,Uprising
-228,She's Not There,The Zombies,1965,https://www.youtube.com/watch?v=KJWZGBa2Lzk,a4dd00b56337355a65f98829b548787a4d20fa1512660051f72c2f715872a570,She's Not There
+228,She's Not There,The Zombies,1965,https://www.youtube.com/watch?v=_2hXBf1DakE,801078993df3c641577803677a461e7030df2d86c64db71796478fd3810d070a,The Zombies - She&#39;s Not There
 227,She Loves You - Remastered 2009,The Beatles,1988,https://www.youtube.com/watch?v=nGbWU8S3vzs,bb53001d23aeb5b214a15b3f0f5abea0924a2187399a53699294ed7321278702,She Loves You (Remastered 2009)
 226,Ace of Spades,Motörhead,1980,https://www.youtube.com/watch?v=wQchKv6OSQA,bb1c580d7f4682bcaa619710d705afd5daed64724e7ef135aa19de8451170160,Ace of Spades
 225,Supersonic - Remastered,Oasis,1994,https://www.youtube.com/watch?v=2n5OwsJtrfg,2c42d0e18229687559947d22c7d4f0052451238338e54f873b3877b4b6906c28,Supersonic
@@ -169,14 +169,14 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 141,Plush,Stone Temple Pilots,1992,https://www.youtube.com/watch?v=i6BswigM8Ho,f5c52714378304c334a46e8aa6bc8282d55d9e8491377b598b68abccf03905cc,Plush
 140,The Model - 2009 Remaster,Kraftwerk,1978,https://www.youtube.com/watch?v=-s4zRw16tMA,49ccda0274b626e38c59ec734b903e0c18dc6a3ca295cfc6e1645c80df9c6576,The Model (2009 Remaster)
 139,Rock the Casbah - Remastered,The Clash,1982,https://www.youtube.com/watch?v=LJTk64tzduQ,acc59a4ef721b879d6c452adedd4f1977fdcb03e0ea710944d9bb4e6f0a7cba4,The Clash - Rock the Casbah (Remastered)
-138,Rock and Roll Party Cowboy,The Darkness,2025,https://www.youtube.com/watch?v=7H_3MRZAI7M,9dee95215c6e45425f9f5ce40fa0a1993f4c023d5a2d018f9964fa35544f70b6,Rock and Roll Party Cowboy
+138,Rock and Roll Party Cowboy,The Darkness,2025,https://www.youtube.com/watch?v=ACzJLhUarac,0f031989e821c263750cebf88610bfda1d74fb2597ca57dac2f59281e6f0df55,The Darkness - Rock and Roll Party Cowboy (Official Visualiser)
 137,Cold as Ice,Foreigner,1977,https://www.youtube.com/watch?v=9tp7hDh3cPw,2d4da3f65431b5ae439e6b0f67c7b39e985df908aa995239a43d1d20cb37623f,Cold as Ice
 136,Listen To Your Heart,Roxette,1988,https://www.youtube.com/watch?v=XY6HBpLCkwg,b71ac2423c1d8cff587fa2476c7c9626a9d5e790d073efe50d8a4e06b1efc3db,I hired a Homeless MAN to Work in the PARK he SLEPT IN
 135,All I Need Is A Miracle,Mike + The Mechanics,1985,https://www.youtube.com/watch?v=kY9p3N5h2X4,8856adf21363a08e119ac717fa1a54c1b90f79d86888d4baa875ab260ac29913,All I Need is a Miracle
 134,Bad To The Bone,George Thorogood & The Destroyers,2019,https://www.youtube.com/watch?v=Ka9ftu7gdCQ,301894afd62af7b454979a409795031cc85316cb1b84ef834ba438b34c6e74f8,Bad To The Bone
 133,...Baby One More Time,Britney Spears,1999,https://www.youtube.com/watch?v=91Niv2q4gvc,074136d41a8f97a56bf3d162f7072b24ddf3cb62d3e2f31f7510bafe969ba0ff,... Baby One More Time
 132,Iris,The Goo Goo Dolls,1998,https://www.youtube.com/watch?v=Dy_eP-mqWow,6525cb788996f2c90f4d7a088113ee02b1e919159aa51543e1f49e18cb8fabb2,Iris
-131,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=T358p-F4HRs,8a048d01529eaf6d622254f2e2950a99232c67f004354d745d3f21746ee6026e,We Are The Champions (Remastered 2011)
+131,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=04854XqcfCY,6cdd33de5038026e1e1cc24283de9be7b96e425d7ff63e2fdd9b4a85a0348545,Queen - We Are The Champions (Official Video Remastered)
 130,I Love Rock 'N Roll,Joan Jett & the Blackhearts,1981,https://www.youtube.com/watch?v=8-hM3bTmV48,3dffed57084c3f7c67cda5f8a69fe07ec8779c2fb10b7b92b1d0fb4947f6978c,I Love Rock 'N Roll
 129,I'd Do Anything For Love (But I Won't Do That) - Single Edit,Meat Loaf,1993,https://www.youtube.com/watch?v=kOeu1QhrCZg,3ee3428ec1b5850865f389e2eb1eb4dffc53b324cee135c0c73cd50215842e9e,I'd Do Anything For Love (But I Won't Do That) (Single Edit)
 128,Voodoo Child (Slight Return),Jimi Hendrix,1968,https://www.youtube.com/watch?v=L7UMubmfbH0,2d613d5d94e353e3c472e1e57f406b43789f841193cee1d7dac30add88658808,Voodoo Child (Slight Return)
@@ -264,7 +264,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 46,With Arms Wide Open,Creed,1999,https://www.youtube.com/watch?v=xkRtnqNtwUw,d18b190bf102bf360bec9c8de32d3be96f678e170a57c5fb0c1f1c00a45a7bb1,With Arms Wide Open
 45,Gloria (feat. Van Morrison) - Stereo Version,Them - Van Morrison,2015,https://www.youtube.com/watch?v=1cpX4OXgFus,bd17951cda48f56000e39b78dd88bb7f975764fad512e65ef5218d2aa0241390,Gloria (Stereo Version)
 44,One,U2,1991,https://www.youtube.com/watch?v=G2mBRUJDGgM,65fdbf11730b53b9970040e53f131ec7d67d5354d8e0cc4373024c4cbadafd32,One
-43,Go Your Own Way - 2004 Remaster,Fleetwood Mac,1977,https://www.youtube.com/watch?v=W-AMl3VTP9I,c21a11e0ebad94f2b75775f86ba53afda6a7a5835f017363590d4becd69ad574,Go Your Own Way (2004 Remaster)
+43,Go Your Own Way - 2004 Remaster,Fleetwood Mac,1977,https://www.youtube.com/watch?v=Fz8oX5JCuLA,e10d1017b1d6e3a27d0a1582fb1b56e2568b2113c6c6ea75acfa1bd987bf8c1d,Go Your Own Way (2018 Remaster)
 42,Spellbound,Siouxsie and the Banshees,1981,https://www.youtube.com/watch?v=n_bXdEA6nSM,2de59df9e5d2a95dbc4df9cbf9e9c6f603db0a57c0ae1815afc4309c77d0c4fd,Spellbound
 41,"Burning Heart - From ""Rocky IV"" Soundtrack",Survivor,1985,https://www.youtube.com/watch?v=Nm7AA78Vq8o,65a95a81999658e8aa754cc9d5fa11506b9cb1dbf81836cd7f7f3658e064fce7,"Burning Heart (From ""Rocky IV"" Soundtrack)"
 40,Chaise Longue,Wet Leg,2022,https://www.youtube.com/watch?v=MQldSE5gGkw,6c644a9fc7e79a80807850755121e375c785f0d262512bd05021ce205a4c2a65,Chaise Longue

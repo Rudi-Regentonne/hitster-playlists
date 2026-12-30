@@ -27,11 +27,11 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 395,Midnight Sun,Zara Larsson,2025,https://www.youtube.com/watch?v=sGgMHiRiklo,8ea358f60b5c02cdd7fb225ee7421cbfed79c03caf688d4c45fb22a86b3d10e2,Midnight Sun
 394,Little Bit,Lykke Li,2007,https://www.youtube.com/watch?v=aaMD2N-Jy8Y,2290cb671ac4e0e3929dd5debfaee49776cea9e2cc6b1f99764b1d6cdcf2ccc8,Little Bit
 393,You Know You Like It,DJ Snake - AlunaGeorge,2014,https://www.youtube.com/watch?v=AxQ6pUmh61Q,80a6ddb9bfa853234890d7b4034ccca39d974aa56df352cfae1d135a7fc4caa8,You Know You Like It
-392,Greyhound,Swedish House Mafia,2012,https://www.youtube.com/watch?v=IVeNyCiB6EA,010b6d9022266a47486b1aed954a5512a7ee0c2c67f8607fce05894d98a7f983,Greyhound
+392,Greyhound,Swedish House Mafia,2012,https://www.youtube.com/watch?v=f3XlIQ5pmdQ,5acd81f49f91188807fe0df3ce4468a1b34e7d7254f18404dafbdcd6a0b8797c,Swedish House Mafia - Greyhound - Extended Video Remix HD
 391,Daft Punk Is Playing at My House,LCD Soundsystem,2005,https://www.youtube.com/watch?v=c7eCpUG9r5U,028ebcaf39609619e3d1db38d0e87bdcd6835ed9cfaeb1a7a1135c5187df99ed,Daft Punk Is Playing at My House
 390,Like I'm Gonna Lose You (feat. John Legend),Meghan Trainor - John Legend,2015,https://www.youtube.com/watch?v=b2gTGEeB12w,382a88960d77dfa0b04def784e5f811e8f20753dda2d2cbe31d3058340f10474,Like I'm Gonna Lose You
 389,Cruel Summer,Taylor Swift,2019,https://www.youtube.com/watch?v=aC9HkZW2hZk,b514671f88cb6cff31436c9be2de344b510eb80a94f2b73f63ba369190b4b476,Cruel Summer
-388,Teenagers,My Chemical Romance,2006,https://www.youtube.com/watch?v=GS1fFWNrIEM,7c30772d2c8e9fcb665242d4dcaa3d47a74228ef089a535691fb779502182f51,Teenagers
+388,Teenagers,My Chemical Romance,2006,https://www.youtube.com/watch?v=-JnaUZZaJNo,7dbcf3c0f3be4ea22d06784f6f7d903efad6825a5239aa806feb0d8597a55bfb,My Chemical Romance - Teenagers (Guitar Backing Track)
 387,Don’t Feel Like Crying,Sigrid,2019,https://www.youtube.com/watch?v=6NInxeqQxsc,ac10d403dc423b1ddb4147366051620ffc6c6cdb0260cde977265f5469a9acc4,Don’t Feel Like Crying
 386,This Is What You Came For,Calvin Harris - Rihanna,2024,https://www.youtube.com/watch?v=inCm3ByI17o,85838bc0fae65a064ff5acba42556164fba7a174c9bc7f52552a78829b5844dc,This Is What You Came For
 385,The Suburbs,Arcade Fire,2010,https://www.youtube.com/watch?v=BWuYbxdrJoA,e53a7b45a00dfbcc16d819f8350dcb1cce3d348fb236566a0bfbc86cbbbdbc24,The Suburbs
@@ -163,7 +163,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 259,The Only One I Know,The Charlatans,1990,https://www.youtube.com/watch?v=40pEH5IcQbA,8035eb62547eb25d71c52e35dfaeadf6a23002bd49ff14455849ab6834c6c6c5,The Only One I Know
 258,Izzo (H.O.V.A.),JAY-Z,2001,https://www.youtube.com/watch?v=N-raz0TUEvo,140afb597945f1cf34f4626cbf6abc2bdc2bd23129099a352268b24ce0526554,Izzo (H.O.V.A.)
 257,My Hero,Foo Fighters,2009,https://www.youtube.com/watch?v=V_DI4mhrY64,84f653b26b4b3c27bebefa5b7a6aaa8ab0c3159ec988cbf329967b6eb1d6ac4b,My Hero
-256,Crosses,José González,2003,https://www.youtube.com/watch?v=N6VV2QBddQ8,9d531982536546085e0f72714676956e0f00cbe6bce8e1bafd470f9ff278026e,Crosses
+256,Crosses,José González,2003,https://www.youtube.com/watch?v=MVC6BVgjVPM,bcc0a1c2df6a2f299a2ebc44a15b46f3263d0c4daf2b16e4103515b4b57f53c3,José González - Crosses (Live on KEXP)
 255,Cradle Of Love,Billy Idol,1990,https://www.youtube.com/watch?v=-wrfo2An0qo,4af77acd421e256376ba1cb5f3aee507b62fcf488dd7f0c4ca1427e5bc719293,Cradle Of Love
 254,No Surprises,Radiohead,1997,https://www.youtube.com/watch?v=LBt60dfwEBY,97fc2cdcb3052b4992532f760b0d62c051fa4decfa8391ceff70395e3247e657,No Surprises
 253,"Say You, Say Me",Lionel Richie,1986,https://www.youtube.com/watch?v=9OfoTaLXrUo,63f643fa6839ce1266f563cb673799e14c5a2afbd55dbbc499bd7072c739e1fe,"Say You, Say Me"
@@ -248,9 +248,9 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 174,Toxicity,System Of A Down,2001,https://www.youtube.com/watch?v=mUEsqQpact0,225f3d9d8b6ca710b23f90df45c31caeddbe971363b83dc3b3742e913f55838a,Toxicity
 173,Linger,The Cranberries,1993,https://www.youtube.com/watch?v=PXDlU0YDQ6U,4d1ec54d76a016fe8d24575aa0de3f98cb4e39a2bacf1cb78217c877432e8e59,Linger
 172,Unfinished Sympathy - 2012 Mix/Master,Massive Attack - Shara Nelson,1991,https://www.youtube.com/watch?v=vzjnAmvHOwc,31c961155f2053ef33a5410a85224938dc5a14ff31d34648309a6a94c336e42f,Unfinished Sympathy (2012 Mix/Master)
-171,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=5-Nkknmx44Q,1bb99deb120df07e41c7fccc84dd28bcf2fe891cb25d7a09f4213226d95a29bd,That's The Way Love Goes
+171,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=2b_KfAGiglc,ce8daf3da6708ff5c23e8cd441016b01d4a33153a887261311432026f9c941bf,Janet Jackson - That&#39;s The Way Love Goes
 170,"Running In The Family - 7"" Version",Level 42,2022,https://www.youtube.com/watch?v=c5NJLb695nk,7743495ed63d1960b2f64db548105ccb9c188c05a0ff81ca71a50f00a394cdcf,"Running In The Family (7"" Version)"
-169,Between The Bars,Elliott Smith,1997,https://www.youtube.com/watch?v=5VTY0HRtwlQ,7ec957bfd487f27252e7642ffc8263670f570b1a6207e2d898429943c9b938cd,Between The Bars
+169,Between The Bars,Elliott Smith,1997,https://www.youtube.com/watch?v=Yc9PiGy_338,06465dac7acca88ec238a9faba04dd63f3bd25eeca815ddbb0f1c2a81606c11a,Elliott Smith Performing &quot;Between the Bars&quot; in Jem Cohen&#39;s LUCKY THREE (1997)
 168,Say What You Want,Texas,2000,https://www.youtube.com/watch?v=ikI3dB8Sc-4,1a335206c764dd0abf6921803a0c9be79ba4c281e59414bb774eba4130eed010,Say What You Want
 167,Guerrilla Radio,Rage Against The Machine,1999,https://www.youtube.com/watch?v=FFMyMwjWqXs,dce7118da15343004fd5d3380721878cd9aacece1a586a22cc9203396302723a,Guerrilla Radio
 166,Ray of Light,Madonna,1998,https://www.youtube.com/watch?v=WmRWvjewFPQ,968c10dd531940676f962a969f8e46b1ff7da26dcb00ba4abb15aa811b410a14,Ray of Light
@@ -306,9 +306,9 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 116,You Are So Beautiful,Joe Cocker,1974,https://www.youtube.com/watch?v=9rmGcE6m3KI,d8f8d69be1f98671b9a2801385812eaa39f80da6d68377b4220742afe696f5f6,You Are So Beautiful
 115,A Case of You,Joni Mitchell,1971,https://www.youtube.com/watch?v=ol6m7nx1yGQ,75d10d1a0eeb1638f014d4c54086f110a8d2ea9915f4e58c9ff3ff1d79cdb72f,A Case of You
 114,Vienna,Billy Joel,1977,https://www.youtube.com/watch?v=irl89Gmcv8c,38af7fc5b0aa36b8b9650b57391ec164da9523d5be6cac613a9e6e1e63daa5c5,Vienna
-113,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=T358p-F4HRs,8a048d01529eaf6d622254f2e2950a99232c67f004354d745d3f21746ee6026e,We Are The Champions (Remastered 2011)
+113,We Are The Champions - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=04854XqcfCY,6cdd33de5038026e1e1cc24283de9be7b96e425d7ff63e2fdd9b4a85a0348545,Queen - We Are The Champions (Official Video Remastered)
 112,Get Down Tonight,KC & The Sunshine Band,2009,https://www.youtube.com/watch?v=yd3OegUtX8Q,36cf912bd4373e3ec6d1664c454b8b8511e02d32cf232796d32b2a1551919603,Get Down Tonight
-111,One Step Beyond - 2009 Remaster,Madness,1979,https://www.youtube.com/watch?v=Vvk08pNwx9U,9cf3e22e5656348ce079908aaca6696cf2493ab18782900b973820a0421dff19,One Step Beyond (2009 Remaster)
+111,One Step Beyond - 2009 Remaster,Madness,1979,https://www.youtube.com/watch?v=ps302fkMw7A,ac49bd94189359db576b8d815efcb6770a585f06226ebef3627622cd7b8303b0,One Step Beyond (2009 Remaster)
 110,Take Five,The Dave Brubeck Quartet,1959,https://www.youtube.com/watch?v=J0OShRBZF5Q,e580c08e39acff6bf4c2aeff8b260870dfdc4e817a724fdfa45a6a0d71a6b7fa,Take Five
 109,Poetry In Motion,Johnny Tillotson,1962,https://www.youtube.com/watch?v=JDewI1Rnmo4,e8f9a2e342e67b0fb3d463effa471afd89c409175e76ac38e59007eca3a9b2d7,Poetry In Motion
 108,Everybody Loves Somebody,Dean Martin,1964,https://www.youtube.com/watch?v=pnDCNb6v-WY,d69af7308a75e4907f5492267be823afbeb5676119e440639852a9b0cd5ab112,Everybody Loves Somebody
@@ -340,7 +340,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 82,The Power Of Love,Frankie Goes To Hollywood,1984,https://www.youtube.com/watch?v=3-APuH5b46M,4ee47f19f2a0f444db1f7d45d8fdb2018fc443fe337d6f6f9321274d07b8f79f,The Power Of Love
 81,Sharp Dressed Man,ZZ Top,2014,https://www.youtube.com/watch?v=wIcuBvKsfUc,2db255017788aa1aa40ea14ef3eb59512c565658beef8516eb8ffbbc24c158de,Sharp Dressed Man
 80,Proud Mary,Creedence Clearwater Revival,1969,https://www.youtube.com/watch?v=lfkFDUTJI0A,c16543ef4da7035dba5ee51f52bd3e9b84440b5dbc3f145c2cb3ee45a7ab80a8,Proud Mary
-79,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=eRg15NbzqT0,2a7a6e21fc39fa9a03595c740779659ce3c5706085032604da561fa8ec0a2e20,Hit the Road Jack
+79,Hit the Road Jack,Ray Charles,2021,https://www.youtube.com/watch?v=Kqnb6rRaBhM,e069daa35a6debb2906243d40f448a1f8df13de76cf2c3a5cd0f69ea56f609a2,Hit the Road Jack
 78,Jump in the Line,Harry Belafonte,1961,https://www.youtube.com/watch?v=dgWXF32nxLs,a7408ed77e212065fb1e562770b402c2ce49d232b6ce5abcbb5930fc8e534d52,Jump in the Line
 77,Love's Theme,The Love Unlimited Orchestra,1974,https://www.youtube.com/watch?v=5blygUa_Uxg,d165d3cd6335b919afc49db9273a4c0f14bd2cb679d7c0389d31aa1d35d72d12,Love's Theme
 76,Return to Sender,Elvis Presley,2002,https://www.youtube.com/watch?v=IFEkEsch5wM,c2355f1c0337dc293877d70e40da1c123165311b3cafbf82c84658d31892930a,Return to Sender
@@ -411,7 +411,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 11,On the Road Again,Willie Nelson,1988,https://www.youtube.com/watch?v=ZihlvPIx3qM,f9d5b93501148b8071662a714deb7cf5f5319291db6e3e23f90f025a41db87be,On the Road Again
 10,More Than A Woman,Bee Gees,1979,https://www.youtube.com/watch?v=zwyKQnbDJRg,996215ae1b59e6cfcc9e0e4cb04ead595238acea4eba71e32da62ab6f20fda7b,"More Than A Woman (From ""Saturday Night Fever"" Soundtrack)"
 9,Being With You,Smokey Robinson,1981,https://www.youtube.com/watch?v=NOf-9fgyZdI,d71f9437e40b9f0dde1c77b8af64e10b892e090688faa5a5fd4c1447e5c78b4b,Being With You
-8,Crazy Little Thing Called Love - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=ZcVtfS-xvRk,58936ecd74f9b3e103c4cc9ee12b8fd12960bd99a9d52e32cf98aef457020ec8,Crazy Little Thing Called Love (Remastered 2011)
+8,Crazy Little Thing Called Love - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=zO6D_BAuYCI,bcad8268e8c078a9ba796fb8369878135ef67f8c089a6f9eec23fde856f0de10,Queen - Crazy Little Thing Called Love (Official Video Remastered)
 7,Let's Have A Party,Wanda Jackson,1958,https://www.youtube.com/watch?v=m-7NEY4p5s0,62976dc796a551bfb7eecffd363921461a0592fa14ed9313b9665fc203f20d91,Let's Have A Party
 6,California Dreamin',The Mamas & The Papas,2001,https://www.youtube.com/watch?v=oU6uUEwZ8FM,3e6f864a76890c833f693e4781dc1b5049147b958041bbd7f89d78a6c5c1c5ca,California Dreamin' (Single Version)
 5,Message In A Bottle,The Police,1979,https://www.youtube.com/watch?v=WMl1xKJeuuQ,182c88d890c5dcf5a6bf42899509726153f73f231013d63d0b04f73ed187a7fe,Message In A Bottle

@@ -65,7 +65,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 64,Don't Leave Me This Way,Thelma Houston,1976,https://www.youtube.com/watch?v=rUdw7V-FC_Q,3c73213b1d2d4e6a3e8c884d93b4e88158d49c426f4875386205cbad4e86c688,Don't Leave Me This Way
 65,Can't Hold Us (feat. Ray Dalton),Macklemore & Ryan Lewis,2011,https://www.youtube.com/watch?v=96L5sV7rqX0,702b1863823f29279d30eaf2a6a7d5626956116a7ee4e3c62036de096e61f678,Can't Hold Us (feat. Ray Dalton)
 66,Do You Know? (The Ping Pong Song),Enrique Iglesias,2007,https://www.youtube.com/watch?v=UqON44CLaQM,310d2405b68fa60e2ac7a87acf1b7e39fbdc71ba1e3b3cc4f9eb862b5902d574,Enrique Iglesias - Do You Know? (The Ping Pong Song)
-67,Warum?,Tic Tac Toe,1997,https://www.youtube.com/watch?v=S2lWV74yZ5o,1de9bd3a72fdfe062b2f77724e4014d9898c600dcc547e3d7b37b891faeeb7d3,TIC TAC TOE - Warum? (Für Melanie) (Musikvideo)
+67,Warum?,Tic Tac Toe,1997,https://www.youtube.com/watch?v=86XeSnEx3b8,4f22a07d8560e65835585ad55c32a1588f005ad5e74c8048ddebc78b96f723d7,Tic Tac Toe   Warum
 68,Gimme Hope Jo'Anna,Eddy Grant,1988,https://www.youtube.com/watch?v=3P-imA4618Y,cd2758e8dd43dc43ba6eee338cea423a947b7691e6ed5f72c84952042c7c10c4,Eddy Grant - Gimme Hope Jo'Anna (Official Video)
 69,Wind of Change,Scorpions,1991,https://www.youtube.com/watch?v=n4RjJKxsamQ,3e8184f8ae6756af772d5ccac5a474750cae7e8f2b1ea6b87a733b1342de1e61,Scorpions - Wind Of Change (Official Music Video)
 70,Le Freak,CHIC,1978,https://www.youtube.com/watch?v=aXgSHL7efKg,24f68d491254b62c36fe0e43929e312c5ec2f251ddd0aa7c1459354739c198c9,CHIC - Le Freak (Official Music Video)
@@ -81,7 +81,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 80,Born to Be Alive,Patrick Hernandez,1978,https://www.youtube.com/watch?v=9UaJAnnipkY,c4f56b5c97cd72c6ee67f096c8ed13639d5dc8d5ec612296aca8498a1e69050c,Patrick Hernandez - Born to Be Alive - Official Video (Clip Officiel)
 81,Whole Lotta Love,Led Zeppelin,1969,https://www.youtube.com/watch?v=HibBnC6SVk8,1998632a0cac84f1026431334087de327aa836b38e5d8b2d489cac6e20007c9d,Led Zeppelin - Whole Lotta Love (Official Audio)
 82,Ein Kompliment,Sportfreunde Stiller,2002,https://www.youtube.com/watch?v=C4uXGzFZjqw,6fe3522984e4c4f731f0c9d3e0806c627a24ed660f7a4c4542850989b5370dbf,Sportfreunde Stiller - Ein Kompliment
-83,In the Mood,Glenn Miller,1939,https://www.youtube.com/watch?v=_CI-0E_jses,47263745df801ee31e70f8b00c7e71b7a00c2bf38ff1edcf9e63373e7ac65321,Glenn Miller - In The Mood [HQ]
+83,In the Mood,Glenn Miller,1939,https://www.youtube.com/watch?v=aME0qvhZ37o,e7daa871420c163cd1b87181622bbee068ea8b71587148d06d3e4dc3dbf14b6d,Glenn Miller - In The Mood | Colorized (1941) 4K
 84,Wahnsinn,Wolfgang Petry,1983,https://www.youtube.com/watch?v=ExgfgiW-BJI,d47e76ceed55c05ba51073ab6545f488320be28f3b13a86b789ad01666620ab6,Wahnsinn (2021 Remastered)
 85,Counting Stars,OneRepublic,2013,https://www.youtube.com/watch?v=hT_nvWreIhg,47991e2744b480b4ebcee8db9cb1d0fa88de5f0b8d45480feba2bd86ec247b2b,OneRepublic - Counting Stars
 86,Dragostea din tei,O-Zone,2003,https://www.youtube.com/watch?v=YnopHCL1Jk8,bec325cb1b97e328234d0b7ca1432fa183006c6ca87334726043d961d1c13d8a,O-Zone - Dragostea Din Tei [Official Video]
@@ -239,7 +239,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 238,In the Summertime,Mungo Jerry,1970,https://www.youtube.com/watch?v=wvUQcnfwUUM,04ff987db7b8a509e51d6d38aa56f09dcbc6cdc24f322ddeb8ba4880704bf7d1,Mungo Jerry - In The Summertime ORIGINAL 1970
 239,Return of the Mack,Mark Morrison,1996,https://www.youtube.com/watch?v=uB1D9wWxd2w,11bb381140fd6a39b8ba6d0ee739bc4e1a5239831bcc548b49d61d2f9677982d,Mark Morrison - Return of the Mack (Official Music Video)
 240,Zuckerpuppe (Aus der Bauchtanz-Truppe),Bill Ramsey,1961,https://www.youtube.com/watch?v=udkFht8LtP0,d4ea1b430acb33873d2d0ce51ed9eb997ccc2267360bd4b467bce76355d2e280,Zuckerpuppe (Aus der Bauchtanzgruppe)
-241,Nah Neh Nah,Vaya Con Dios,1990,https://www.youtube.com/watch?v=7LUm-E4GPU8,ba0e8cd24c34b9bceab00e0665158a49a5920a0d13f55fac3c76617337f9a6c9,Vaya con dios - Nah neh nah
+241,Nah Neh Nah,Vaya Con Dios,1990,https://www.youtube.com/watch?v=hPXCwmZd9-o,e0fceb206a2de4e14a90d6ca63fc3f6439781637dcc36d670530c3231007e164,Nah Neh Nah
 242,Emanuela,Fettes Brot,2005,https://www.youtube.com/watch?v=rigxc8puTts,cbf911daa5f1430a90e4654f1056d3ac46e52841d5cb364a2e160267b0e12d82,Fettes Brot - Emanuela (Official)
 243,Skandal im Sperrbezirk,Spider Murphy Gang,1981,https://www.youtube.com/watch?v=u-AwlK_wBJ8,9ecc351090cbf4c6185665ebe516121b683492ad13ded4081bfadfa292280e55,Skandal im Sperrbezirk (Remastered 2007)
 244,It's My Life,Bon Jovi,2000,https://www.youtube.com/watch?v=vx2u5uUu3DE,6701792c2aa1fbc180899a2328a0a0e9ef6f59e41f9c742b2df20de359c5755b,Bon Jovi - It's My Life (Official Music Video)

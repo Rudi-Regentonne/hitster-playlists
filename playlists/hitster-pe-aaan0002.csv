@@ -18,7 +18,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 292,PLAYA DEL INGLÉS,Quevedo - Myke Towers,2023,https://www.youtube.com/watch?v=ongGXq5O6GY,ccbb32c6aefd84cac1f49019894a0ab77e1be031cd8689ba161fc58dcb716cc4,PLAYA DEL INGLÉS
 291,PROVENZA,KAROL G,2023,https://www.youtube.com/watch?v=i9gxO_5vA-Q,873db5002abe0b79162ed302c70f6a336882dc32114f714806dfbedbb51d26d4,PROVENZA
 290,Si Antes Te Hubiera Conocido,KAROL G,2024,https://www.youtube.com/watch?v=mi-JD4jGVUQ,5b9945114134365c3073346df804463493594039b846633a83947fb3cbf92620,Si Antes Te Hubiera Conocido
-289,Gimme Hope Jo'anna,Eddy Grant,2015,https://www.youtube.com/watch?v=xu1MLfCD5Mo,019b6539a7a930fc39c51451c250ed46dd18a09bcff09ddd96a88b017d8b70c0,Gimme Hope Jo'anna
+289,Gimme Hope Jo'anna,Eddy Grant,2015,https://www.youtube.com/watch?v=R-ZplG81oZg,ca8cf7452d9699c38e958594a5b154dd1fa5ae1fc0ecbaea1ce14797e887cfb3,Eddy Grant - Gimme Hope Jo Anna  1988
 288,Para No Verte Más,La Mosca,2000,https://www.youtube.com/watch?v=myW8YuosTq4,20e0f8f9938a3a4696cba8bcced0bade7d00ccd631098bf2c1eb8bda17ea0efa,Para No Verte Más
 287,Rude,MAGIC!,2014,https://www.youtube.com/watch?v=3WzamI8QD2s,daca818e5f5965d470cf1fcfd9e2a270de674f82a53ee632ed9854780f1fc4c2,Rude
 286,Vamos a Tocache,Miki Gonzalez,1995,https://www.youtube.com/watch?v=A2qUG7Bi2tw,0919a559ad7c83da2ed74d6d4603f37d878d9354242cc88428c5c47b0b2952ab,Vamos a Tocache
@@ -37,7 +37,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 273,Holding Out for a Hero - Single Version,Bonnie Tyler,2009,https://www.youtube.com/watch?v=rC0kX4YjcnY,710b23f1c32cfa2a9d3d6cb81b493e7b4b12067fa635431c76b3cda90a987b5c,Holding Out for a Hero (Single Version)
 272,Rayando el Sol,Maná,1990,https://www.youtube.com/watch?v=EDkQB9b3cBw,c4cde0577ac60ed9cbe12b9391547446f22f84ebd09ed55da66ee4f8bac0d198,Rayando el Sol
 271,Summertime Sadness,Lana Del Rey,2012,https://www.youtube.com/watch?v=fRQg_9ulGuI,63c9dd519d30764a0e2cc733d23c354187d8c7bcfcc9ae74485435766f9ac1f3,Summertime Sadness
-270,Another One Bites The Dust,Queen,2018,https://www.youtube.com/watch?v=kU6uO40D6Tg,f9db01118472ab4b0704e053f17718531b0ef918edad01b4d7d9f2860105d260,Another One Bites The Dust (Remastered 2011)
+270,Another One Bites The Dust,Queen,2018,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 269,I Was Made For Lovin' You,KISS,1979,https://www.youtube.com/watch?v=LB5uhCKrzVI,5bcffeb11ea1ddea3d2656c55aa5084d61763ce7de659d7139d39b48b3a79776,I Was Made For Lovin' You
 268,BUBALU,Feid - Rema,2023,https://www.youtube.com/watch?v=eB5LpNp_WHY,08b420d0b5693c880500179ebbf7a720102e88da3d629b632058829301218137,BUBALU
 267,Hot N Cold,Katy Perry,2008,https://www.youtube.com/watch?v=C-jAPrdc3PI,6135c1d23abcdeffa56aced14c2640b63db4f5c63c8af04207bd7ab623005c60,Hot N Cold
@@ -182,7 +182,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 128,Billie Jean,Michael Jackson,2008,https://www.youtube.com/watch?v=Kr4EQDVETuA,74a7776fe54d5f47446c3aea8474417ac4701635548648a3429711c848cb2de9,Billie Jean
 127,Hips Don't Lie (feat. Wyclef Jean),Shakira - Wyclef Jean,2005,https://www.youtube.com/watch?v=6Tj4DsgJC4Q,f1c6be1d762821c51f78d32a41d2fd573f9ec5d52f914693f6723c2837752d93,Hips Don't Lie
 126,Basket Case,Green Day,1994,https://www.youtube.com/watch?v=gS86jipcKzw,1c10c34558602318333548333841cda94629827bc5f6443ac2a6781dacd45a8f,Basket Case
-125,Killer Queen,Queen,2018,https://www.youtube.com/watch?v=JoUAMVZGxCc,c08a083893deb4ee60246dd14741ca7e1e222f8915168450efb31840bb6f921b,Killer Queen (Remastered 2011)
+125,Killer Queen,Queen,2018,https://www.youtube.com/watch?v=2ZBtPf7FOoM,1f3008ab4eb5bfb8815195e11f4600283bdb816026bfc53901ab6d43271da1e0,"Queen - Killer Queen (Top Of The Pops, 1974)"
 124,Lush Life,Zara Larsson,2017,https://www.youtube.com/watch?v=RG-D4bcg54s,aa0080b7732ce0ec51672d147c99adf9d93b5404de0fa21841c21424a3fc814d,Lush Life
 123,You Can Do Magic,America,1997,https://www.youtube.com/watch?v=nX2Tz5BLUgE,c1903992df0540b58518e9d2ee634b4eac7601a963ba67a3f6290394b21b645c,You Can Do Magic
 122,Get Lucky (feat. Pharrell Williams and Nile Rodgers),Daft Punk - Pharrell Williams - Nile Rodgers,2013,https://www.youtube.com/watch?v=4D7u5KF7SP8,3cdb59a1dcc5033f7f10593cb15a691c6ea7284770642c6d66a2facd8335daf8,Get Lucky (feat. Pharrell Williams and Nile Rodgers)
@@ -261,7 +261,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 49,Rica y Apretadita (feat. Anayka),El General - Anayka,1991,https://www.youtube.com/watch?v=b0JSHuhmg_s,a5ef24d05af5687350fbc22548655830487907c40a244e90fbccea7c5d39bb1b,Rica y Apretadita
 48,Antes Muerta Que Sencilla,María Isabel,2004,https://www.youtube.com/watch?v=NY09TPguu4o,8550df3170f551ff7ca9d2fdbc8377765918a10f1cb50e835617881c896c19c5,Antes Muerta Que Sencilla
 47,Footloose,Kenny Loggins,1997,https://www.youtube.com/watch?v=WHREu6y2Zek,fe0fe65774f21373a205b5ce46fc12a01c06352e16f4ce055ffdff2abd7c19a8,Footloose
-46,Danza Kuduro,Don Omar - Lucenzo,2010,https://www.youtube.com/watch?v=FqmVq4TrvxY,33da779d3ec180cb8ab784b9a0d2e3e7a4c3660cc239995a7e9d7dc7de142193,Danza Kuduro
+46,Danza Kuduro,Don Omar - Lucenzo,2010,https://www.youtube.com/watch?v=71sqkgaUncI,3359f835b877a200f9e7741614ec7bcef985375a68e421d208e6b841b67ddb6b,Lucenzo And Don Omar Danza Kuduro
 45,Call Me,Blondie,1999,https://www.youtube.com/watch?v=Sg33cwMRRgQ,66fefafee333076b12fadb0706d90d6789368c8a69fdc21540c451bc86eb981a,Call Me
 44,La Tortura (feat. Alejandro Sanz),Shakira - Alejandro Sanz,2005,https://www.youtube.com/watch?v=GdgiSOHcswI,fe35766daaa1057f67b5e7fea33977f42c390273cb2327689a1b0d12b05ec4ea,La Tortura
 43,U Can't Touch This,MC Hammer,1990,https://www.youtube.com/watch?v=gDCRrvtY78g,01b0cf82740fd56417188740a17ef67083cd0c948a06beeb69c9292373046967,U Can't Touch This
@@ -299,7 +299,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 11,I'm So Excited,The Pointer Sisters,1982,https://www.youtube.com/watch?v=I57hkclh3kk,7fbddec7168fec9c6cafcbcc5234e1398516ce327a2b9dbdad80c2f6312c16ea,I'm So Excited
 10,Bizarre Love Triangle,New Order,1986,https://www.youtube.com/watch?v=ZnrSNEah_20,daa573fd8550874918773843aa261b65e083d3763181446a4bb386c42f2ab6fb,Bizarre Love Triangle
 9,La Bomba,Azul Azul,2000,https://www.youtube.com/watch?v=gqiX6YJkuK0,7fe1284c4318de9463b674b59477d09e30fac1b85d1c2ab1c1efa00a6884004b,La Bomba
-8,Déjame Un Beso,Salsa Kids,2020,https://www.youtube.com/watch?v=o1JCDgrXCD8,20889acdc84e5407a84a3b8e516ab0fc90dfd0ac65c4eb51310dcbe846d5a08c,Déjame Un Beso
+8,Déjame Un Beso,Salsa Kids,2020,https://www.youtube.com/watch?v=nJMzxv6uJgk,a96d82105c19f8d6992b5f055603e83775d07e25eccc51eff648335d91798d85,Salsa Kids - Dejame un beso
 7,Tú No Eres Para Mi,Fanny Lu,2008,https://www.youtube.com/watch?v=Og1cTJlrWfQ,6fadfe9fbf4013ec529a876ac7c35e016dd54f9f91b9fc8b7ff63297fd9182c6,Tú No Eres Para Mi
 6,"These Days (feat. Jess Glynne, Macklemore & Dan Caplen)",Rudimental - Jess Glynne - Macklemore - Dan Caplen,2018,https://www.youtube.com/watch?v=v9I83RpXZ3o,7c27612c5ee8e7e0155ebba7857b662a5217d36f4ca8e1b50a97d4618ea1781f,"These Days (feat. Jess Glynne, Macklemore & Dan Caplen)"
 5,Mood (feat. iann dior),24kGoldn - iann dior,2021,https://www.youtube.com/watch?v=UNOtbkQxECI,0d6244c33d7b7062074d916bca1ff168dcaf6f1ecd141fbfcd025c64a5354675,Mood

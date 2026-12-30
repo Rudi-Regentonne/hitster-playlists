@@ -48,7 +48,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 47,Rhythm Is a Dancer,SNAP!,1992,https://www.youtube.com/watch?v=JYIaWeVL1JM,87f176915162eb378f38d6d44539a5337a2abf7a75a03479b6f8054c710a2efd,SNAP! - Rhythm Is A Dancer (Official Music Video)
 48,It Must Be Love,Madness,1981,https://www.youtube.com/watch?v=vmezIIrFQmY,93760a536ac8081a1a5758fe7e0144bb0ea84e2d03b1f2a19e6df92e31d0db77,Madness - It Must Be Love (Official HD Video)
 49,Für Dich,Yvonne Catterfeld,2003,https://www.youtube.com/watch?v=bf4cUnzNfeQ,c049c5b3ab98492755fd35528789b7484ad2e874f42525a321b4ccec9a65d2da,Für Dich
-50,Mirror Mirror - Remastered 2007,Blind Guardian,1998,https://www.youtube.com/watch?v=CNGCvI9dpZY,d3207418c0726a1cf2a5c2bd61618e216b7e313cf9c2614d395d3e6095d10678,Mirror Mirror (Remastered 2007)
+50,Mirror Mirror - Remastered 2007,Blind Guardian,1998,https://www.youtube.com/watch?v=SVg8eP7KPNQ,4e58656f29895549ffd82047fbbcec96f8ce880d062cfe0e1f64c6e4e2914053,BLIND GUARDIAN - Mirror Mirror (OFFICIAL LIVE VIDEO)
 51,In The Air Tonight - 2015 Remastered,Phil Collins,1981,https://www.youtube.com/watch?v=YkADj0TPrJA,ae4a0f242d5c5d5c80f7d19031e91880d04bb8618833d3b0e40c38d2a0cc08e1,Phil Collins - In The Air Tonight (Official Music Video)
 52,Shivers,Ed Sheeran,2021,https://www.youtube.com/watch?v=XE4S_eBI7WQ,947b8c8daea859a9f7a569e0bb458ee363c2c8a0f685cb59b62c5442975b4745,Ed Sheeran - Shivers [Official Behind The Scenes Video]
 53,"Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",Calvin Harris,2017,https://www.youtube.com/watch?v=ozv4q2ov3Mk,8c0c0ad6007b00cb2acd31878bbfacc74c96e64958f1df024e42a04065dc317f,"Calvin Harris - Feels (Official Video) ft. Pharrell Williams, Katy Perry, Big Sean"
@@ -79,7 +79,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 78,Little Talks,Of Monsters and Men,2011,https://www.youtube.com/watch?v=ghb6eDopW8I,2be9fb40f653992d9e2aaa8aa33cd5a1d6cd1eb687d9139fa4950b00bd2be900,Of Monsters and Men - Little Talks
 79,Lemon Tree,Fools Garden,1996,https://www.youtube.com/watch?v=wCQfkEkePx8,600298e3a925766dafb1f066d35fb5acd1e20044744c43782e15d2b77429c272,Fools Garden - Lemon Tree (Official HD Video)
 80,Give Me More,The Teens,1980,https://www.youtube.com/watch?v=2JZNidi2fis,74ed65047c6faf36f53a995902540cde87fe495aba2a8beb91a7d4883046aa29,The Teens   Give Me More
-81,She Bangs - English Version,Ricky Martin,2000,https://www.youtube.com/watch?v=5ihtX86JzmA,fdb30796de13138a0072b916a94fddbda2314ae1cbf4f4db0e56a2d73e09172d,Ricky Martin - She Bangs (Official English Version)
+81,She Bangs - English Version,Ricky Martin,2000,https://www.youtube.com/watch?v=CsF_lqnALQw,0892cb1e6765921ab76abfda63fce468aa7945e71d8c1f4babe31e1af5ff96b6,Ricky Martin - She Bangs [English Version] (audio)
 82,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,1979,https://www.youtube.com/watch?v=XEjLoHdbVeE,1394a307ca71e158dff557035bf26a378a7e03ab4c8250e54a1681c0b4b4961b,ABBA - Gimme! Gimme! Gimme! (A Man After Midnight)
 83,Only Time,Enya,2000,https://www.youtube.com/watch?v=7wfYIMyS_dI,c48014b302240ef1688a65b8575b6f6be8ddd04b7daf9395a977fe1b079452a5,Enya - Only Time (Official 4K Music Video)
 84,Reptilia,The Strokes,2003,https://www.youtube.com/watch?v=b8-tXG8KrWs,a9859d43c319bb66b78c4939bf4bfb34a072ec93bd7ca47545bbca0cb58c0e7d,The Strokes - Reptilia (Official HD Video)
@@ -128,7 +128,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 127,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=-tJYN-eG1zk,c02dd55c91ec8c2d877c9778f593a3d3afbcd8d43f4a63294720fff07515b86a,Queen - We Will Rock You (Official Video)
 128,Boombastic,Shaggy,1995,https://www.youtube.com/watch?v=6W5pq4bIzIw,730bdcc78861f823228c006146d5c7501f9263029321f5fff43e0fce2cf94ca4,Shaggy - Boombastic (Official Music Video)
 129,When I Grow Up,The Pussycat Dolls,2008,https://www.youtube.com/watch?v=K0K46C82v9o,2c233ad2a9bb62b3268b77f968024ebc8248bea2d32cf74c78be44ba6e80b988,The Pussycat Dolls - When I Grow Up (Official Music Video)
-130,Ain't No Other Man,Christina Aguilera,2006,https://www.youtube.com/watch?v=8x7Ta89QLo4,065c4a0bf1ad01b2f24414864ad903c439165f9fd9307a909dd022f3eff64f1e,Christina Aguilera - Ain't No Other Man (Official Video)
+130,Ain't No Other Man,Christina Aguilera,2006,https://www.youtube.com/watch?v=UU71xqEFD4o,20ae9ea7e6cd07f7d9a96c64ed8d8161fc76fd2457f6e73904688f730360ce08,Christina Aguilera - Ain&#39;t no other man (Live At Late Show with David Letterman 2006)
 131,Zeit,Rammstein,2022,https://www.youtube.com/watch?v=EbHGS_bVkXY,249dad18d51b47e61c61661798eae03b6f59d24b67f794218e89a62d59cf11ca,Rammstein - Zeit (Official Video)
 132,Deine Stimme,Pe Werner,1993,https://www.youtube.com/watch?v=-aVnzcqQUVA,20a2be64a4e9722f4056e0b7a156002527e463489ef89e47b69f009b9eff3c02,Deine Stimme.wmv
 133,All Around the World - Remastered,Lisa Stansfield,1989,https://www.youtube.com/watch?v=JVuuatjHGnY,6b5c9d25c758bbd8da72b16a354ae4082158dfc2d8660799cc0163e2d352648c,Lisa Stansfield - All Around the World
@@ -142,7 +142,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 141,You're Makin' Me High,Toni Braxton,1996,https://www.youtube.com/watch?v=wIgOL21S98o,292bfd161bd957016a5166fb77780bc86d759771ca3d516b24ebd6ca1c61bf82,Toni Braxton - You're Makin' Me HIgh (Video Version)
 142,Love Yourself,Justin Bieber,2015,https://www.youtube.com/watch?v=oyEuk8j8imI,fc38ac89fe9d484c3d6079c3b1b79032ee1a986ce7d200d450f2ae81e2693a3f,Justin Bieber - Love Yourself (PURPOSE : The Movement)
 143,So What,P!nk,2008,https://www.youtube.com/watch?v=FJfFZqTlWrQ,3e3dbb8cc68a6b206ecf61ab3bfdf4745831032c4f90f080b22dd43092bfe372,P!nk - So What (Official Video)
-144,Sarà perché ti amo,Ricchi E Poveri,1981,https://www.youtube.com/watch?v=sbj0R6Nz18Q,b50bf0d2cdb5525520439a2b10dd1a0db1c3efa6aaff6d5e91110576c7848c93,Ricchi e Poveri :  Sarà perché ti amo (Original von 1981) - Asterix im Land der Götter
+144,Sarà perché ti amo,Ricchi E Poveri,1981,https://www.youtube.com/watch?v=Nn1IeHL5DHY,00b598ef3a6fe932fc5b38e9d0eec562fb5e486046bddf7dbd3f9eb59b79e85a,Ricchi E Poveri - Sarà perché ti amo (Thommys Popshow extra 17.12.1983)
 145,Big in Japan - Single Version; 2019 Remaster,Alphaville,1984,https://www.youtube.com/watch?v=tl6u2NASUzU,9ce9d84764cda2e8ea7a1d3694421262952b2dc3d92fbd0966974e8264f5a62b,Alphaville - Big In Japan (Official Music Video)
 146,Roller,Apache 207,2019,https://www.youtube.com/watch?v=Fo3DAhiNKQo,636265c0623a2e3daa394a7af1d69dc7acf6b2dcab6cccd71bceebe04a68c7df,Apache 207 - ROLLER prod. by Lucry & Suena (Official Video)
 147,Attention,Charlie Puth,2017,https://www.youtube.com/watch?v=94CegRuTZNA,30942b71cce5024c41da5ff065bdbee913d6ef9d91fdb90c87343d5e56fb8ce4,Charlie Puth - Attention (Audio)
@@ -207,7 +207,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 206,What's Love Got to Do with It - 2015 Remaster,Tina Turner,1984,https://www.youtube.com/watch?v=oGpFcHTxjZs,97cfd4568cb1e019460b4ecbd179b54ce6178179216770e4096c1f7e147eb1e8,Tina Turner - What's Love Got To Do With It (Official Video) [HD]
 207,Mensch,Herbert Grönemeyer,2002,https://www.youtube.com/watch?v=1SG5A3PYaUs,c99354fe1f982ab204be690ed810073e545ce635103e569b9783171efd5d1a2d,Herbert Grönemeyer - Mensch (offizielles Musikvideo)
 208,Paper Planes,M.I.A.,2007,https://www.youtube.com/watch?v=ewRjZoRtu0Y,df3f8b039a95022945883c14cf0226a9c3d664bbecbb0b79baa8a43124ecbc92,M.I.A. - Paper Planes
-209,Cry Me a River,Justin Timberlake,2002,https://www.youtube.com/watch?v=DksSPZTZES0,6d807d1c956efa49472b2241f00908b51adebe8571f5cb7106f8b8cebbd7043a,Justin Timberlake - Cry Me A River (Official Video)
+209,Cry Me a River,Justin Timberlake,2002,https://www.youtube.com/watch?v=sSfukAHKb8s,65eb68e1c1fb09ba35f254dbdec7b50b163cc8248dea907d36532a4f6c6ed90d,Justin Timberlake - Cry Me a River (Lyrics)
 210,Sultans Of Swing,Dire Straits,1978,https://www.youtube.com/watch?v=h0ffIJ7ZO4U,3f684750faadabf4321dce8eb3b03400dd5cc3c5fa1936d83c621d7b9fbbd681,Dire Straits - Sultans Of Swing (Official Music Video)
 211,Dear Future Husband,Meghan Trainor,2015,https://www.youtube.com/watch?v=ShlW5plD_40,b86ec36983efaf8f9eca66c860283b65f5fefa8adc242441ff99bce72a2dd4f0,Meghan Trainor - Dear Future Husband (Official Video)
 212,Und wenn ein Lied - Radio Edit,Söhne Mannheims,2004,https://www.youtube.com/watch?v=gThzgyY29xk,0f73900655cebae3edf7bd27320256045dc31d438a76cb82d5fc7c8bd9be771e,Und wenn ein Lied (Radio Edit)
@@ -224,4 +224,4 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 223,Über sieben Brücken musst du geh'n - Digitally Remastered,Peter Maffay,1980,https://www.youtube.com/watch?v=28MMYPoG8ag,13c0b807005cf11f2e74e723dadf8473da013e4b31d37b2d3c8dd8ead7a2d6b3,Karat - Über sieben Brücken musst du geh'n (Die aktuelle Schaubude 17.05.1980)
 224,Kein Zurück,Wolfsheim,2003,https://www.youtube.com/watch?v=teACvJ3clsI,b8829582c0754e6487b9701652e445126e6a46871264c43462640a42bbe44e29,Wolfsheim - Kein Zurück (2003 / 1 HOUR LOOP) * REVISION *
 225,Sunshine Of Your Love,Cream,1967,https://www.youtube.com/watch?v=f3y8jf01UY8,92b22d8aca9ac4217504b05cd5587ff0b8730b3011f469d346fdbff8b45225f9,Sunshine Of Your Love
-226,Westerland,Die Ärzte,1988,https://www.youtube.com/watch?v=Acq4odTvLQs,a08c46c54905ef33b53881a07a7e0cc2f481a766b45c6e0027134a823e94acf3,Die Ärzte - Westerland (Official Music Video)
+226,Westerland,Die Ärzte,1988,https://www.youtube.com/watch?v=tIFFfP87Ooc,72b1a033f81f347489ed5d1e9c19cfe803fe4cdfa2ecd77bf069d4b709e06653,Westerland

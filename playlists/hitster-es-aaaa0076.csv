@@ -30,7 +30,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 280,Don't Leave Me This Way,Thelma Houston,1976,https://www.youtube.com/watch?v=rUdw7V-FC_Q,3c73213b1d2d4e6a3e8c884d93b4e88158d49c426f4875386205cbad4e86c688,Don't Leave Me This Way
 279,Waterloo,ABBA,1974,https://www.youtube.com/watch?v=9y-8ZiAJiQo,179f52e9e7dbaca297d5596d23d4fe1f424ebdcffa57269d3a53edbad13a9de9,Waterloo
 278,Tres Veces Guapa,Jorge Sepúlveda,2015,https://www.youtube.com/watch?v=etI_5j2aets,9555c20907764a6d31e3158ffc761c3fc84fbd7a004f44fd65fa915f31171472,Tres Veces Guapa
-277,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=FqmVq4TrvxY,33da779d3ec180cb8ab784b9a0d2e3e7a4c3660cc239995a7e9d7dc7de142193,Danza Kuduro
+277,Danza Kuduro,Don Omar - Lucenzo,2011,https://www.youtube.com/watch?v=71sqkgaUncI,3359f835b877a200f9e7741614ec7bcef985375a68e421d208e6b841b67ddb6b,Lucenzo And Don Omar Danza Kuduro
 276,Saca el guisky cheli,Desmadre 75,1998,https://www.youtube.com/watch?v=t_Nt3CTxZyU,f1a26dd4465d5e24afe96aea6cf64495a4561416c414bf14aec2ab823c9fad06,Saca el guisky cheli
 275,Me Quedo Contigo,Los Chunguitos,1991,https://www.youtube.com/watch?v=DeFYqBa8xao,5fff9c4dde2dd117df4bdb682d637f08931a642a3cf54bd2570c4e49c9d2196c,Me quedo contigo
 274,Mi Carro,Manolo Escobar,1991,https://www.youtube.com/watch?v=gjmgAt6tThM,55dedaad290bc211147461f891f5b003b6d3cf2eb593a6bbdc1434da1c1a57dd,Mi Carro
@@ -118,7 +118,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 192,Lovefool,The Cardigans,1996,https://www.youtube.com/watch?v=c0fHs7THj4k,7f9f0bd1b88bac251a33b0abfc4cbae6773bffd091d1a5d4baff5b12907e2470,Lovefool
 191,Sueño Su Boca,Raul,2001,https://www.youtube.com/watch?v=zvj1Lv9mVKw,5989e779a01f930d295685040f6f952e555238d9927087591f900b94f4960c95,Raúl  - Sueño su Boca
 190,These Boots Are Made for Walkin',Nancy Sinatra,1987,https://www.youtube.com/watch?v=fZjrkbkeWzo,b9f3078d2f6ca96311dfd139e3258f4dafea292c1e86462f186ed7dd398ba26d,These Boots Are Made for Walkin'
-189,Space Oddity - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=PPlnHcw7s8M,3a6827f6718925344bf9625aa7889d7c0d98ff0d7a903e3c0dc2b2edbe7ae06a,Space Oddity (1999 Remaster)
+189,Space Oddity - 1999 Remaster,David Bowie,2002,https://www.youtube.com/watch?v=iYYRH4apXDo,ea0584cf656b25480cb4a7084e3826b98c2bc822415f02f97fd0b8db7dc9c258,David Bowie - Space Oddity (Official Video)
 188,"Marta, Sebas, Guille y los demás",Amaral,2005,https://www.youtube.com/watch?v=dmrn6Jn11R0,5477c3bc67d4cf61c7990e9cea39df49fa96a187a8445608f45c080e79b2b673,"Marta, Sebas, Guille y los demás"
 187,Rolling in the Deep,Adele,2011,https://www.youtube.com/watch?v=4ujBQOzs6Lw,6d42e911b8927edd340bd9ae658e070632be15227cddd25fff33aa5b71d1d888,Rolling in the Deep
 186,Zombie,The Cranberries,1994,https://www.youtube.com/watch?v=yGxHDmHoqXc,a6652da044c1de4ecff628da9cc1c5b58b595c5113ead458715a825aa8d1504f,Zombie
@@ -144,7 +144,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 166,Respect,Aretha Franklin,1967,https://www.youtube.com/watch?v=UWUHaUJfhSo,1b95bcd5dc20220514815b18a42b192073846d9e8fa1bab319d132550aece9d1,Respect
 165,No me importa nada,Luz Casal,1989,https://www.youtube.com/watch?v=saGVUfqTZZY,c5a0f220068814d349f2ca4893d9a2d256670cadf7c81d2a50feb39c53c96a91,No me importa nada
 164,Walk Like an Egyptian,The Bangles,2004,https://www.youtube.com/watch?v=UJEAwZRTUXU,26466175ae120ed379956c6c7102dcb9f32c6d1a7ed9bf536802e7cae07ee0a0,Walk Like an Egyptian
-163,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=xu1MLfCD5Mo,019b6539a7a930fc39c51451c250ed46dd18a09bcff09ddd96a88b017d8b70c0,Gimme Hope Jo'anna
+163,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=R-ZplG81oZg,ca8cf7452d9699c38e958594a5b154dd1fa5ae1fc0ecbaea1ce14797e887cfb3,Eddy Grant - Gimme Hope Jo Anna  1988
 162,Celebration,Kool & The Gang,1980,https://www.youtube.com/watch?v=TBS6gAtj8gE,ac83c162f1079c8e65f88dfab09eebd8e34dfa17f741d9609712b17f947876e9,Celebration
 161,"You're The First, The Last, My Everything",Barry White,1974,https://www.youtube.com/watch?v=K-LBGA0O9o4,7ad5562d283d73aae0cf361728fa9e8a99507cc2ee61922e93fb8b01e27057aa,"You're The First, The Last, My Everything"
 160,Mediterraneo,Joan Manuel Serrat,1971,https://www.youtube.com/watch?v=cZ74Tx_5MtE,8d35036ea3d77e2b0618b73a4318668ec99d0b4f8b87369f1d6f543b4f702834,Mediterraneo
@@ -261,7 +261,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 49,Bailar Pegados,Sergio Dalma,1991,https://www.youtube.com/watch?v=zzNZIWHMA38,50d43f36ef98c6debfbd6b523259864a73f2ef42998cc6316ee8b547115a6a1a,Bailar Pegados
 48,The Ketchup Song (Aserejé) - Spanish Version,Las Ketchup,2002,https://www.youtube.com/watch?v=Y6Lsr_z4hN0,f8458aba2aea7fc015de167d5e4090a881adadb160578524112173c96599e0cf,The Ketchup Song (Aserejé)
 47,Sweet Home Alabama,Lynyrd Skynyrd,1974,https://www.youtube.com/watch?v=iL-jC7XyLeo,979ec8aba71700374c6b790ae6d6e5010e88ddb911bf5e4053db57baf6f40668,Sweet Home Alabama
-46,Todos los días sale el sol,Bongo Botrako,2010,https://www.youtube.com/watch?v=UOnP5j9KDsE,8fdf8cdb1f567abff383ca3460bcd0cf052467be5152b7e5df6b27210ded656c,Todos los días sale el sol
+46,Todos los días sale el sol,Bongo Botrako,2010,https://www.youtube.com/watch?v=2Fy8P1MVfsQ,fb4b458a802b9b8d83ae631e7fd3f79135c6e48c80738157c0d40c895d6d1e92,Bongo Botrako - Todos los días sale el sol (Videoclip Oficial)
 45,La Felicidad,Palito Ortega,2009,https://www.youtube.com/watch?v=O0pYHtKA2PE,608b7e7ba77fc19cba0030649a361042a7c4ad0d6f41a3010739f87f61562fe1,La Felicidad
 44,Rosas,La Oreja de Van Gogh,2003,https://www.youtube.com/watch?v=jwV_3cCNapk,83a0740f7ea20b0f53fa2c3d3e7c60f57f584f6ea910c1e17517f693b7b27a26,Rosas
 43,Maneater,Daryl Hall & John Oates,1982,https://www.youtube.com/watch?v=wAeDVL-SBbU,4bb4fe6f52030f5cf1e2f1678f9450d742f9d0cbd82c209a64662d2ff86d9897,Maneater
@@ -274,7 +274,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 36,Déjame,Los Secretos,1981,https://www.youtube.com/watch?v=tQXx0jqXf34,e90cc5853c57fddb7360ba52171a52bbb14dc38bb4004265e29e202f02647615,Déjame
 35,Te Estoy Amando Locamente,Las Grecas,1974,https://www.youtube.com/watch?v=R8J2dYTsJCk,5981d6283b6e546b980314cda7b957c88ef5b3594c016cc1302ae7bec2d4a96c,Te Estoy Amando Locamente
 34,More Than a Feeling,Boston,1976,https://www.youtube.com/watch?v=ufQUxoidxkM,3d7f18d9ff15ca24318a0d4fc6f7f7e54efb600cd50974ca97ac4eef5538d0b1,More Than a Feeling
-33,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=MkQK83Tf9so,9647fd05e5194a3bf3cffa179fba0aba1a9560a5f8b885bf9ecaa84e7afd0ade,Under Pressure (Remastered 2011)
+33,Under Pressure - Remastered 2011,Queen - David Bowie,1982,https://www.youtube.com/watch?v=a01QQZyl-_I,49df3efc0252a96fdb53a88c78e9761063f70c0991b288fc7663dff221e78b98,Queen and David Bowie - Under Pressure (Official Video)
 32,Mi gran noche,Raphael,1967,https://www.youtube.com/watch?v=P79NZJBjxgM,994c7191394bfb31b5b0d34789fd8ebbbf807faacba30e858dbe2a0e5a887c3e,Mi gran noche
 31,Bailando - Spanish Version,Enrique Iglesias - Descemer Bueno - Gente De Zona,2014,https://www.youtube.com/watch?v=OXMvuc54CzI,d3da22afd790d699db801a9627cc16a8bd13a36a8bc50d70acc75eab4de89cca,Bailando (Spanish Version)
 30,It's a Heartache,Bonnie Tyler,2006,https://www.youtube.com/watch?v=hoHex_IP4hc,71fb5301f0287fe16a98bf9ff9bde8d793ed41f8f2dbd2fd8af1a1b128d51e83,It's a Heartache

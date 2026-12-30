@@ -110,6 +110,7 @@ pub fn check_set(filename: &str, folder: &str) -> bool {
 pub struct Checker {
     api_key: String,
     pub client: reqwest::Client,
+    search_timestamps: tokio::sync::Mutex<std::collections::VecDeque<std::time::Instant>>,
 }
 impl Checker {
     pub fn new() -> Self {
@@ -118,7 +119,92 @@ impl Checker {
         Self {
             api_key,
             client: reqwest::Client::new(),
+            search_timestamps: tokio::sync::Mutex::new(std::collections::VecDeque::new()),
         }
+    }
+
+    async fn wait_for_search_slot(&self) {
+        const MAX_SEARCHES_PER_WINDOW: usize = 100;
+        const WINDOW: std::time::Duration = std::time::Duration::from_secs(60);
+
+        let mut timestamps = self.search_timestamps.lock().await;
+        let now = std::time::Instant::now();
+        while timestamps
+            .front()
+            .is_some_and(|&t| now.saturating_duration_since(t) >= WINDOW)
+        {
+            timestamps.pop_front();
+        }
+
+        if timestamps.len() >= MAX_SEARCHES_PER_WINDOW {
+            if let Some(&oldest) = timestamps.front() {
+                let wait = WINDOW.saturating_sub(now.saturating_duration_since(oldest));
+                if !wait.is_zero() {
+                    log::info!(
+                        "Reached {MAX_SEARCHES_PER_WINDOW} searches/min limit, waiting {:.1}s for next slot...",
+                        wait.as_secs_f32()
+                    );
+                    tokio::time::sleep(wait).await;
+                }
+            }
+            let after = std::time::Instant::now();
+            while timestamps
+                .front()
+                .is_some_and(|&t| after.saturating_duration_since(t) >= WINDOW)
+            {
+                timestamps.pop_front();
+            }
+        }
+
+        timestamps.push_back(std::time::Instant::now());
+    }
+
+    fn redact_api_key(&self, err: impl std::fmt::Display) -> String {
+        let msg = err.to_string();
+        if self.api_key.is_empty() {
+            msg
+        } else {
+            msg.replace(&self.api_key, "[REDACTED]")
+        }
+    }
+
+    fn format_api_error(&self, status: reqwest::StatusCode, body: &str) -> String {
+        let redacted = self.redact_api_key(body);
+        if let Ok(json) = serde_json::from_str::<serde_json::Value>(&redacted) {
+            if let Some(err) = json.get("error") {
+                let message = err
+                    .get("message")
+                    .and_then(|v| v.as_str())
+                    .unwrap_or("Unknown API error");
+
+                let meta = err
+                    .get("details")
+                    .and_then(|v| v.as_array())
+                    .and_then(|details| details.iter().find_map(|d| d.get("metadata")));
+
+                if let Some(limit) = meta
+                    .and_then(|m| m.get("quota_limit"))
+                    .and_then(|v| v.as_str())
+                {
+                    let value = meta
+                        .and_then(|m| m.get("quota_limit_value"))
+                        .and_then(|v| v.as_str())
+                        .unwrap_or("?");
+                    return match limit {
+                        "defaultSearchListPerDayPerProject" => {
+                            "Daily YouTube search limit reached.".to_string()
+                        }
+                        "defaultSearchListPerMinutePerProject" => format!(
+                            "YouTube search rate limit reached ({value}/min). Slow down and retry."
+                        ),
+                        _ => format!("YouTube API limit reached ({limit}: {value})."),
+                    };
+                }
+
+                return format!("YouTube API error ({status}): {message}");
+            }
+        }
+        format!("YouTube API error ({status}): {redacted}")
     }
 
     pub async fn check_availability(
@@ -131,12 +217,20 @@ impl Checker {
             "https://www.googleapis.com/youtube/v3/videos?part=contentDetails,status&id={}&key={}",
             ids_param, self.api_key
         );
-        let resp = self.client.get(&url).send().await?;
+        let resp = self
+            .client
+            .get(&url)
+            .send()
+            .await
+            .map_err(|e| self.redact_api_key(e))?;
         let status = resp.status();
-        let body = resp.text().await?;
+        let body = resp.text().await.map_err(|e| self.redact_api_key(e))?;
 
         debug!("HTTP status: {status}");
         debug!("Body: {body}");
+        if !status.is_success() {
+            return Err(self.format_api_error(status, &body).into());
+        }
         let response: VideoResponse = serde_json::from_str(&body)?;
         let mut videos: std::collections::HashMap<String, bool> = response
             .items
@@ -173,7 +267,10 @@ impl Checker {
         }
         Ok(videos)
     }
-    pub async fn update_song_url(&self, song: &mut Song) -> Result<bool, reqwest::Error> {
+    pub async fn update_song_url(
+        &self,
+        song: &mut Song,
+    ) -> Result<bool, Box<dyn std::error::Error>> {
         let query = format!("{} - {}", song.artist, song.title);
 
         let url = match reqwest::Url::parse_with_params(
@@ -190,14 +287,20 @@ impl Checker {
             Err(_) => return Ok(false),
         };
 
-        let resp: SearchResponse = self
+        self.wait_for_search_slot().await;
+
+        let resp = self
             .client
             .get(url)
             .send()
-            .await?
-            .error_for_status()?
-            .json()
-            .await?;
+            .await
+            .map_err(|e| self.redact_api_key(e))?;
+        let status = resp.status();
+        let body = resp.text().await.map_err(|e| self.redact_api_key(e))?;
+        if !status.is_success() {
+            return Err(self.format_api_error(status, &body).into());
+        }
+        let resp: SearchResponse = serde_json::from_str(&body)?;
 
         let Some(first) = resp.items.first() else {
             return Ok(false);
@@ -246,14 +349,18 @@ impl Checker {
                 ],
             )?;
 
-            let resp: VideoResponse = self
+            let resp = self
                 .client
                 .get(url)
                 .send()
-                .await?
-                .error_for_status()?
-                .json()
-                .await?;
+                .await
+                .map_err(|e| self.redact_api_key(e))?;
+            let status = resp.status();
+            let body = resp.text().await.map_err(|e| self.redact_api_key(e))?;
+            if !status.is_success() {
+                return Err(self.format_api_error(status, &body).into());
+            }
+            let resp: VideoResponse = serde_json::from_str(&body)?;
             let returned_ids: std::collections::HashSet<String> =
                 resp.items.iter().map(|item| item.id.clone()).collect();
 

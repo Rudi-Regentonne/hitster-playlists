@@ -13,7 +13,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 297,Baba O'Riley,The Who,1971,https://www.youtube.com/watch?v=rIbMbXjbW98,b590e68a0db9d64dab611e1a7f2ade0e00c79bcd0f247866d1bee1fb126f7016,Baba O'Riley
 296,Rockstar,Nickelback,2005,https://www.youtube.com/watch?v=jgM60nige4Q,2073faf5b1389bf9d819311ced3a0185867c73bfd996368703327132efff8a53,Rockstar
 295,Like a Rolling Stone,Bob Dylan,1965,https://www.youtube.com/watch?v=ZAigkYd0ipE,7d5ed7d1bbea26934b9f181e2f8b07ceee978f45f4a96ba618db1e639ef7df0b,Like a Rolling Stone
-294,An Irish Pub Song,The Rumjacks,2010,https://www.youtube.com/watch?v=cyyYYhm2yzQ,aef5608e4e87a3548feb4445c3c9659b9131f201cfa90397ea38deb451c3fd14,An Irish Pub Song
+294,An Irish Pub Song,The Rumjacks,2010,https://www.youtube.com/watch?v=tDTQQWSmo8s,f2da40a588bad03a5e96d436ba7a901ae645a4cef70c65e18c3cd2a22cfaea4c,The Rumjacks - An Irish Pub Song (Official Music Video)
 293,Sex on Fire,Kings of Leon,2008,https://www.youtube.com/watch?v=EOjm4SEDMu8,2ae50462d68d7e37f7d6d27efe492ab13946366da0a6a43ce37557450dee626b,Sex on Fire
 292,Deutschland,Rammstein,2019,https://www.youtube.com/watch?v=vGtaDvhSxaI,a7912a34b5405bc988bafdc066a0aaee7661a90aff82c5618af24c13b2a50f31,Deutschland
 291,Mistica,Vasco Brondi - Le Luci Della Centrale Elettrica,2018,https://www.youtube.com/watch?v=xXPfFJwmp-g,bfc8edc2a26e32c21b0ac1b4f5b7e051bf94a9cf4fe4f8d38d9b786c553e029c,Mistica
@@ -76,7 +76,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 234,Distances,Novembre,2001,https://www.youtube.com/watch?v=TGyVIeZ5HQc,9559046d765b16c1c16817f7d83dc13d5044e2a1e55b09df414b942f21bef1e9,Distances
 233,Lamette,Donatella Rettore,1982,https://www.youtube.com/watch?v=mcwGE9H_H6o,4485042e508ddc2967037ad46a19e8c3443095c30cea3a897eab24920755ec8b,Lamette
 232,Naive,The Kooks,2006,https://www.youtube.com/watch?v=mjaDHD1E8Bs,92facd023b27ca3d3b5b3b71e02e695f2e3985c3a817c94853a5380519a6b6ad,Naive
-231,Meravigliosa creatura,Gianna Nannini,1995,https://www.youtube.com/watch?v=jWiZxFnVy-w,77176495149d1d3f13334369e8c18b674bd1ea97bb810c112333090f136c774e,Meravigliosa creatura
+231,Meravigliosa creatura,Gianna Nannini,1995,https://www.youtube.com/watch?v=_XAJNSyUWkE,4b218cb9b7e0f02f4f1f08398eb8c4fa1ebc1f6e9ea72a7aedbb156965d9fd0d,Gianna Nannini -  Meravigliosa creatura
 230,A Hard Day's Night - Remastered 2015,The Beatles,2000,https://www.youtube.com/watch?v=AMSiHdrHl0g,b3c665126cb1a13bd876816d4e73429c70a0c807a8c50403383d91d165d14df4,A Hard Day's Night (Remastered 2015)
 229,Breezeblocks,alt-J,2012,https://www.youtube.com/watch?v=tGC9sHq1BwQ,1c0198514bd7bb8ab0033ee29ba01d3b131a849fcde05f39a4df33a2a31ee882,Breezeblocks
 228,Paranoid (2012 Remaster),Black Sabbath,1970,https://www.youtube.com/watch?v=WfmXJuurKH8,fd7d6cc8652ee4896527536c0867ec71462c9e71cfd9cb4d2d8d0f68270be16d,Paranoid (2012 Remaster)
@@ -143,10 +143,10 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 167,Icky Thump,The White Stripes,2007,https://www.youtube.com/watch?v=z8UKyfeCKQQ,cb1fb553f786e7ad83ba32dcebc5c7479cb1257b951376b6b147aa64b812e6b5,Icky Thump
 166,Bad Moon Rising,Creedence Clearwater Revival,1969,https://www.youtube.com/watch?v=SuRCxakQt-c,a9028e161a03e041d70e62b699aa1ba2b4e8ff92fa69d5242056d234af0159ce,Bad Moon Rising
 165,Bad Medicine,Bon Jovi,1988,https://www.youtube.com/watch?v=AfI1QznxY5c,b2779df2483dd238006b245b642a4198b5232db3bebd5621203aff4686420e07,Bad Medicine
-164,I Want To Break Free,Queen,2018,https://www.youtube.com/watch?v=wIqa9uVnXCQ,6f385ad4aab085ec4742985fff373f19bf1dd113a43b10e8a279a0cdba0b16dd,I Want To Break Free
+164,I Want To Break Free,Queen,2018,https://www.youtube.com/watch?v=f4Mc-NYPHaQ,f4d96a57cd75411499f81549d3b06365eb2b2ada59a88a27781359de1834433e,Queen - I Want To Break Free (Official Video)
 163,Paradise City,Guns N' Roses,1987,https://www.youtube.com/watch?v=WJUInYShJYo,ecaa0fa94a1970a0315a84ce09500fbd50f3abd5fb240047add086647e2011c4,Paradise City
 162,"Another Brick In The Wall, Pt. 2 - 2011 Remastered Version",Pink Floyd,1979,https://www.youtube.com/watch?v=Ey8gm1W-e1Y,2ec40dbb918ebbbdb135a9566746d89447d38250bfebf6d7b141827aa25bacfc,"Another Brick in the Wall, Pt. 2"
-161,Bohemian Rhapsody - Remastered 2011,Queen,1975,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+161,Bohemian Rhapsody - Remastered 2011,Queen,1975,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 160,Smoke on the Water,Deep Purple,1990,https://www.youtube.com/watch?v=25mzoZbkIPE,ca71a40e9d01b3fe9055bd6229c57b58becb5194c3804133d7daff37cbda527e,Smoke On The Water (1971 Recording)
 159,La Grange,ZZ Top,2022,https://www.youtube.com/watch?v=utPfSzJMJWU,3acbce2067e7aa2920ea1ddac8213197768dbc60896ad0d9bb58cb3628028c65,La Grange
 158,Man in the Box,Alice In Chains,1990,https://www.youtube.com/watch?v=H1i5HaQV9ck,231b3a0d558e32eb6c51334210c7340fd73ce414b0bbdaae6c7c1e2b0765b908,Man in the Box
@@ -223,7 +223,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 87,The Beautiful People,Marilyn Manson,1996,https://www.youtube.com/watch?v=aFIwUqEiEnw,e667f0cf10fa04df0b316d7f04f11e66d5e9f84a3331ba84e31746dd0d61654d,The Beautiful People
 86,Coming Undone,Korn,2005,https://www.youtube.com/watch?v=Qf1FHLjoRRc,276a8978a55f67f80852f9c22d19d041f34032f0a3ef510e2d5210537c4f6d74,Coming Undone
 85,Amsterdam,Nothing But Thieves,2017,https://www.youtube.com/watch?v=R3MuRY7LAg8,ad0763a8a42e890e456c40c691b05855bb002604dffabfd1c6405ac4107267e0,Amsterdam
-84,Bello e impossibile,Gianna Nannini,1986,https://www.youtube.com/watch?v=jpZHGYrxj9A,7e9b231c117c569a7f5b88978fb8d46fdd7a40fc405965d12ec319b36fb60332,Bello e impossibile
+84,Bello e impossibile,Gianna Nannini,1986,https://www.youtube.com/watch?v=xoco58gF8h0,70f9a77b8d334707d90c3b9f0f64fecb8d3ee698dec173bca946b55821096264,Gianna Nannini - Bello e impossibile
 83,Gee,The Crows,1952,https://www.youtube.com/watch?v=y0eQyVaiBDA,6f8e61fc76603fbf2bc3c51c83f3d4182dad0c3a886e3325742db3be9c5e3709,1954 HITS ARCHIVE: Gee - The Crows
 82,Somewhere I Belong,Linkin Park,2003,https://www.youtube.com/watch?v=-YQ8IbVIwPM,bbab100272dd5ef39e3fc571a5edb77dee4601f7842dc51d86681275b3cdd882,Somewhere I Belong
 81,Confusione,Lucio Battisti,1972,https://www.youtube.com/watch?v=VGOtvPkJuQ4,73cd78e8386695d22dffec8e2249158e495db8c710e5e0022b77eb33be9739eb,Confusione

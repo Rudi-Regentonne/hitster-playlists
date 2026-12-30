@@ -7,7 +7,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 303,Nú liggur vel á mér,Ingibjörg Smith,1991,https://www.youtube.com/watch?v=NVbUUqbgmn4,9219068f76ecb3d70e85faee749a24fee90b2dbab09cc351d914b0ff3ded4d24,Nú liggur vel á mér
 302,Slappaðu af,Flowers,1990,https://www.youtube.com/watch?v=EenGnKQfUGQ,0808cac2b25032faf1930879c4e08582dcadf4e15f429d6164866dbc9966d89d,Slappaðu af
 301,Aquaman (feat. Salsakommúnan),ClubDub - Ra:tio - Salsakommúnan,2019,https://www.youtube.com/watch?v=ec6Uk0AXbyI,c48c39470e7563a5621e74bfc44519a09d51db4359bf42aa7d118d462ea16727,Aquaman
-300,Ó Reykjavík,Vonbrigði,1982,https://www.youtube.com/watch?v=4x_GRYD61pc,6b121ba115821698399e8d8e71cc46bdca923d20ebcc1837d96d96618218fbcd,Ó Reykjavík
+300,Ó Reykjavík,Vonbrigði,1982,https://www.youtube.com/watch?v=Bi_G3wXdwV4,5536f591f56e098ced099941271f62654cba59055128d4333749fd34a162bfd5,Rokk i Reykjavik 1 - Ó Reykjavík Vonbrigði
 299,Murr Murr,Mugison,2004,https://www.youtube.com/watch?v=MlZVVFK84bQ,3615f27186fd1003834778ef2257db9f4260ae9b1ad4813937727bdf97df2701,Murr Murr
 298,Dagar og nætur,Ragnhildur Gísladóttir - Björgvin Halldórsson,1980,https://www.youtube.com/watch?v=Y6lR5YGTdus,4e6304fbc4eddac5ea57089069b95cf8409ef394c2145ae24ac20aeb3805e086,Dagar og nætur
 297,Minning um mann,Logar,1977,https://www.youtube.com/watch?v=CdlnhQuX-C0,e4bf268953fca2d6b67a36abac6144f99c5a60158fdbd410cd9969f8b9c11f8f,Minning um mann
@@ -50,7 +50,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 260,"Yaketty yak, smacketty smack",Change,1974,https://www.youtube.com/watch?v=EN1yVQ3OwfY,9bdf11747f27fae87fec8b895d7f4e5d6202c614c1318cddf905f85246e79ada,"Yaketty yak, smacketty smack"
 259,Thank You,Dikta,2009,https://www.youtube.com/watch?v=8TDsDjaZI-o,81961c918d0ffd8626b85dc512f0508bf3a71cef496f53149b4bf7e891563d51,Thank You (Radio Edit)
 258,Einn dans við mig,Hemmi Gunn,1984,https://www.youtube.com/watch?v=rTtXQtmLCPc,b06357e3ba091368fdb2d3e781e3afc1f9980cff3a3970ae84ebb2e177c8c60f,Einn dans við mig
-257,Manstu Ekki Eftir Mér? - Remix,SZK,2018,https://www.youtube.com/watch?v=7M-bFfOEqU8,843539d68769d3a5fc3784fe4df35242d1db4b627decf318aff09b4f5ebac101,Manstu Ekki Eftir Mér? (Remix)
+257,Manstu Ekki Eftir Mér? - Remix,SZK,2018,https://www.youtube.com/watch?v=WKKwIfl4B0s,002f1811d9febffaff1e445420d6098305167bf30f86b9794548ff2b657d4a0c,Manstu Ekki Eftir Mér? (Remix)
 256,Opnaðu augun þín,Kolrassa krókríðandi,1996,https://www.youtube.com/watch?v=6w2KmEvf0sk,b42b2b9fa9b8bbe3ac3955b8fd9a43ab75424b3f545e6a3be3a4904cef8af75b,Opnaðu augun þín
 255,Regndropar falla (við hvert fet),Engilbert Jensen,1990,https://www.youtube.com/watch?v=YltX47uT5xk,2f5c354cc79aeb67d6ebccd3182e32f86ebc67e99e9299240b973a7d1c3fcff8,Regndropar falla (við hvert fet)
 254,Lúser,Unnsteinn,2021,https://www.youtube.com/watch?v=pOAwgZi8iT4,6ac91857a5e136a9f96a691f1f6e89c182efbf10b3ce75f69e35fec8907b091c,Lúser
@@ -137,7 +137,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 173,Brúðkaupsvísur,Þursaflokkurinn,1979,https://www.youtube.com/watch?v=zQ0RnSZwSC8,429c3dfdc852a1c68ed28fabb65572e4da77022b822da868ffc31aa43d5072e7,Brúðkaupsvísur
 172,Mýrdalssandur,Bubbi Morthens - Rúnar Júlíusson,1991,https://www.youtube.com/watch?v=2eFCVxpYHmU,3b6b3782a28424651d6e81e8d4688b4d12129343d8da0364bd9ea172ad9af37e,Mýrdalssandur
 171,Yfirgefinn,Valdimar,2010,https://www.youtube.com/watch?v=XxM4Nhj9ycM,95f5986d92dcf42e0462c79fb79c98650a2e8ad14410b3ac286f165843dd062e,Yfirgefinn
-170,Ain't Got Nobody,Sísí Ey,2013,https://www.youtube.com/watch?v=wIyNczJ71ac,9b0ce35348f7f8e14a8f6287864ba2e0aeef5fcd2f9f1f460eefad6b7dee7949,Ain't Got Nobody (Original Mix)
+170,Ain't Got Nobody,Sísí Ey,2013,https://www.youtube.com/watch?v=nhVaV5eThV4,c7dc7e7a19b328465adc481841da1bfd5b1f161b354d02ccfbf0868237443e63,Sísý Ey - Ain&#39;t Got Nobody
 169,Á þig,Á Móti Sól,2005,https://www.youtube.com/watch?v=M__mZVxT7Js,16cf245af09d79e628bbccefa42e8ed6133d9be5b27769aa82ce21639440bda6,Á þig
 168,Þjóðvegur 66,KK,1992,https://www.youtube.com/watch?v=7_7CB5YHN3M,1547e51b2e0e1db36a61f961ade533b543e257c069cb5af904ada77e74ce2d51,Þjóðvegur 66
 167,Kvaðning,Skálmöld,2011,https://www.youtube.com/watch?v=5fH3Cy1CXBg,b8c16a18b67b2f0762ef6595665aa0c4b7a2288b8dad26377003c24237a548f3,Kvadning
@@ -222,7 +222,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 88,Grenja,Salka Sól - Baggalútur,2017,https://www.youtube.com/watch?v=kpYVApe3S7s,35747a83ac84d18d250dedbfda3f051a2b6ceea755fb5531ba55dcd554d2783f,Grenja
 87,Friður,Soldogg,1997,https://www.youtube.com/watch?v=-TYQMw97UyE,05c45d0e0e0cb9b8f7965f5999b26f3608fbcea88b5bd15576620be06db908ed,Friður
 86,Inní mér syngur vitleysingur,Sigur Rós,2008,https://www.youtube.com/watch?v=tF1DyBMb65g,81da5511b38e2d9437b49dc35dcbaa388958dbc18fad88ffa995306147e4cb81,Inní mér syngur vitleysingur
-85,Chuggedda (feat. Bergur Leó),Aron Can - Bergur Leó,2018,https://www.youtube.com/watch?v=QPsJvXagdrA,1215bd6f392364acda7fd9086e4096034a10d664eae7dea5744ecd2a53a4f212,Chuggedda
+85,Chuggedda (feat. Bergur Leó),Aron Can - Bergur Leó,2018,https://www.youtube.com/watch?v=o0pRhEoZE5s,89c0c6f2a83b5f1c363597edf1d53ab2ac9b7cd0665fd3ae432153fa20dddc36,Chuggedda
 84,Great wall of China,Rikshaw,2003,https://www.youtube.com/watch?v=w9NRk7h9oUI,c25753b6e1354242f43d9ba1f06b17c686665493d7bacc968624225fa0360b08,Great wall of China
 83,Ég vild' ég væri,Svavar Lárusson,2005,https://www.youtube.com/watch?v=8aEEXrxBhW4,424b0281ac3ece2b863ef1433ed3f076a5bf9bb84e8eed1786200c8bc915b85a,Ég vild' ég væri
 82,Hips Again,Bloodgroup,2007,https://www.youtube.com/watch?v=lFNth4LNFog,c64ef543dcc00484c5fd2149360f54cba99a0ae2f4ef12376c1af0a2b4c3cc5f,Hips Again

@@ -3,7 +3,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 307,Brown Eyed Girl,Van Morrison,1967,https://www.youtube.com/watch?v=nEQmbFWnQeE,20dc34e4f8622f6a7485346a34e4c019aab9bb5496822a8ebdc54154999ddc1f,Brown Eyed Girl
 306,Rør ved mig,Lecia & Lucienne,1998,https://www.youtube.com/watch?v=DfgBf-sGmtg,23db6754a3cddbfad98759bcd6eb13889419c7090c2325ad1e8c9d1055f61d91,Rør ved mig
 305,Vi skal gå hånd i hånd,Keld Heick,2020,https://www.youtube.com/watch?v=PMFhdnksV-4,c3f033f1d6ad88f1c8fad0efecac07358cd50b46ddb9520c78c7760d795f37cc,Keld Heick - 1968 - Vi Skal Gå Hånd I Hånd
-304,Smuk Og Dejlig,Shit & Chalou,1976,https://www.youtube.com/watch?v=oAdF9f5c3UI,b2e1dd3598215fce6e16201d218978236ca6a6f1da5f4f5a0f930ba6e4d4c3ea,Smuk Og Dejlig
+304,Smuk Og Dejlig,Shit & Chalou,1976,https://www.youtube.com/watch?v=rVTxMDRYgWo,610e483b00d9eedfddc5be108430d79a07cba26dbc2ddbe1d893ad149254289b,Shit &amp; Chalou - Smuk og dejlig (Remastered) [Officiel audiovideo]
 303,At Last,Etta James,1960,https://www.youtube.com/watch?v=1qJU8G7gR_g,edb6d09c8be8386e740c96fcc7bf0ff7238e875d536d9a8c3378cd9b4657c70d,At Last
 302,(I Can't Get No) Satisfaction - Mono Version,The Rolling Stones,1965,https://www.youtube.com/watch?v=-dPEISUxAZo,05c45fd6c95f40e7734d6161d8214e4439dfedcc5f0535fb9daef5fb214a43f9,(I Can't Get No) Satisfaction (Mono)
 301,I Wanna Be Dancing,Drew Sycamore,2021,https://www.youtube.com/watch?v=eBratwT0iRA,44db5ed132f09c84147c9453bf835b89393eff8ee687947ce4c19351dd22693a,I Wanna Be Dancing
@@ -132,7 +132,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 178,All The Small Things,blink-182,1999,https://www.youtube.com/watch?v=5_PBNZXlzp0,4e6795f1bf7d5bff4d257346d2a06dea13ae9abd76ad80efc2f3ff075a15c684,All The Small Things
 177,First Class,Jack Harlow,2022,https://www.youtube.com/watch?v=pn8psTdqrY0,8529c0aa1d15065d5473c740085de045504fafe0e5bfe42bd7ea9e8e49b559f2,First Class
 176,I Shot The Sheriff,Eric Clapton,1974,https://www.youtube.com/watch?v=2648J923Q6w,ffa8bff5de48fe9719021c69d385bee92cc9a8f573fa5a68377df98fb6ea1535,I Shot The Sheriff
-175,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=bSnlKl_PoQU,6da751919f9603ea5d2a3c3bf828588f754f6b2b899b0768896116f510a1c0c9,Bohemian Rhapsody (Remastered 2011)
+175,Bohemian Rhapsody,Queen,2018,https://www.youtube.com/watch?v=fJ9rUzIMcZQ,a15c12b03362dae946aa3a8734db4f33e4f60324f190f3b772786a76f8af9ae1,Queen – Bohemian Rhapsody (Official Video Remastered)
 174,Stereo Hearts (feat. Adam Levine),Gym Class Heroes - Adam Levine,2011,https://www.youtube.com/watch?v=SiRJw4f_ufc,ae47f4b45e9a5c414328962977c48fe172be446e4f9c665ab57cf306fa96b802,Stereo Hearts (feat. Adam Levine)
 173,Jeg ved det godt,Rugsted & Kreutzfeldt,1979,https://www.youtube.com/watch?v=mXHluOZa2nw,e145643ae8edc8333ef9221619e2697e552f871c9ad0bae501c554b5026a5b98,Jeg ved det godt
 172,"Rhythm Is A Dancer - 7"" Edit",SNAP!,1992,https://www.youtube.com/watch?v=P-IHYOpI3gc,d4788fa251ee7ec2fdd687a4752d25739ef38247f72d696b3558cdd6960dda01,"Rhythm Is a Dancer (7"" Edit)"
@@ -282,7 +282,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 28,Don't You (Forget About Me),Simple Minds,1985,https://www.youtube.com/watch?v=AIHXX0UIW_M,203e4521289c95a8f3859b6f776c15099f0532efd1f15937d5c70509e2fc9187,Don't You (Forget About Me)
 27,Sweet but Psycho,Ava Max,2018,https://www.youtube.com/watch?v=ttznokjeSnw,dd17b0d5a68dae42c9e5a59e742a1a9565a73d6dd4fbc9f6957623059ed9b085,Sweet but Psycho
 26,I'll Be Missing You (feat. Faith Evans & 112) - 2014 Remaster,Diddy - 112 - Faith Evans,1997,https://www.youtube.com/watch?v=1S5xRPZBMy0,75efe448b85ee2a6d4568a186fb03a1ff3b1768d1c62839e9fd7b7b803309283,I'll Be Missing You (feat. Faith Evans & 112) (2014 Remaster)
-25,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=_Jl-QpJNKiQ,f2a271fb9947bd0bd551cdf9399c81c6a260db4d4b78dc7ae7861786dfc5fbe5,Coco Jamboo
+25,Coco Jamboo,Mr. President,1996,https://www.youtube.com/watch?v=EScLmWJs82I,a62edd2eccff53a503bf63d4a63320958334299843d3187162c6b1585df52534,Mr.President - Coco Jamboo (1996) [Official Video]
 24,Wake Me Up,Avicii,2013,https://www.youtube.com/watch?v=2NiyrtYegso,7192ca9a494082ac2913476c6cef61bc2d1c9d34dc364e56dbd3a3d99ba19719,Wake Me Up
 23,Mandalay - Dansk version; 2005 - Remaster,Four Jacks,2005,https://www.youtube.com/watch?v=s4TYxwhOpIE,a7c02dfba327b5d07daa61fc6a192b61442e88ee2535a39efed6387bf551a7bd,Mandalay (Dansk Version) (2005 - Remaster)
 22,King,Olly Alexander (Years & Years),2015,https://www.youtube.com/watch?v=_3M9w7WwyXU,4b9a05aefe07015cc32d669d90ae0bacd79eedbbdf87c56f5b0f7f6240943794,King

@@ -89,7 +89,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 88,Zwei Senoritas,Sigrid & Marina,2010,https://www.youtube.com/watch?v=HpLdd4QvOKc,b80f0b78be8b777b06ecc7cb079ee19edff359bf0f1ae547df4b6d17abe3cd4a,Sigrid und Marina - 2 Senoritas
 89,Ich vermiss' Dich... (wie die Hölle),Zlatko,2000,https://www.youtube.com/watch?v=_BLfvl2jGDc,bf99840886bf30853747124faeda0cfdd724c40826603fe74badbf1980fced9d,Zlatko - Ich vermiss dich ... (..wie die Hölle)
 90,Du schaffst das schon,KLUBBB3,2016,https://www.youtube.com/watch?v=wCDsm_dt1cI,c80c4a45def22f0ce0e1b5d9b888bf430254cea75eac282741cc79895e0d62f3,KLUBBB3 - Du schaffst das schon (Offizielles Video)
-91,Tanze mit mir in den Morgen,Gerhard Wendland,1961,https://www.youtube.com/watch?v=T1fXqPXBs-4,f4210410a851a5243a843e5183c2b08d26d773335ceab0613f3ed3d7285d2edb,Tanze mit mir in den Morgen (Mitternachts-Tango)
+91,Tanze mit mir in den Morgen,Gerhard Wendland,1961,https://www.youtube.com/watch?v=u_FD2otXjiY,652186e37c2c2d8ad8ccb76c369fc756aed897b5f9639ac654d048be4c68b09a,Gerhard Wendland - Tanze mit mir in den Morgen 1975 (1961)
 92,Lass mi bei Dir sein,Atlantis,1987,https://www.youtube.com/watch?v=dQh8Vej7b7M,f0d94b12325708aa4f8547c7a2b83a97cdf75e5e07139ad8805de9d016a14221,Lass mi bei Dir sein
 93,Rote Lippen Soll Man Küssen,Cliff Richard,1963,https://www.youtube.com/watch?v=-MWgcVRJwsY,48b45dd3799b48e143f822f6a7f17aaafa1882abe06ac2b20995c2ccddfa9bba,Rote Lippen Soll Man Küssen - Lucky Lips (1996 Remaster)
 94,Ich brauch ein bisschen Glück,Andy Borg,1994,https://www.youtube.com/watch?v=Qlp0c19zndM,a446be5197ddcf2c087c1e895a6ab4f9e2fa28a0a03b4fc6c151c301789be958,Ich brauch ein bisschen Glück
@@ -127,9 +127,9 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 126,Goethe war gut,Rudi Carrell,1978,https://www.youtube.com/watch?v=__pll7gNU0Q,6dd3bab564f35091a508e0c53da1fefec264053d2bc1b59f5b7be86b1a646fc5,Rudi Carrell - Goethe war gut
 127,Perfekte Welle,Juli,2004,https://www.youtube.com/watch?v=ad8ukI7Z-b8,f1946756d332d5c77370193be3666fef7d4e4245c1f5545d8afb97a45fcd2943,Juli - Perfekte Welle (Official Video)
 128,An Der Nordseeküste,Klaus & Klaus,1985,https://www.youtube.com/watch?v=U15ZCSkkU9A,4acc82161ecd79bc0eeac6c94a511ccc5a3faa09d7c6f533fb74bad71eef0694,An der Nordseeküste
-129,Die Schwarze Barbara,Heino,1975,https://www.youtube.com/watch?v=iWJuHOfwKWc,666057507ff77b4d8933eb9018cd7c8721ab1a3e74c6d8311bcfbcb0abce2619,Die schwarze Barbara
-130,Blau blüht der Enzian,Heino,1972,https://www.youtube.com/watch?v=HBGnU4Q5pRg,8183fed9dbac324af56b6664e1c243fe001c61f98f0dd9d390003c1096704821,Blau blüht der Enzian
-131,300 PS (... Auto),EAV (Erste Allgemeine Verunsicherung),1994,https://www.youtube.com/watch?v=F8xay6nzVsY,202a2b866186a20bdeaf6ef9dec7e4d2f2c477ee7bbce3e01b3dd4dcecf164d6,300 PS (Auto...)
+129,Die Schwarze Barbara,Heino,1975,https://www.youtube.com/watch?v=GFlmQyBHoRk,6de51321ef92c1dbdded546e60957dc4740527d113772baf8c4c3a58d44f4606,Heino - Die Schwarze Barbara
+130,Blau blüht der Enzian,Heino,1972,https://www.youtube.com/watch?v=yy-ujMo8bdM,094262a19514cc7638c6a7c0b66e90344251833a3f8aa15f7b7c2dbdb70a2b1b,Heino - Blau blüht der Enzian - 1992
+131,300 PS (... Auto),EAV (Erste Allgemeine Verunsicherung),1994,https://www.youtube.com/watch?v=xrmgVd-jUUM,da5a9d285b53f06c7a7d26f2089bf41ed2f56f6f39792c3fc9ef0eb4a153b092,EAV - 300PS
 132,"Hey Boss, ich brauch mehr Geld",Gunter Gabriel,1974,https://www.youtube.com/watch?v=YecsNemhULA,9b6d9ed26d860aabd0144b9c72d379e93812c0e5e2ad206b00037927c9060378,"Hey Boss, ich brauch mehr Geld"
 133,Ciao D'Amore,Klostertaler,1998,https://www.youtube.com/watch?v=XGQ_OlrmyCM,14e6cc9c946628d438728a9ea3cd69fb45d6a46c8863d61d9c3214fc21860ad4,Ciao D'Amore
 134,Solang wir lieben,Simone,2001,https://www.youtube.com/watch?v=N9EbMqcMvm8,81de7ba2f73160f154615f6f416d905670ce356d80ef4baab3c82cebe14c07eb,Solang wir lieben
@@ -161,7 +161,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 160,Blaue Lagune,"Anna-Carina Woitschack, Stefan Mross",2020,https://www.youtube.com/watch?v=yBlCBDLcixA,578a2a8c603d7d6ee1f7ba72ba8db8c94650cc2d64b266cb3d336b88a6eff79f,Anna-Carina Woitschack &amp; Stefan Mross - Blaue Lagune (Remix 2020) (Offizielles Video)
 161,Ohne Dich (schlaf' ich heut Nacht nicht ein),Münchner Freiheit,1985,https://www.youtube.com/watch?v=0fUsuQUUotA,f0a52bc0d97a2ea344e8edbdc2115a1e2719b024aa9d78e3e6ea2a7e1c9cd5b0,Ohne Dich (schlaf' ich heut Nacht nicht ein)
 162,Carbonara,Spliff,1982,https://www.youtube.com/watch?v=y52bQT5J8HA,c2b0ece56441fad0acb940445480f916a35d7c69965bde58bbd2a0203ab8f914,Carbonara (Album Version)
-163,"Der Wilde, Wilde Westen",Truck Stop,1980,https://www.youtube.com/watch?v=80DSyg01uUc,c0e29d963540bfaf6477e974497dc89dbbfb98ebc56da3f7a1adf5075a2e5360,"Der wilde, wilde Westen"
+163,"Der Wilde, Wilde Westen",Truck Stop,1980,https://www.youtube.com/watch?v=5Uz04WxoNdM,cf21e73c3d77480e13b68907209060fb14d90771fad5cda2440ab5b8634edda4,Truck Stop - Der wilde wilde Westen (offizielles Video)
 164,Hello Again,Howard Carpendale,1984,https://www.youtube.com/watch?v=2-EzIZErBCY,375e09b3af25534119cdea4098c934c0342bc70446909f0479e2dc5d7e16fbdb,Hello Again
 165,Starke Gefühle,Juliane Werding,1988,https://www.youtube.com/watch?v=KSCk00ygOwY,d65dcfeec4ca2f58483bcd49ffa35a705d5bc07d5d24668ecd2e6aa68f057339,Starke Gefühle
 166,Lieben heißt Leben,Bernd Clüver,1993,https://www.youtube.com/watch?v=CTYiDKX6uEg,478534dd45c67f3c2666db2e0161f5e579a25d4478b6b677dca768df732be61c,Lieben heißt Leben
@@ -291,8 +291,8 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 290,Herzbeben,Helene Fischer,2017,https://www.youtube.com/watch?v=8ySJJMu8ReY,43914f0dcebeae4204360be24669810a25940d249f49563daba611a7d0710c64,Herzbeben
 291,Ein bisschen Frieden,Nicole,1982,https://www.youtube.com/watch?v=x81TTWiPmZY,2faa0086ed735abe9996d2e2b7d5de988a16380d3d878e40ac243d525c08fdc1,Ein bisschen Frieden
 292,Was soll das,Herbert Grönemeyer,1988,https://www.youtube.com/watch?v=xJJIS64k_LY,e66073ede1bae309186de0b647f83779948cbdba9049d58e47f6890f292c2e2e,Herbert Grönemeyer - Was soll das (offizielles Musikvideo)
-293,Küss' die Hand schöne Frau,EAV (Erste Allgemeine Verunsicherung),1987,https://www.youtube.com/watch?v=s7PjsHS1Vtw,e8bb93e0975f19df1283a33a23665ad7f0f1b66c4945181a60b7b587f6285a2c,"Küss' die Hand, schöne Frau"
-294,Freundschaftsring,"Anna-Maria Zimmermann, Olaf Henning",2012,https://www.youtube.com/watch?v=-Uxw08NAiQ4,6f7eae0daf42d90ef238f481521c8608fca94da9877659c5ad825700b89b3b8c,Freundschaftsring
+293,Küss' die Hand schöne Frau,EAV (Erste Allgemeine Verunsicherung),1987,https://www.youtube.com/watch?v=iPRm_i497I8,19755d8c92a746ba1263431fa3be55dc23c4e51bd088abc45c08defeeb4c3c2a,Küss&#39; die Hand schöne Frau (Neuaufnahme 2005)
+294,Freundschaftsring,"Anna-Maria Zimmermann, Olaf Henning",2012,https://www.youtube.com/watch?v=0xSmczS95yk,f1c1bdd60136fa705a6258ba1baf60c6dc317b42048a414ed0bdc33de18ea22d,Anna-Maria Zimmermann &amp; Olaf Henning - Freundschaftsring (Party Mix)
 295,Sieben Tage,Die Flippers,1990,https://www.youtube.com/watch?v=UoQYb49mOl8,a5303ad7293d5b4e4f8cd26b4504e4fc546f24b879e005d3e8b5735be472810b,Sieben Tage
 296,Wieder Alles im Griff,Jürgen Drews,1999,https://www.youtube.com/watch?v=5G9IH2pOYUA,edcd250eabde57f1d5515014377d94ffe019819a8878f15e152b2597e7b3db30,Wieder alles im Griff (Version 2017)
 297,Heimweh,Plüsch,2007,https://www.youtube.com/watch?v=ZhZhRRg93aA,ef0b986728b073a11e5facea8d02f73d89ea37ea3eff5b02d75e129f40a6f553,Heimweh

@@ -13,7 +13,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 297,Beach Baby,First Class,2009,https://www.youtube.com/watch?v=14ipfUfqKoM,09837c4c76a34bc03c47f826aa6a194bd5a85aa0e9f92fc01cfa110333f9f147,Beach Baby
 296,TiK ToK,Kesha,2010,https://www.youtube.com/watch?v=RxUZLmN5RsY,7e7f033aaa51376312ccf9fa37c151cc2216a73f0a644bebda6208e692925771,TiK ToK
 295,Respect,Aretha Franklin,1967,https://www.youtube.com/watch?v=UWUHaUJfhSo,1b95bcd5dc20220514815b18a42b192073846d9e8fa1bab319d132550aece9d1,Respect
-294,Sun Is Shining,Axwell /\ Ingrosso - Axwell - Sebastian Ingrosso,2017,https://www.youtube.com/watch?v=7e-A7y9WesI,290cfeb948df0d56235ebf69eae24c5e06e43607a6636f1ede334ec2b5265d32,Sun Is Shining
+294,Sun Is Shining,Axwell /\ Ingrosso - Axwell - Sebastian Ingrosso,2017,https://www.youtube.com/watch?v=B4rQ_CA2Yy0,7ae2380d27cf4ba1212cec4562280e53836034319ecc7fbc176229a5d1111c71,Sun Is Shining
 293,Echte Vrienden,Jan Smit - Gerard Joling,2017,https://www.youtube.com/watch?v=zgI56gK8frA,385e4a9b33ad4f2e9f059f783489dba67d178c358a4c36e464cd493f49cb4d74,Echte Vrienden
 292,Solo Para Ti,Alvaro Soler - Topic,2022,https://www.youtube.com/watch?v=lPX_POCmlT0,04bc1d739fb7ebb0412623a6b073d432edf9ef13dade4b28d4296ee1a31ff228,Solo Para Ti
 291,good 4 u,Olivia Rodrigo,2021,https://www.youtube.com/watch?v=Bc9ijogGmtU,a9d0e975c9c129c4e09ed27fb0544351c98ced7b9ab09d294cd5d973d9839525,good 4 u
@@ -77,8 +77,8 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 233,The Boys Of Summer,Don Henley,1984,https://www.youtube.com/watch?v=bEaWaifQPJg,5f66d4b1c4d32bf21da74b8722cef15e2871aac684bb7a5d8a0f558a2ca4665d,The Boys Of Summer
 232,Raise Your Glass,P!nk,2010,https://www.youtube.com/watch?v=Ch_NfEOxzh4,09ce75da18585a1a8ac15b4cae2a5958dd536e39acbb7b018e4954f5c214dbcb,Raise Your Glass
 231,Everybody (Backstreet's Back) - Radio Edit,Backstreet Boys,1997,https://www.youtube.com/watch?v=J47YIH1XCGE,35ffe8f15df6d425f4f941484436e72988d56c9d4c0ed2c2a3a762e510ae0608,Everybody (Backstreet's Back) (Radio Edit)
-230,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=6fZ6cpPSKZM,9ee46b7373c2f1992df128ea24ffc7c98af039d6c385f6201eeb3b1c1ab35a7b,Think
-229,Amigo,Chef'Special,2017,https://www.youtube.com/watch?v=Mvf4nM2-UL0,c7015fe25257e02dff836a773a6c3de128c5670716f73bfcebe02c3633a13fd1,Amígo
+230,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=Vet6AHmq3_s,2bb07c8bf24f367a57a6b6d59b4d8584e34df0fb20f86f1f4a9199a65d802764,Aretha Franklin - Think (feat. The Blues Brothers) - 1080p Full HD
+229,Amigo,Chef'Special,2017,https://www.youtube.com/watch?v=LRP3ynhqKdc,79b62b1eb6434299c9ebbb7d3252f40e9f8a9acec8799f5bdf7c89d40087a76b,Chef&#39;Special - Amigo
 228,American Pie,Don McLean,1971,https://www.youtube.com/watch?v=iX_TFkut1PM,27b560454c0379b983618c7eb76c6eddf4aacde1bee0859d2595e7fed6799005,American Pie
 227,Israelites,Desmond Dekker & The Aces - Desmond Dekker - ACES,1968,https://www.youtube.com/watch?v=MQLAn1uk8jQ,94328a6d6e636bf4a39aec16f4080c73a4229004b26a5d3e0b3b0b92c507c5c2,Poor Me Israelites
 226,Express Yourself,Madonna,2009,https://www.youtube.com/watch?v=GHn43qXZPZc,1c1a8ac16c20cdc88b5666cbaa84a3f62cc525042d684a7ef47d90290683ad8a,Express Yourself
@@ -110,7 +110,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 200,It's Not Unusual,Tom Jones,1965,https://www.youtube.com/watch?v=k-HdGnzYdFQ,2c279b092eab1bceb498b6fad37ae8a09dce26afa234202ea918f07aa4b07704,It's Not Unusual
 199,Conga!,Miami Sound Machine,2006,https://www.youtube.com/watch?v=VVRHtUes7go,f8748ef0b9f94477d15a9d9eee071d185f4ea618f048b9d39c1a7229bc9e7673,Conga!
 198,Santa's Coming for Us,Sia,2017,https://www.youtube.com/watch?v=l8JSq9BJwM8,e4920141eb79b10517f5c4132f91770b40d33bfc2c533b4b5870dd0d1110ce6f,Santa's Coming for Us
-197,Kylie,Akcent,2006,https://www.youtube.com/watch?v=Kj0wBAtCN5o,85a84e5bca29792a162348b9f04bc0fd0ff3df6ee589d3a1de5c21ca2391b38a,Kylie (Radio Edit)
+197,Kylie,Akcent,2006,https://www.youtube.com/watch?v=wOem06X3uVo,151dc8e34f4ab14c4e002bca8aacffcf1d82db682e0f53ca5fbc3b690049c0af,Akcent - Kylie (Official Video)
 196,Shake It Off,Taylor Swift,2014,https://www.youtube.com/watch?v=sWMk8dwljFU,a4329c8e17464185d3f1e821a50bd4bef4b9148e17e36f5920226780c2bd15e5,Shake It Off
 195,El Mundo Bailando,Belle Perez,2006,https://www.youtube.com/watch?v=o4Vtw6aDZMI,745d6aec3ec3e2e69e72dd8f935e4b4389704aa7091ba6758fed82af3eb10186,El Mundo Bailando
 194,Mi Gente - Original Mix,J Balvin - Willy William,2017,https://www.youtube.com/watch?v=_Za1vy3yDUc,d3bfda161d04d00f63e199d3a06bd6a8eb27d5ad5b7d0ba8970c300ff0d38fed,Mi Gente
@@ -130,9 +130,9 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 180,Springen Nondeju,Snollebollekes,2017,https://www.youtube.com/watch?v=s38TBuLeFyI,80167a9f49fd2bf670f2ea85398efed9188c2b9181f92f216565fffd02315ef6,Springen Nondeju
 179,Fascination,Alphabeat,2008,https://www.youtube.com/watch?v=-6ehULak-VA,cc00872d23a5f890e7d94f7da475153cab4780a71edd319a81aaa22b6ff2df3b,Fascination
 178,Crying At the Discoteque,Alcatraz,2012,https://www.youtube.com/watch?v=a1fFwOXBxik,9778807f8c553fa42d0f447d0891d2607951f9cc95433c0ddd2812d1aebd15d5,Crying At the Discoteque
-177,Schultenbräu,Donnie - Chantal Janzen,2023,https://www.youtube.com/watch?v=_GAzbN0pbxs,0c44be75d4307171ddba5c45a748af26cc9420141045a5f06b7689c2b31491ad,Schultenbräu
+177,Schultenbräu,Donnie - Chantal Janzen,2023,https://www.youtube.com/watch?v=hrbJJ79LpOw,7a40696a6933f3e616e224352d06a185dc90765d48c4f2d7f2e61f761300c89b,"Donnie, Chantal Janzen - Schultenbräu (De Officiële Muziekvideo)"
 176,Disco Inferno,The Trammps,1976,https://www.youtube.com/watch?v=MCxMBmKG-SE,a9e2ec622b1460983951cbbe63c30bc44492a6582f28be78198e3624dc0ea26f,Disco Inferno
-175,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=aBT7CA1QpVw,921f56b59246584d84b83436e465beb3111e64a53657ef1522d75357311fe581,We Will Rock You (Remastered 2011)
+175,We Will Rock You - Remastered 2011,Queen,1977,https://www.youtube.com/watch?v=ipDEXJHEfTI,c9566277060837697a4cc9d7f40d9cc5a2ee3af4e9a79d16c5c6e8a5ead8f423,Queen - We Will Rock You (Official Video Remastered | 1978 Edit)
 174,La La La,Naughty Boy - Sam Smith,2013,https://www.youtube.com/watch?v=4dmT9D6Upzs,e903f3aaf593a2e02c0cdbeeb5d754c4d3fd0321e6dbf361a50a0aad9d05e942,La La La
 173,Go West - Original Version 1979,Village People,1979,https://www.youtube.com/watch?v=1wc-AQJ2MYo,268980edd9dbd4d3096cc296bf9e48c13d7fbb6d53647582e9ffdf87b4a19cad,Village People - Go West OFFICIAL Music Video 1979
 172,Everybody's Free (To Feel Good),Rozalla,2010,https://www.youtube.com/watch?v=gMKC5OfNJfs,46f2c0e25144dad964dd39e1825fab9675e93a8b4697d2e287a247b5943d83e8,Everybody's Free
@@ -144,7 +144,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 166,"Get Up I Feel Like Being Like A Sex Machine, Pts. 1 & 2",James Brown - The Original J.B.s,1995,https://www.youtube.com/watch?v=CBaqe4-RxrU,f0f00fa4682743cdd73e0a92171c8caf607f648468e9ef2c008a15094f3569d6,"Get Up I Feel Like Being Like A Sex Machine, Pts. 1 & 2"
 165,Dirty Cash (Money Talks) - Sold Out 7 Inch Mix,The Adventures Of Stevie V,1989,https://www.youtube.com/watch?v=BlaWhtHmUw4,7410785ac553d2d55a91270b9c362e18e6b10d39d134ac6b402e54b7065c5a9b,Dirty Cash (Money Talks) (Sold Out 7 Inch Mix)
 164,Sweet Freedom,Michael McDonald,1986,https://www.youtube.com/watch?v=yvXFGUWBMHY,693dd992e91b7ac8ca7e9170b8634c145a052a31229836bed1478b1133443016,Sweet Freedom
-163,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=xu1MLfCD5Mo,019b6539a7a930fc39c51451c250ed46dd18a09bcff09ddd96a88b017d8b70c0,Gimme Hope Jo'anna
+163,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=R-ZplG81oZg,ca8cf7452d9699c38e958594a5b154dd1fa5ae1fc0ecbaea1ce14797e887cfb3,Eddy Grant - Gimme Hope Jo Anna  1988
 162,This Ole House,Shakin' Stevens,1981,https://www.youtube.com/watch?v=i893TotpH0o,ab104caa93788a69b1eed5cdb49292501cd783a6caf640354bd9e26c7c000d8b,This Ole House
 161,Lovely Day,Bill Withers,1977,https://www.youtube.com/watch?v=QCgeitX5xg0,109ad4d9b6c70736d7362706abf5b600a101770b26fabc315dddd20319494c2c,Lovely Day
 160,Sweet Home Alabama,Lynyrd Skynyrd,1974,https://www.youtube.com/watch?v=iL-jC7XyLeo,979ec8aba71700374c6b790ae6d6e5010e88ddb911bf5e4053db57baf6f40668,Sweet Home Alabama

@@ -63,7 +63,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 247,Too Sweet,Hozier,2024,https://www.youtube.com/watch?v=IN-PeAZDi7g,40df40206cbdb6fe0616772837a839bf5a316633f6568a239df79a1d728715a7,Too Sweet
 246,Ruby,Kaiser Chiefs,2007,https://www.youtube.com/watch?v=Q2IeFx48Bas,f8b3fd7d0c1eb6a69fff3b9cedb8f6ff39cb0fc05ec197527df908faacffeca7,Ruby
 245,At The Hop,Danny & The Juniors,1983,https://www.youtube.com/watch?v=D5lc0-f04sk,81014fbc67528fcac08c3e0b2c42ce2d4f6525b312af6970fb71cddbe18ac913,At the Hop
-244,Satisfaction - Isak Original Extended,Benny Benassi - The Biz,2003,https://www.youtube.com/watch?v=PMXGXMZYhbg,eaae15b0230e79ed475b8fb478133b74740b0197e0c277f82a2837437cb6364b,"Satisfaction (Benny Benassi Presents the Biz, Isak Original Extended)"
+244,Satisfaction - Isak Original Extended,Benny Benassi - The Biz,2003,https://www.youtube.com/watch?v=Fwwj5nhYMfc,9466a84da0bd15813a6bf1cba0f6008b4810dd2c268fb57e1429c3a8339f8d1d,Satisfaction (Isak Extended Mix)
 243,Give It Up,KC & The Sunshine Band,1983,https://www.youtube.com/watch?v=sa7WNSGT_qU,4f988ef1231391ab8b808b2a29acbd3719a9fdf6d5079133aafdf36332c32b38,Give It Up
 242,I Kissed A Girl,Katy Perry,2008,https://www.youtube.com/watch?v=usvTbqTHwyw,bb480f2b954d9268db4dcb59624c0d6dbe46989719110f16058f84fcff50649f,I Kissed A Girl
 241,Weather With You,Crowded House,1991,https://www.youtube.com/watch?v=NZ3Ck43m_ZY,3e6fb445f70507b54f2ca4216e9fbdc4374ef22bd69cd5baaac8ea94b08d4c49,Weather With You
@@ -71,10 +71,10 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 239,We’re Going to Ibiza!,Vengaboys,1998,https://www.youtube.com/watch?v=NgjLXNVwUHE,7bca6e2ef864a0abb82e741eb9e22d37191f5a2775861c13289a44876258601c,We’re Going to Ibiza!
 238,I Can See Clearly Now - Edit,Johnny Nash,1972,https://www.youtube.com/watch?v=Qr2WF8dvjnY,46f1f028b4793eeffbc25a6a70b1eccb5e5b3181e9431ef64c94cba77324a181,I Can See Clearly Now (Edit)
 237,The Tide Is High,Blondie,1999,https://www.youtube.com/watch?v=BQU2SY_D31M,c27e25fcb786ec50265cd67f52be3474f3e212ffbd3c36c4934ca3655dbdbd4b,The Tide Is High
-236,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=3mWbRB3Y4R8,cc5e7d5ca987968e691d85854a00bf3fbe3a91003667f3ff5cbdb3dc04a8bbb4,Don't You Worry Child (Radio Edit)
+236,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=vRqbSgp8w38,884b34cb57ff8ef5902da40e0fc674d3104ee9904d5779be5403f1833a2cda1f,Don&#39;t You Worry Child (feat. John Martin) (Radio Edit)
 235,We Are Family - 1995 Remaster,Sister Sledge,1995,https://www.youtube.com/watch?v=FkoetZKf5Eo,682cf3c95897373b0aa22fe00020116e8493e011e9fe2fe2d64190b8fd2dd90b,We Are Family (1995 Remaster)
 234,Murder On The Dancefloor,Sophie Ellis-Bextor,2002,https://www.youtube.com/watch?v=3TyOz4zLMcw,e8026c3429439eaf8da83f131a51135fccd13b88070e571e7bd9e39916731f41,Murder on the Dancefloor
-233,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=bdf_ll68Z8o,75873239e35a1b8a31d8da29555efcd69b4238792fc7f4254bb3b71b53e4de2f,Another One Bites The Dust (Remastered 2011)
+233,Another One Bites The Dust - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 232,Right Round,Flo Rida - Kesha,2009,https://www.youtube.com/watch?v=iaeeZLnrFbA,ab5904c81ddcb759923c6caecce5ee95786ecd429419f08b674c9250bd706dc4,Right Round
 231,"Turn On, Tune In, Cop Out - Radio Edit",Freak Power,1994,https://www.youtube.com/watch?v=eeaCbfrizC4,e4f5419db1d2ac341d04b4fb2e9c110f574e4ce3c05e4d610d7283956dadafe4,"Turn On, Tune In, Cop Out (Radio Edit)"
 230,Downtown,Petula Clark,2003,https://www.youtube.com/watch?v=G8lk4ZTnbuc,d3d9e855c961c387abe935febed2a95462f41500a1eaa6a2c84803b1aaba10ab,Downtown
@@ -103,7 +103,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 207,It's In The Kiss (The Shoop Shoop Song),Betty Everett,2010,https://www.youtube.com/watch?v=-57qf2L4Cic,639549d08dc5648c6ca5d7e3ee070c783d0f36a5475031e61421e027b7651a36,It's In The Kiss (The Shoop Shoop Song)
 206,This Is America,Childish Gambino,2018,https://www.youtube.com/watch?v=3P3w9Y50cxU,04d6a84a2e15c377ee994286ff52c0ff6c05b972bf2e7cd180aedef423497b7b,This Is America
 205,We Built This City,Starship,1985,https://www.youtube.com/watch?v=PHcq_Pfrsas,f439275a60b511eb9d802a21c8d7daf4e2753ec2462fe02eca4324410c23236f,We Built This City
-204,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=xu1MLfCD5Mo,019b6539a7a930fc39c51451c250ed46dd18a09bcff09ddd96a88b017d8b70c0,Gimme Hope Jo'anna
+204,Gimme Hope Jo'Anna,Eddy Grant,2010,https://www.youtube.com/watch?v=R-ZplG81oZg,ca8cf7452d9699c38e958594a5b154dd1fa5ae1fc0ecbaea1ce14797e887cfb3,Eddy Grant - Gimme Hope Jo Anna  1988
 203,Cruel Summer,Taylor Swift,2019,https://www.youtube.com/watch?v=aC9HkZW2hZk,b514671f88cb6cff31436c9be2de344b510eb80a94f2b73f63ba369190b4b476,Cruel Summer
 202,Summer Of '69,Bryan Adams,1984,https://www.youtube.com/watch?v=9f06QZCVUHg,80427ffb978cddba0ac22ae38382ba4f9dd41e57039c9f24c3d323a61e75d9f2,Bryan Adams - Summer Of 69 (Official Music Video)
 201,No Diggity,Blackstreet - Dr. Dre - Queen Pen,1996,https://www.youtube.com/watch?v=Fiu9h8ZTPoQ,31fc58477167d6f39fbfdd9e9d3c4f24d9038abe0c344073048028d9d2f3356a,No Diggity
@@ -158,7 +158,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 152,Hey Baby (Radio Mix),DJ Ötzi,2010,https://www.youtube.com/watch?v=CmhNw9ohGq8,712ce38bd2263f1f679ecf29c3d4fa4f94ef0d20dfb82c1b2e866119c08478fe,Hey Baby (Radio Mix)
 151,Say So,Doja Cat,2019,https://www.youtube.com/watch?v=mEhYtnHQAUw,dca699c39e3dc09c11af8de477d43e70cfd121ceecf73a2ced100aafd218d8bd,Say So
 150,Cake By The Ocean,DNCE,2015,https://www.youtube.com/watch?v=M4T_k33CI1M,030b960aadf402ddce3b46a82a24e2a8578608599e6b0e9d1c948d612bc6039b,Cake By The Ocean
-149,NOKIA,Drake,2025,https://www.youtube.com/watch?v=RDH71p3LgWM,ac1180f532a8b58e2809026da6995cc1a116985e789b7ed5227fcc5d5ed50ff9,NOKIA
+149,NOKIA,Drake,2025,https://www.youtube.com/watch?v=8ekJMC8OtGU,829b6eaf5a0baedfd80b60947cad65894d0ef56040926ae7192b4e16ee67152c,Drake - NOKIA (Official Music Video)
 148,TEXAS HOLD 'EM,Beyoncé,2024,https://www.youtube.com/watch?v=jSG3uy97VNA,fe46e7ae6653c4ff9c11f4ffe392f82cb779e92c1b9619848b6cc5ae6b7d2241,TEXAS HOLD 'EM
 147,Living Doll,Cliff Richard & The Shadows,2017,https://www.youtube.com/watch?v=q7aZLIMfHYY,257b25debd1d0eca8724c3ad9cd7eb08d3b1ae019164c880e44800b37e5f872c,Living Doll
 146,You Really Got Me,The Kinks,1964,https://www.youtube.com/watch?v=bZ4uGV6Goy0,4b93e4eb81bccaa86da37dcdff88538040bdd0d5417d675738e893787f6c1025,You Really Got Me
@@ -187,7 +187,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 123,Here Comes The Sun - Remastered 2009,The Beatles,1969,https://www.youtube.com/watch?v=xUNqsfFUwhY,5c0e8c26dabd817bfd0ea4a8a4a0075317a174ad7abd65783901a72e4b1a9738,Here Comes The Sun (Remastered 2009)
 122,Fuck You,CeeLo Green,2010,https://www.youtube.com/watch?v=-6srPIwiNCA,890591cad5cb3d76e6b723ca121fc38c1d3f143597426e02e0b7f91ad9f746d2,Fuck You
 121,Despacito,Luis Fonsi - Daddy Yankee,2019,https://www.youtube.com/watch?v=FXovf5dsRTw,ddd4245802f24a4a77d2c9ca18aad71a0f60a930aab0f54d9e0bef9a97c2006e,Despacito
-120,Summertime,The Zombies,1965,https://www.youtube.com/watch?v=f1OB3kPuREI,c512e1e1f308a081a6d292b96baec66e8191dcee01c4436b1a6a0ca39f951b43,Summertime
+120,Summertime,The Zombies,1965,https://www.youtube.com/watch?v=MkDsRUTV8NQ,143ee2b3146f9593f82fe254aca565d2e8d78bfc6e253969dd8ac4a4c938a543,Summertime
 119,Son Of A Preacher Man,Dusty Springfield,1969,https://www.youtube.com/watch?v=8eblDD6zX44,bfa096a3b8b0ed7ec4cad4541df55e71fc1b22caf891e3be9a0ce81200fa0677,Son Of A Preacher Man
 118,The Lazy Song,Bruno Mars,2021,https://www.youtube.com/watch?v=6740Z634MX4,1f12dbbe6834998903250168ce7f110ebc7541053a39ba234c115d0261e833a8,The Lazy Song
 117,Pon de Replay,Rihanna,2005,https://www.youtube.com/watch?v=9fT1CEf7Wzg,acb2e391e8fa25a8f79d1d2e556b234273118896c90e7325e4122f72a2977d31,Pon de Replay
@@ -207,7 +207,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 103,Not Many,Scribe,2003,https://www.youtube.com/watch?v=h7W4AIhg-9o,4e70bfb2640f457dc6b3867f40e143e6eb9b9681ac469cbb21425d39e08c8cdd,Not Many
 102,Club Tropicana,Wham!,1983,https://www.youtube.com/watch?v=v2_UulzmUtY,de7e21999ea4090c0001b8a1384240682d5b82f4d17ef84eb6322350a5bf172d,Club Tropicana
 101,TiK ToK,Kesha,2010,https://www.youtube.com/watch?v=RxUZLmN5RsY,7e7f033aaa51376312ccf9fa37c151cc2216a73f0a644bebda6208e692925771,TiK ToK
-100,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=6fZ6cpPSKZM,9ee46b7373c2f1992df128ea24ffc7c98af039d6c385f6201eeb3b1c1ab35a7b,Think
+100,Think,Aretha Franklin,1968,https://www.youtube.com/watch?v=Vet6AHmq3_s,2bb07c8bf24f367a57a6b6d59b4d8584e34df0fb20f86f1f4a9199a65d802764,Aretha Franklin - Think (feat. The Blues Brothers) - 1080p Full HD
 99,Sway,Bic Runga,1997,https://www.youtube.com/watch?v=5VBlbVdoS5Q,5e542fb83d541c2806e86968649ab0c0ddbda30fb22d17a6df836141993c7043,Sway
 98,Wild Thoughts (feat. Rihanna & Bryson Tiller),DJ Khaled - Rihanna - Bryson Tiller,2017,https://www.youtube.com/watch?v=G8-3EX34QvY,8eb3013c58154b45c68cb2f0bad28d14e5e9aa6c5ff458549f6b6f457a45f570,Wild Thoughts
 97,Here Comes the Hotstepper,iNi Kamoze,2001,https://www.youtube.com/watch?v=ebRHwYNB5GY,79e0234e1582133e5a38e483dc21afd261bc646cdf80f24865b8489aa3c7962c,Here Comes the Hotstepper
@@ -237,7 +237,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 73,September,"Earth, Wind & Fire",1978,https://www.youtube.com/watch?v=3cKtSlsYVEU,c717bf63f0bca007acd81f0510b29c3b422abc337dbe66c6793ec22c222d4743,September
 72,We Are Young (feat. Janelle Monáe),fun. - Janelle Monáe,2012,https://www.youtube.com/watch?v=f_K_0SNaRk0,d5cf9d945e9627f412b711701fb00d70472395a8c1d6059b0751654702027881,We Are Young (feat. Janelle Monáe)
 71,Whistle,Flo Rida,2012,https://www.youtube.com/watch?v=6Y24X4oTQLA,0d2dfecf33e5d108049c0148ac9d182be370fe6e0c4acbfa75267aec847f41eb,Whistle
-70,Don't Stop Me Now - Remastered 2011,Queen,1978,https://www.youtube.com/watch?v=5LLXGTyBqkU,072b4a3caf1f91085fda1ce42101bae5e5572d96e23933df4eae6c09e98bbf62,Don't Stop Me Now (Remastered 2011)
+70,Don't Stop Me Now - Remastered 2011,Queen,1978,https://www.youtube.com/watch?v=R8xYWbRNzyA,9a0eb7336dac884d35af4f215b011435827d1efbf42ad80711d478d798184160,Don&#39;t Stop Me Now (Remastered 2011)
 69,Waka,Ché-Fu,1998,https://www.youtube.com/watch?v=7HS93iz6LdM,7776dc8753a59c11c8462764ab7d2f2378438be4239ebe54ed0db2b69ee958cc,Waka
 68,U Can't Touch This,MC Hammer,1990,https://www.youtube.com/watch?v=gDCRrvtY78g,01b0cf82740fd56417188740a17ef67083cd0c948a06beeb69c9292373046967,U Can't Touch This
 67,Smooth (feat. Rob Thomas),Santana - Rob Thomas,1999,https://www.youtube.com/watch?v=mom2TLs3Fi0,af3a2f6ff443bd9d2427177a1cfa03b20b5bafa68d12ce7ea6ebc39bb007592f,Smooth
@@ -255,7 +255,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 55,Brown Eyed Girl,Van Morrison,1967,https://www.youtube.com/watch?v=nEQmbFWnQeE,20dc34e4f8622f6a7485346a34e4c019aab9bb5496822a8ebdc54154999ddc1f,Brown Eyed Girl
 54,I Feel Love,Donna Summer,1979,https://www.youtube.com/watch?v=nTNcCKq6V2c,58d30f240ad549a1f400929bf53814322edec2006132610de8333b575f72d2c9,I Feel Love
 53,Gangnam Style (강남스타일),PSY,2012,https://www.youtube.com/watch?v=CVxMTl6cUSE,6a7454f3abd57648503556e0d0e037040860ff2b029e9ce0d07a8ef331aa898e,Gangnam Style (강남스타일)
-52,Green Green Grass,George Ezra,2022,https://www.youtube.com/watch?v=SDNIJRbNSc4,19b016e1d98afbffe57cba9a211ecb003e706a4caf67faf21d5dc4e29227dcc6,Green Green Grass
+52,Green Green Grass,George Ezra,2022,https://www.youtube.com/watch?v=VQeW62X8rEA,1370b21a7ac9a687be72e82d4d50509a76deb5f62a9f8e5bddadfe0ab16ce4cb,George Ezra - Green Green Grass (Official Video)
 51,Guajira Guantanamera,Joseito Fernández,2012,https://www.youtube.com/watch?v=ySWDDK6qVwI,53c0fd84494af416f94037bf3bb4c988730a2b3859d3ca67b4bc099adbb666ec,Guajira Guantanamera
 50,Put Your Hands Up For Detroit - Radio Edit,Fedde Le Grand,2006,https://www.youtube.com/watch?v=Aivzwnexylg,d9d3520873c8323ecfb602d0b3cc888593e5398f827a3bbe30b6e1e51f9ee6b1,Put Your Hands Up For Detroit (Radio Edit)
 49,"Get Outta My Dreams, Get Into My Car",Billy Ocean,2010,https://www.youtube.com/watch?v=hwyEKVlGLb8,bf5e73e9863c176793bdab62a575269da0ed4afa09884bdffba5f8131d23c711,"Get Outta My Dreams, Get Into My Car"

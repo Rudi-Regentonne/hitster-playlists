@@ -18,7 +18,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 292,Adieu,Rammstein,2022,https://www.youtube.com/watch?v=s2vC65MuPRs,53aed2977b6df3c61c578cccfe37ddbb89bddd4765e38d2579c8929946dfbb66,Adieu
 291,a teljesség felé,Galaxisok,2015,https://www.youtube.com/watch?v=Ar3_JqjpqAc,7e70c6b7d03220868319684c8cb86d377672b1abb2481d862df9d1d4859de736,a teljesség felé
 290,Kool-Aid,Bring Me The Horizon,2024,https://www.youtube.com/watch?v=nCWYYtg9k50,f8fd6799f00899b2dcd2e447e027bfc27540140cd48c59370479dce735498419,Kool-Aid
-289,Another One Bites The Dust,Queen,2018,https://www.youtube.com/watch?v=kU6uO40D6Tg,f9db01118472ab4b0704e053f17718531b0ef918edad01b4d7d9f2860105d260,Another One Bites The Dust (Remastered 2011)
+289,Another One Bites The Dust,Queen,2018,https://www.youtube.com/watch?v=rY0WxgSXdEE,cc2dfd244d0ddc3bef19d849c5a2e66f77af81207d021f543d0fc2b60dc3802b,Queen - Another One Bites the Dust (Official Video Remastered)
 288,Vasoline - 2019 Remaster,Stone Temple Pilots,1994,https://www.youtube.com/watch?v=usKe5pukaYI,0d2ad263d2e697cb1a740eb155925b13eef411d24670fc315d60fdda29a11a0b,Vasoline (2019 Remaster)
 287,Hold On,Alabama Shakes,2012,https://www.youtube.com/watch?v=qhrBrXSnyaE,08e363379918b425986ad9532e15319fa9a47e2b105c9a3afb28eb3c389fb28a,Hold On
 286,Living After Midnight,Judas Priest,1980,https://www.youtube.com/watch?v=PjTLOaD6fr4,db3698794f3d10e78af4b4a4bdf71d9129dd5e2db9a7c2a300c70dac665f29e2,Living After Midnight
@@ -62,7 +62,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 248,Good Times Bad Times - 1993 Remaster,Led Zeppelin,1969,https://www.youtube.com/watch?v=lsZG7n7ries,35616a56835132ff3834a4781d1c6bff3674c5c4983c55f2a7137da4b78e52d9,Good Times Bad Times (Remaster)
 247,Starburster,Fontaines D.C.,2024,https://www.youtube.com/watch?v=7zZXNHaeZmg,2731ac9f812996bacb8bbf0c7eb729c533d5add3ebf3c307b636eec5926e4d2b,Starburster
 246,Tommy-Gun,Royal Republic,2014,https://www.youtube.com/watch?v=8kosXBpm48c,de341accf7235265a55ada8dc3c92e2334cd5ed1512e67e634332a9febad56c4,Tommy-Gun
-245,She's Not There,The Zombies,1965,https://www.youtube.com/watch?v=KJWZGBa2Lzk,a4dd00b56337355a65f98829b548787a4d20fa1512660051f72c2f715872a570,She's Not There
+245,She's Not There,The Zombies,1965,https://www.youtube.com/watch?v=_2hXBf1DakE,801078993df3c641577803677a461e7030df2d86c64db71796478fd3810d070a,The Zombies - She&#39;s Not There
 244,Kockacukor,Kiscsillag,2006,https://www.youtube.com/watch?v=jVAIoMaUPXs,7a566eac8d6570a6003830a2c0d899dc863002ee8eb2b11e2dda62da5010c516,Kockacukor
 243,Mindig mindent,Balaton,2021,https://www.youtube.com/watch?v=8dVdgt5yHCA,a4b25d495c9aa1dfc1a5e1c7c278d0c36a68f166c420b5121c42a142d830421f,Mindig mindent
 242,Gold on the Ceiling - 2021 Remaster,The Black Keys,2011,https://www.youtube.com/watch?v=cG487j7gTZo,36dda3c92f35749eb75ce440153a0dba1ae0210cb0f0c43b5c11f1166dbc6d65,Gold on the Ceiling (2021 Remaster)
@@ -110,7 +110,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 200,Ne gondold,Levente Szörényi - Illés-Ensemble,1996,https://www.youtube.com/watch?v=SrE83p1XtIs,deacae2f984337f0fb996d0e1fbd3cade0824850e3e4f8e133a740b99ec8f752,Ne gondold
 199,Sarri Sarri,Kortatu,1985,https://www.youtube.com/watch?v=8ZcC9-j9xF8,ac7926b34bb23811c358afd4a709549bdefc91f255f970bb5b2e1c8f48fa29da,Sarri Sarri
 198,Semmi pánik 2,Felső Tízezer,2020,https://www.youtube.com/watch?v=9Dq2qTHddz4,d8c4f5cc2b74a5de06fddd229150144f9f3bae117a3d975677a5d7c52752bc88,Semmi pánik 2
-197,Teenagers,My Chemical Romance,2006,https://www.youtube.com/watch?v=GS1fFWNrIEM,7c30772d2c8e9fcb665242d4dcaa3d47a74228ef089a535691fb779502182f51,Teenagers
+197,Teenagers,My Chemical Romance,2006,https://www.youtube.com/watch?v=-JnaUZZaJNo,7dbcf3c0f3be4ea22d06784f6f7d903efad6825a5239aa806feb0d8597a55bfb,My Chemical Romance - Teenagers (Guitar Backing Track)
 196,Mountain at My Gates,Foals,2015,https://www.youtube.com/watch?v=G-WiVddfKuU,d20031e940e54c51a4cbec89c6616be4c9b29db00163b671ca25ea1aeccd9de2,Mountain at My Gates
 195,Bogozd Ki,30Y,2006,https://www.youtube.com/watch?v=wKyNsGPVlhc,d9174335598a86578b7a13f5b524ed3329485972fd1f51645dc8380b9b6d18ea,Bogozd ki (Original)
 194,You Worry Me,Nathaniel Rateliff & The Night Sweats,2018,https://www.youtube.com/watch?v=Enm0XL7xx_E,846d42d3024ab7f21ce94b9aea732d23841fd0aa5a46e5c544f10ac84bb9581c,You Worry Me
@@ -291,7 +291,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 19,.intoodeep.,Dead Poet Society,2021,https://www.youtube.com/watch?v=KwKt6kJ0RBg,7c8fcb4cee1f8111c1f5febf5ec0f6fd222263d2fd4e5449e8b1975d3e0d7223,.intoodeep.
 18,You Could Be Mine,Guns N' Roses,1991,https://www.youtube.com/watch?v=DVzcQ4_khsM,46c2e030bd2cbf9076a2fdf73bd0d71c7035860934d135f50a333e72707fe526,You Could Be Mine
 17,Azt beszéli már az egész város,Skorpio,1993,https://www.youtube.com/watch?v=LFyLIuoB_us,7ae287163dfbd5abdbe6022613f05dddd62ecafa2487c85419f161b911a82fee,Azt beszéli már az egész város
-16,Fekete Lepke,Kowalsky Meg A Vega,2017,https://www.youtube.com/watch?v=EswHqTOsdwk,8bbcfbfe10ddca74a51d44ec2c6562c186723a34601dcab5255aa099cbf82a36,Fekete Lepke
+16,Fekete Lepke,Kowalsky Meg A Vega,2017,https://www.youtube.com/watch?v=Jh7Q3xMw9AY,9bad81c3386db07213b68520e0bfb0d59d9092409cb3ed07a8c3cf074372efca,Kowalsky Meg A Vega-Fekete Lepke
 15,Spoonman,Soundgarden,1994,https://www.youtube.com/watch?v=Vl0X1WtQUIg,af5f4228a85656d9a4a87c1fb1c65173099e1b8a1866a64c6eb0ea44fe895e19,Spoonman
 14,Gép-induló,Judit Kenesei - Zoltán Nagyfi - György Pazdera - Attila Szabó - László Tarca - Pokolgép,2007,https://www.youtube.com/watch?v=Rvu9mP3rbPQ,ca9ab2b662cea958e5f6195752bb0a7cb486d272b436edc3994b5047b7522b9d,Gép-induló
 13,Hunok Csatája,Vágtázó Halottkémek,1992,https://www.youtube.com/watch?v=n7rgvnUx3sw,14dc85dbeed42b478c9bb3a1ef5be9a06533c44650a86cfa3a8148b9eade69b9,Hunok Csatája

@@ -19,7 +19,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 291,Elle était si jolie,Alain Barrière,1980,https://www.youtube.com/watch?v=pJFVWecudKQ,446dbb32cf3d90b3578e297141da54bcf9b5587e4b6ed0cba98551f1526839eb,Elle était si jolie
 290,Le poinçonneur des Lilas,Serge Gainsbourg,1958,https://www.youtube.com/watch?v=oAF1_j39ZJ0,fbc8418b419718bd717e828c522892ee90487557bc6a433586ada4b131868005,Le poinconneur des Lilas
 289,Rayon de soleil,William Baldé,2008,https://www.youtube.com/watch?v=hg6vY5iwdic,c1e14e1504541d6baa7cccd23c6a6697bf0324d8eb95c3e1563d8d78c9e94103,Rayon de soleil
-288,Lucie,Pascal Obispo,1996,https://www.youtube.com/watch?v=iE1RoB67v-4,ec067399b6d2b1c649cb3c5c32b744d66e5afa6d35827a565be729f9272a98a1,Lucie
+288,Lucie,Pascal Obispo,1996,https://www.youtube.com/watch?v=NuXqoeyDeks,4e87dfda54299d39f2101092c79d7bcb4ad5cb0bc2d56805889852d0a4e79c7a,Pascal Obispo - Lucie
 287,L'oiseau et l'enfant,Marie Myriam,1988,https://www.youtube.com/watch?v=otDCpsJi_N8,f62bce226df192656ccbd0381255f91005b152d02a9df8b4e70ecca88edb3020,L'oiseau et l'enfant
 286,Tant besoin de toi,Marc Antoine,2008,https://www.youtube.com/watch?v=Hhj-61x05BM,42a844f0765f031e29bc062e6abb1f3c3894c7e6c2269dd6075bacdb4d645ce6,Tant besoin de toi
 285,Laisse-moi vivre ma vie,Frédéric François,2006,https://www.youtube.com/watch?v=pB2tinbGRJQ,348ae956bb9d9511d3e7370ecd229ec9c0d632660ec7d9a09227587cf8127b2d,Laisse-moi vivre ma vie
@@ -64,7 +64,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 246,Si j'étais un homme,Diane Tell,1980,https://www.youtube.com/watch?v=IlcDuJZ54N4,8cff4644f9dcf2f37f2484888ec29450e110d0656d178323a7dd9b495cfdc2da,Si j'étais un homme
 245,FADE UP,ZEG P - Hamza - SCH,2022,https://www.youtube.com/watch?v=z7J6A6QVuhQ,f1fd248d694428769646e414b6d41a39538b87e70ee5eca69325cdcc029f0361,"FADE UP (feat. Hamza, SCH)"
 244,Femme libérée,Cookie Dingler,1984,https://www.youtube.com/watch?v=kETi3OWNSZk,819dd68824f9119923f244eb9530dc0fce0fd6c46b0ba7f9b3ddc3b18381bb21,Femme libérée
-243,Fan,Pascal Obispo,2004,https://www.youtube.com/watch?v=S1zbQ9npHlI,0e09cf7d0721e77e241647ef66f4f8b05d7dd1a453f8436c1e2e124d0d051998,Fan
+243,Fan,Pascal Obispo,2004,https://www.youtube.com/watch?v=aDmIn1RwR6M,029c6385ff2c7555b146e978f35e2868b92d0cb5a550eb6c6cc899ffcece15b3,Fan
 242,L'été s'ra chaud,Eric Charden,2022,https://www.youtube.com/watch?v=7BagWKmFS3w,f3bbb2efe5fe624ac01588d329abb0e6a2dec8021e95f3ca2bd5f1150cdd17e9,Éric Charden - L'été s'ra chaud (1979)
 241,Mon papa à moi est un gangster,Stomy Bugsy,1996,https://www.youtube.com/watch?v=HuUZjeBiMrc,98dde00e3f6f980ef36e543239e2753761d645c827df46cce6151ce4adba5d23,Mon papa à moi est un gangster
 240,Mirador,Kezah - Freddy Gladieux - Squeezie,2019,https://www.youtube.com/watch?v=wV33Gir0IHA,55ed7d8b1d0e16d6f0e1c0d15fdd11a73b03859d02965584e2b3d7f794cea31a,Mirador
@@ -142,7 +142,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 168,Le Premier jour (Du reste de ta vie),Étienne Daho,1998,https://www.youtube.com/watch?v=a-d8iOef9hs,fd14b84e5f17bc1ee3969df483ff0747664f3673a6c2aea24d8ed223cab7879f,Le Premier jour (Du reste de ta vie)
 167,Je t'aime un peu trop,Shuky & Aviva,2012,https://www.youtube.com/watch?v=SLip-xVBWgM,d055c36b6090662f62f6b3c3bedbcf56e8ccaae55a69b9a4f86daf23497b615e,Je t'aime un peu trop
 166,Longtemps,Amir,2017,https://www.youtube.com/watch?v=XjelAiEYLMc,b4699d910289acefdf9db196a97611e2d6d70565b18ceec5e9d01a45196554a9,Longtemps
-165,L'envie d'aimer,Les Dix Commandements - Daniel Levi,2023,https://www.youtube.com/watch?v=L5L-kfJgN9s,4f2e296748759176fb5d71c2eb33766a3f10f50a718c0ca1864d7294a562c6b2,L'envie d'aimer
+165,L'envie d'aimer,Les Dix Commandements - Daniel Levi,2023,https://www.youtube.com/watch?v=K4WENU_VW3w,3cd12f100584b94a340d856817f2f0eb321bc8d9c78c81bfc2b84159bb9a2e96,L&#39;envie d&#39;aimer - Daniel Levi (Les dix commandements) -  Paroles
 164,Sexy pour moi! - Mix 2,Tragédie,2003,https://www.youtube.com/watch?v=y1X__SjytFE,b42ea507f1d4916d48e419bf98bf0c7ab894be39440ffccd08ee16db4a0347f6,Sexy pour moi! (Mix 2)
 163,Liberta,Pep's,2001,https://www.youtube.com/watch?v=1JIZdF9FXRc,f815b7d2040f2eb919c6066ca4369968d2753f3f3402fbbd8e0528dc4c9df95f,Liberta
 162,Double je - Remix,Christophe Willem,2007,https://www.youtube.com/watch?v=J3jV_LSMze4,1b820ca7906f5451efd79c5634e33043934b8642023f8a34f33baa5d9615f51a,Double je (Remix)
@@ -192,7 +192,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 118,Pas de boogie woogie,Eddy Mitchell,1976,https://www.youtube.com/watch?v=Xyn7vt8XbYY,d2fce753eadfdb91a07ee39a8d51a23a3805a1e0c50c1dfb6438a8d26d5dcfb6,Pas de boogie woogie
 117,Confidence pour confidence - Version originale 1981,Jean Schultheis,1981,https://www.youtube.com/watch?v=juvraA6VD3w,e000eaa2be75252308a0036063957c46eec86caee44905d9acb2864372555b2a,Confidence pour confidence (Version originale 1981)
 116,Le Dernier Jour du Disco,Juliette Armanet,2021,https://www.youtube.com/watch?v=hwJrQnMRSG4,61a6b46844c62dda1ec7e99462f1899553cd8207763f066518b9687317efb2ac,Le Dernier Jour du Disco
-115,Le tourbillon,Jeanne Moreau,2017,https://www.youtube.com/watch?v=azg_oeRj4Lg,82c6c6ebb4d97276fff75e58e1028e2a7727116ffdcb5e7c4b7fbaa60e9d1d0d,Le tourbillon
+115,Le tourbillon,Jeanne Moreau,2017,https://www.youtube.com/watch?v=B4nHBn8zypc,67584e914698a84c72a8943b88b510ae462c31dc9c7b2609c2534f1dcaf06b89,Jeanne Moreau &quot;Le tourbillon&quot; | Archive INA
 114,TOUT VA BIEN (feat. Ninho & Naps),Alonzo - Ninho - Naps,2022,https://www.youtube.com/watch?v=yagjiCZRtLY,d8bd870700949fe71f4f86933a277719c5ff0302085caf1f48932a5f79430c90,TOUT VA BIEN
 113,La dernière valse,Mireille Mathieu,2014,https://www.youtube.com/watch?v=dCcXPT4f-_4,2e3edca096eb53ca592b1d7efbdcc846eb8ab0acdff6d25b1a1e8e6075c36cf5,La dernière valse
 112,La mauvaise réputation,Georges Brassens,1952,https://www.youtube.com/watch?v=E084gShzQYQ,4bc101ce3822a9576e1094be5265db351a337a11dde100b1e16883434adb68e7,La mauvaise réputation

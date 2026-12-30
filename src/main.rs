@@ -12,6 +12,8 @@ mod song;
 mod spotify;
 use clap::Parser;
 use log::{error, info};
+use qrcode::QrCode;
+use qrcode::render::unicode;
 use std::collections::{HashMap, HashSet};
 use std::sync::atomic::AtomicUsize;
 use std::sync::atomic::Ordering;
@@ -58,6 +60,25 @@ struct Args {
     /// Only list new sets from spotify.json without fetching or writing files
     #[arg(long)]
     dry_run: bool,
+    /// Show a QR code in the console for a card from the CSV playlists (random if --file/--card omitted)
+    #[arg(long)]
+    qr: bool,
+    /// Card number to show when using --qr (e.g. 1 or 00001)
+    #[arg(long)]
+    card: Option<u32>,
+}
+
+fn random_index(len: usize) -> usize {
+    let seed = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_nanos() as u64)
+        .unwrap_or(0)
+        ^ (std::process::id() as u64).rotate_left(17);
+    let mut z = seed.wrapping_add(0x9e3779b97f4a7c15);
+    z = (z ^ (z >> 30)).wrapping_mul(0xbf58476d1ce4e5b9);
+    z = (z ^ (z >> 27)).wrapping_mul(0x94d049bb133111eb);
+    z ^= z >> 31;
+    (z as usize) % len
 }
 
 #[tokio::main]
@@ -124,11 +145,86 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let sets: Vec<Record> = if args.file.is_empty() {
         all_sets
     } else {
-        all_sets
+        let wanted: HashSet<String> = args
+            .file
+            .iter()
+            .map(|f| {
+                std::path::Path::new(f)
+                    .file_name()
+                    .and_then(|n| n.to_str())
+                    .unwrap_or(f.as_str())
+                    .to_string()
+            })
+            .collect();
+        let filtered: Vec<Record> = all_sets
             .into_iter()
-            .filter(|set| args.file.contains(&set.file))
-            .collect()
+            .filter(|set| wanted.contains(&set.file))
+            .collect();
+        if filtered.is_empty() {
+            warn!(
+                "No playlist files in '{}' matched: {:?}",
+                args.playlists, args.file
+            );
+        }
+        filtered
     };
+
+    if args.qr {
+        if sets.is_empty() {
+            return Err("No matching playlist files found in playlists.csv".into());
+        }
+
+        let mut candidates = Vec::new();
+        for set in &sets {
+            let parsed = ParsedRecord::from_record(set.clone(), &args.input_folder);
+            for song in parsed.songs {
+                if let Some(target_card) = args.card {
+                    if song.number != target_card {
+                        continue;
+                    }
+                }
+                candidates.push((set, song));
+            }
+        }
+
+        if candidates.is_empty() {
+            return Err(match args.card {
+                Some(c) => format!("No card {:05} found in the selected CSV playlist(s)", c).into(),
+                None => "No cards found in the selected CSV playlist(s)".into(),
+            });
+        }
+
+        let (set, song) = &candidates[random_index(candidates.len())];
+        let hitster_url = set.card_qr_url(song.number);
+        let qr_target = hitster_url.as_deref().unwrap_or(song.url.as_str());
+
+        let code = QrCode::new(qr_target.as_bytes())?;
+        // Invert modules so dark modules stay dark on dark terminal backgrounds.
+        let rendered = code
+            .render::<unicode::Dense1x2>()
+            .dark_color(unicode::Dense1x2::Light)
+            .light_color(unicode::Dense1x2::Dark)
+            .quiet_zone(true)
+            .build();
+
+        println!("Game:    {}", set.game);
+        println!("File:    {}", set.file);
+        println!("Card:    {:05}", song.number);
+        println!("Artist:  {}", song.artist);
+        println!("Title:   {}", song.title);
+        println!("Year:    {}", song.year);
+        println!("YouTube: {}", song.url);
+        if let Some(url) = &hitster_url {
+            println!("URL:     {}", url);
+        } else {
+            println!(
+                "URL:     {} (no SKU in filename '{}', encoding YouTube URL)",
+                qr_target, set.file
+            );
+        }
+        println!("\n{}", rendered);
+        return Ok(());
+    }
 
     if args.validate {
         sets.clone().into_par_iter().for_each(|record| {
@@ -199,8 +295,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                         }
                     }
                     Err(e) => {
-                        error!("API availability check failed: {}", e);
-                        error_count.fetch_add(1, Ordering::SeqCst);
+                        error!("API availability check failed: {e}");
+                        std::process::exit(1);
                     }
                 }
             }
@@ -233,11 +329,23 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
                             song.hashed = song.generate_hash();
                             info!("Reused cached Url: {}", song.url);
                             modified = true;
-                        } else if checker.update_song_url(song).await? {
-                            replacement_cache
-                                .insert(id, (song.url.clone(), song.youtube_title.clone()));
-                            info!("New Url: {}", song.url);
-                            modified = true;
+                        } else {
+                            match checker.update_song_url(song).await {
+                                Ok(true) => {
+                                    replacement_cache
+                                        .insert(id, (song.url.clone(), song.youtube_title.clone()));
+                                    info!("New Url: {}", song.url);
+                                    modified = true;
+                                }
+                                Ok(false) => {}
+                                Err(e) => {
+                                    if modified {
+                                        parsed.write_songs_csv(&args.output_folder)?;
+                                    }
+                                    error!("{e}");
+                                    std::process::exit(1);
+                                }
+                            }
                         }
                     }
                 }

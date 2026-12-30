@@ -20,13 +20,13 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 290,Espresso,Sabrina Carpenter,2024,https://www.youtube.com/watch?v=kIft-LUHHVA,aa51c0ce790da1296fb532d19d08f1333cb81fe88f71333e223880ea89c40f30,Espresso
 289,Working Class Man,Jimmy Barnes,1996,https://www.youtube.com/watch?v=OuGeBY-e2v4,c30c63ad86466f294f861f8e5f4db638aea340ffaf6d24d8f1f440af624ee3e7,Working Class man
 288,Truly Madly Deeply,Savage Garden,1997,https://www.youtube.com/watch?v=5lGqXIiDxFM,b703bf3859f031e7cee1d47647bfbb5d0462e8b4113a84f1ea1b3ed9e640974c,Truly Madly Deeply
-287,Ghosts,The Presets,2012,https://www.youtube.com/watch?v=zEZ2ZU5nUyo,64a8abd4852edfba56d8cdc6b4c6c5b2bceecb9e5f8c45ef8f180643c3fe3a41,Ghosts
+287,Ghosts,The Presets,2012,https://www.youtube.com/watch?v=mPYBOBHe6Ts,eb3acae95f709691ff09c3b3a444e9ded338212e779702b139b4f7a8b16f9dea,The Presets - Ghosts (Official Video)
 286,Pleasure And Pain,Divinyls,1985,https://www.youtube.com/watch?v=pvc5FyigF5Q,8ad8baea802a64127f802e6fe06ffe9fc36b2225f87adec749a32a6cf31406ac,Pleasure And Pain
 285,Moments,Bliss n Eso - Gavin James,2017,https://www.youtube.com/watch?v=D8LsvT2v3vg,16fa0b96b6ac7435395dcfff0b0dbf47524638da0b0fde5d9bd7ea46b1ee5ff1,Moments
 284,Cheap Wine,Cold Chisel,2018,https://www.youtube.com/watch?v=jVzzsdZo42k,f330844de9bb8c700e8b027773691439b99731a58f8ad32723a72f04352ad727,Cheap Wine (2011 Remastered)
 283,STAY (with Justin Bieber),The Kid LAROI - Justin Bieber,2021,https://www.youtube.com/watch?v=rkYlZnIbe2E,3f397be51aa7076ad7ec1c9dd603c88ff95b234ed8e761f3e56ad71a9881dcf6,STAY
 282,End Of Summer,Tame Impala,2025,https://www.youtube.com/watch?v=shCZFUWFscA,1d6962bf82cc4c4249329f5bf622036fda6550c587a38681880af7eeb21a8bdd,End Of Summer
-281,Crazy Little Thing Called Love - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=ZcVtfS-xvRk,58936ecd74f9b3e103c4cc9ee12b8fd12960bd99a9d52e32cf98aef457020ec8,Crazy Little Thing Called Love (Remastered 2011)
+281,Crazy Little Thing Called Love - Remastered 2011,Queen,1980,https://www.youtube.com/watch?v=zO6D_BAuYCI,bcad8268e8c078a9ba796fb8369878135ef67f8c089a6f9eec23fde856f0de10,Queen - Crazy Little Thing Called Love (Official Video Remastered)
 280,Great Southern Land,ICEHOUSE,1982,https://www.youtube.com/watch?v=IOBd0PwQouE,5714dc06bc7d6f88d28f49df3d7b3b93b914fd152a59bbf80e9c6bbcae76c768,Great Southern Land
 279,Even The Nights Are Better,Air Supply,1982,https://www.youtube.com/watch?v=BRx58DgOxeg,00f4e170f48a54270f66dc7265dd146e50c0275855c52b47147dfabe6ac7e332,Air Supply - Even The Nights Are Better (Official Video)
 278,In the Summertime,The Mixtures,1970,https://www.youtube.com/watch?v=JVKkhM1alaI,bf182aea8a11a62d3a230e5c9a8b507af6694016993fda02343af9d85f9ba60a,In The Summertime
@@ -89,7 +89,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 221,Ice Ice Baby,Vanilla Ice,2008,https://www.youtube.com/watch?v=8819CVkxKPk,104376d8c493ce1d2f7b5e95267da69c5452b7d197e3a2fc5425300941fa06ca,Ice Ice Baby
 220,Africa,TOTO,1982,https://www.youtube.com/watch?v=QAo_Ycocl1E,2a7e092a9327af880ab6fa4b87c07173784b9943c9097bfeb32a2c138d6134bd,Africa
 219,The Space Between,Dave Matthews Band,2001,https://www.youtube.com/watch?v=TaD2SqR8pK0,ccd61db63034eb38e0cd9ba8b49b4e8455ec476e3cc5d5f5efe0105baff52def,The Space Between
-218,Amazing,Alex Lloyd,2001,https://www.youtube.com/watch?v=txkBXin1peM,61a7c5e58963ff180fdcdf9fb5c20e4066139485a5fe03c7a8fa8fff87ab1b6d,Amazing
+218,Amazing,Alex Lloyd,2001,https://www.youtube.com/watch?v=mJPDJRLxHek,e0ef985206f87687d448400ec011e90ddcd85301689c999001324fb74f46577d,Alex Lloyd - Amazing (Official Video)
 217,Bed Of Roses,Bon Jovi,1992,https://www.youtube.com/watch?v=ZYc1jps3JWI,38bf189234c2b53dfc2238790ec1844bdd83af68d8cd025f77dfedda48ab584b,Bed Of Roses
 216,Livin' On The Edge,Aerosmith,1993,https://www.youtube.com/watch?v=9Jh5xAng3gM,630fc6daeeab0db401dcf474b2c4f4fca6286fb02b2ee262b8b7f50e8403c965,Livin' On The Edge
 215,Revolution,The Veronicas,2005,https://www.youtube.com/watch?v=xf2f-BCGMZo,fc983573dbdb67bd41a1b1d4ac51eed43d099e144218dfec82b742d194df56c6,Revolution
@@ -120,11 +120,11 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 190,Rhinestone Cowboy,Glen Campbell,1975,https://www.youtube.com/watch?v=P-KrwFTqgFI,4edaabcb9bebc81d961e26fca810fc91d2ed0a6a1d7596ef4e2140b59dc48179,Rhinestone Cowboy
 189,You're The One That I Want - From “Grease”,John Travolta - Olivia Newton-John,1978,https://www.youtube.com/watch?v=e__Pp4FxsjU,cf8a5591dc32047e02cca104265278b85dfefc56c5473fda02d408c50ccc2a50,You're The One That I Want (From “Grease”)
 188,Tarantula - Original Mix,Pendulum - Tenor Fly - MC Spyda - DJ Fresh,2007,https://www.youtube.com/watch?v=oCxcIROTabw,4d4d4f1868ef57279bae3a889a0312f0f2444460e2de2ba4b3b070656e7e9796,Tarantula (Original Mix)
-187,Big Jet Plane,Angus & Julia Stone,2010,https://www.youtube.com/watch?v=TT_uliZ_gWw,8349f73deb680175ba524092f616d35f8c7928cc40bdc9c3dbf0da5637330537,Big Jet Plane
+187,Big Jet Plane,Angus & Julia Stone,2010,https://www.youtube.com/watch?v=yFTvbcNhEgc,7d7dfc1087cbdef6157c529590c210897f39399362032cd885c64c8356add80e,Angus and Julia Stone - Big Jet Plane [Official Music Video]
 186,Change the World,Eric Clapton,1999,https://www.youtube.com/watch?v=nXB4xBnP22o,c6b5b403e244e3692665b0c0b12178d172c15669b6c96e5b6811454949404367,Change the World
 185,Wishes,Human Nature,1996,https://www.youtube.com/watch?v=BKlhSmYVK28,2464e15aeb9539248263ea328ede408f4fce9856e16e15d22c233d7c9a8432bb,Wishes
 184,Done for Me (feat. Kehlani),Charlie Puth - Kehlani,2018,https://www.youtube.com/watch?v=3tYajkHNK58,ceba9c62bd0d598a76d9f6cc210b73b6afd06a446060855d7cc22449a4396e18,Done for Me (feat. Kehlani)
-183,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=3mWbRB3Y4R8,cc5e7d5ca987968e691d85854a00bf3fbe3a91003667f3ff5cbdb3dc04a8bbb4,Don't You Worry Child (Radio Edit)
+183,Don't You Worry Child - Radio Edit,Swedish House Mafia - John Martin,2012,https://www.youtube.com/watch?v=vRqbSgp8w38,884b34cb57ff8ef5902da40e0fc674d3104ee9904d5779be5403f1833a2cda1f,Don&#39;t You Worry Child (feat. John Martin) (Radio Edit)
 182,Drops of Jupiter (Tell Me),Train,2001,https://www.youtube.com/watch?v=qthko5ppHcM,3194b8a8776b60a4a6faec3aff168daf1605e98288e56ff23a8abe0cbea3c388,Drops of Jupiter (Tell Me)
 181,Rockabye (feat. Sean Paul & Anne-Marie),Clean Bandit - Anne-Marie - Sean Paul,2018,https://www.youtube.com/watch?v=TOi1Ipwv5Qc,2ccc8d14fd16f185a8f1ea4e1e0b36ce89dcc9800d77a86d3fe9d6ee66aa621b,Rockabye (feat. Sean Paul & Anne-Marie)
 180,One Kiss (with Dua Lipa),Calvin Harris - Dua Lipa,2018,https://www.youtube.com/watch?v=XWCPbRsMb0Q,c777b8cd7474bc67da0dce65ad4e052974b93fb3697b8179c54234b60a37c5d1,One Kiss
@@ -203,7 +203,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 107,Just The Thing,Paul Mac - Peta Morris,2001,https://www.youtube.com/watch?v=SLwU15qfS7I,1416d4cf9583f57d1609e1eec23d6bb560dfec754121ca215d161f5a2419f8fc,Just the Thing (feat. Peta Morris)
 106,You're the Voice,John Farnham,1986,https://www.youtube.com/watch?v=DcCHScn4gpw,d434f59f5d92a1a6b275f1e1090f30b954ce05abff34d02dd22a0dfe414a61fd,You're the Voice
 105,Captain Zero,The Mixtures,2018,https://www.youtube.com/watch?v=JwSR28kR_UE,c6bd050c2d276602e98c3d89ae3ec52eeb6394eac5a53fffbc837a60e6239ce3,Captain Zero
-104,How To Make Gravy,Paul Kelly,2019,https://www.youtube.com/watch?v=QLVgwwurhUY,6714a4963e1c2ec796ec0aed617d8c73c5fc2c0175f5044b44b772188b51113d,How to Make Gravy
+104,How To Make Gravy,Paul Kelly,2019,https://www.youtube.com/watch?v=PxugNpP3e5s,cf7d2fbc709650ad21beddc3afda9c06643d3f24e39abeb09630ff641ea6ffe6,TEDxSydney - Paul Kelly - How to Make Gravy
 103,Untouched,The Veronicas,2007,https://www.youtube.com/watch?v=3QTFbx-4XDA,43407a5c9b091bf3b85d178243a6e54dc0dbb30b9bfb79c687aecc152b9fc02c,Untouched
 102,I Touch Myself,Divinyls,1991,https://www.youtube.com/watch?v=t9ZRQFKzO2Q,812982f25a4a459b4c93385095c751f307fcf77004cc69a79a7da3fde23f8700,I Touch Myself
 101,Thrift Shop (feat. Wanz),Macklemore & Ryan Lewis - Macklemore - Ryan Lewis - Wanz,2012,https://www.youtube.com/watch?v=sNfRKx7_cMc,4736a3d36ca4dffa00fe5ce0d8a8a3d715b5f87e80e024106330afe357f469e2,Thrift Shop (feat. Wanz)
@@ -258,7 +258,7 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 52,Saving Up,Dom Dolla,2023,https://www.youtube.com/watch?v=JJwhsLkm_II,0477d2bb0742f63bd0943471c2d82d632751742ffe0c9587ea9632b30d6220be,Saving Up
 51,Rachel,Russell Morris,1978,https://www.youtube.com/watch?v=fQaLiILwG5k,0a8f0ca7c686d12841c6ac05f643b75c7fb41582f7c2fbf99cf1d714a9a92cbb,Rachel
 50,Just the Way You Are,Bruno Mars,2010,https://www.youtube.com/watch?v=Gfs5JTn2EvQ,08a3b4fe6f38c05ae77dee6bd5e183f73d1d903b0637dd367a8f013e6bf4f00c,Just the Way You Are
-49,From Little Things Big Things Grow,Paul Kelly,2019,https://www.youtube.com/watch?v=C-8s0xWLKX4,3d0121a948df93cdc3c66f1c3ddaa7d21ced72c19c91488c18b71c5d1b5a7cf6,From Little Things Big Things Grow
+49,From Little Things Big Things Grow,Paul Kelly,2019,https://www.youtube.com/watch?v=6_ndC07C2qw,319c67c987c88465d0817203670cae21e7dd82f889cfee5c66a4a0b9b880bca0,Paul Kelly - From Little Things Big Things Grow
 48,Don't Let Me Get Me - Radio Edit,P!nk,2001,https://www.youtube.com/watch?v=FXYwTtC_U00,ea28c6ca7a964fd544168121cf2d887988ef1b8005522f960126603e498a5bc8,Don't Let Me Get Me (Radio Edit)
 47,Down Under,Men At Work,1981,https://www.youtube.com/watch?v=hfmxO-HQ5rU,3a28005c28fe9bf7a2ada622539877b7546a835b19d7786caa084033fc6eb74a,Down Under
 46,Hotel Room Service,Pitbull,2009,https://www.youtube.com/watch?v=djxtNtqKCLU,13cffb082a139ac965eb27e222fb990763e9e21e1785900d4488cbf5fecbde41,Hotel Room Service
@@ -305,5 +305,5 @@ Card#,Title,Artist,Year,URL,Hashed Info,Youtube-Title
 5,Rain On Me (with Ariana Grande),Lady Gaga - Ariana Grande,2020,https://www.youtube.com/watch?v=DXnS8mqUDyQ,f75a4a186ebdc6d46cb0aed0ddb10288f22bfcd4d1bba01911d1e737b23978cb,Rain On Me
 4,Tie a Yellow Ribbon Round the Ole Oak Tree (feat. Tony Orlando),Tony Orlando & Dawn - Tony Orlando,2001,https://www.youtube.com/watch?v=C558zNrJBc8,f3e65f3c7244526e864c048cf89df74be66e4abf4fdb3512b127abf00627dcb3,Tie a Yellow Ribbon Round the Ole Oak Tree
 3,Touch,Noiseworks,1988,https://www.youtube.com/watch?v=ZoHeVjVBbpM,9c6504cd4e61e2dc0ac7d9f3ec3292e0dd4c815cdcac319dde876ea4b7921008,Touch
-2,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=5-Nkknmx44Q,1bb99deb120df07e41c7fccc84dd28bcf2fe891cb25d7a09f4213226d95a29bd,That's The Way Love Goes
+2,That's The Way Love Goes,Janet Jackson,1993,https://www.youtube.com/watch?v=2b_KfAGiglc,ce8daf3da6708ff5c23e8cd441016b01d4a33153a887261311432026f9c941bf,Janet Jackson - That&#39;s The Way Love Goes
 1,Billie Jean,Michael Jackson,1982,https://www.youtube.com/watch?v=Kr4EQDVETuA,74a7776fe54d5f47446c3aea8474417ac4701635548648a3429711c848cb2de9,Billie Jean
